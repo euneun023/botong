@@ -1,0 +1,6 @@
+.application-nav{height:50px;background:#fff;display:flex;justify-content:center;align-items:center;gap:40px;font:400 14px/1 var(--font-cafe),sans-serif}
+.application-nav a{color:#888;white-space:nowrap}
+.application-nav a[aria-current="page"]{color:#000}
+.application-nav a:hover{text-decoration:underline}
+.application-nav a:focus-visible{outline:2px solid #555;outline-offset:5px}
+@media(max-width:420px){.application-nav{gap:24px;font-size:13px}}
