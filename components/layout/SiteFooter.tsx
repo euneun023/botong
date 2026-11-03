@@ -1,0 +1,1 @@
+export function SiteFooter(){return <footer className="site-footer"><div><strong>보통의 인문학 로고</strong><p>대표자명 : 이종익</p><p>주소 : 서울특별시 동대문구 망우로21길 52 C동 5층</p><small>Copyright 보통의인문학 All rights reserved.</small></div></footer>}

@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export function SiteHeader(){return <header className="site-header"><div className="header-inner"><Link className="logo" href="/">보통의 인문학;</Link><nav aria-label="주 메뉴"><Link href="/about">사업 소개</Link><Link href="/programs">세미나 · 강좌</Link><Link href="/archive">콘텐츠 아카이브</Link><Link href="/spaces">공간 대여</Link><Link href="/apply/program">신청 · 문의</Link></nav><div className="account"><Link href="/login">로그인</Link><Link href="/signup">회원가입</Link></div></div></header>}
