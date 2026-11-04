@@ -1,0 +1,46 @@
+.space-application-page{font-family:var(--font-cafe),sans-serif}
+body:has(.space-application-page) .site-footer{min-height:200px}
+.space-application-hero{height:350px;background:#e6e6e6}
+.space-application-hero-inner{width:1200px;margin:auto;padding-top:62px}
+.space-application-hero h1{font:400 64px/1.15 var(--font-jandari),sans-serif;margin:0 0 9px}
+.space-application-hero p{font-size:20px;line-height:1.5;margin:0 0 16px}
+.space-browse{width:160px;height:52px;display:inline-flex;justify-content:center;align-items:center;border:1px solid #000;border-radius:99px;font-size:16px}
+.space-browse:hover{background:#000;color:#fff}
+.space-browse:focus-visible,.space-submit:focus-visible{outline:3px solid #555;outline-offset:3px}
+.space-application-content{height:1683px;width:1200px;margin:auto;padding-top:34px}
+.space-application-form{width:100%}
+.space-form-field{margin-bottom:30px}
+.space-form-field label,.space-file-heading,.space-form-privacy h2{display:block;font-size:16px;font-weight:700;line-height:20px;margin:0 0 8px}
+.space-form-field input,.space-form-field textarea{display:block;width:100%;height:48px;border:1px solid #ddd;border-radius:4px;background:#fff;padding:0 16px;font:400 16px/1.4 var(--font-cafe),sans-serif;color:#000}
+.space-form-field input::placeholder{color:#888;opacity:1}
+.space-form-field input[type=number]{appearance:textfield}
+.space-form-field input[type=number]::-webkit-inner-spin-button,.space-form-field input[type=number]::-webkit-outer-spin-button{appearance:none;margin:0}
+.space-form-field textarea{height:140px;resize:none;padding:14px 16px}
+.space-form-field input:focus-visible,.space-form-field textarea:focus-visible,.space-consent input:focus-visible{outline:2px solid #555;outline-offset:2px}
+.space-date-field{position:relative}
+.space-date-field span{position:absolute;top:0;left:16px;height:48px;display:flex;align-items:center;color:#888;font-size:16px;pointer-events:none}
+.space-date-field input:invalid:not(:focus){color:transparent}
+.space-date-field input:focus+span,.space-date-field input:valid+span{display:none}
+.space-date-field input::-webkit-calendar-picker-indicator{opacity:0;cursor:pointer}
+.space-file-field{margin-bottom:36px}
+.space-file-field p{font-size:12px;line-height:16px;color:#888;margin:0 0 8px}
+.space-file-row{display:flex;align-items:center;gap:12px;min-height:40px}
+.space-file-input{position:absolute;width:1px;height:1px;opacity:0}
+.space-file-button{display:inline-flex;align-items:center;justify-content:center;width:120px;height:40px;border:1px solid #000;border-radius:4px;cursor:pointer;font-size:14px}
+.space-file-button:hover{background:#f4f4f4}
+.space-file-input:focus-visible+.space-file-button{outline:2px solid #555;outline-offset:2px}
+.space-file-name{color:#888;font-size:12px;overflow-wrap:anywhere}
+.space-form-privacy h2{margin-bottom:10px}
+.space-privacy-policy{height:337px;border:1px solid #ddd;border-radius:4px;padding:14px 15px;color:#999;font-size:12px;font-weight:300;line-height:1.6;overflow:auto}
+.space-privacy-policy p{margin:0 0 22px}
+.space-privacy-policy p:first-child{font-weight:700;margin-bottom:6px}
+.space-privacy-policy p:nth-child(2){margin-bottom:24px}
+.space-privacy-policy p:last-child{margin-bottom:0}
+.space-consent{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:14px;line-height:20px;cursor:pointer}
+.space-consent input{appearance:none;width:20px;height:20px;border:1px solid #000;border-radius:3px;margin:0;flex:none;cursor:pointer}
+.space-consent input:checked{background:#000;box-shadow:inset 0 0 0 4px #fff}
+.space-submit{display:block;width:100%;height:56px;background:#000;border:0;border-radius:4px;color:#fff;font:400 18px/1 var(--font-cafe),sans-serif;cursor:pointer;margin-top:28px}
+.space-submit:hover{background:#333}
+.space-form-feedback{font-size:16px;margin:14px 0 0;color:#222}
+@media(max-width:1248px){.space-application-hero-inner,.space-application-content{width:calc(100% - 48px)}}
+@media(max-width:640px){.space-application-hero{height:auto}.space-application-hero-inner{padding:55px 0 45px}.space-application-hero h1{font-size:44px}.space-application-hero p{font-size:17px}.space-application-content{height:auto;padding:44px 0 80px}.space-privacy-policy{height:300px}.space-form-field label,.space-file-heading,.space-form-privacy h2{font-size:15px}.space-consent{align-items:flex-start}.space-file-row{flex-wrap:wrap}}
