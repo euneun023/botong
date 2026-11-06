@@ -5,3 +5,15 @@
 @media(max-width:640px){.hero h1{font-size:46px}}
 .account button{font:inherit;color:inherit;background:transparent;border:0;padding:0;cursor:not-allowed}
 .header-inner nav{margin-left:0}.hero img{margin-top:35px}.hero .pill{margin-top:48px}.review blockquote{font-size:18px;line-height:1.32;letter-spacing:.15px}
+.site-header .logo img{display:block;width:160px;height:auto;filter:brightness(0) invert(1)}
+:is(.hero,.about-hero,.programs-hero,.archive-hero,.spaces-hero,.program-application-hero,.space-application-hero,.contact-hero){background-image:url('/images/theme/배경화면.png') !important;background-size:cover !important;background-position:center !important}
+:is(.about-hero,.programs-hero,.archive-hero,.spaces-hero,.program-application-hero,.space-application-hero,.contact-hero) h1{font-size:0;line-height:0}
+:is(.about-hero,.programs-hero,.archive-hero,.spaces-hero,.program-application-hero,.space-application-hero,.contact-hero) h1 img{display:block;height:auto;max-width:100%}
+.hero{padding-top:205px}
+.hero p{font-size:30px;margin-bottom:54px}
+.hero h1{font-size:0;line-height:0}
+.hero h1 img{display:block;width:700px;max-width:calc(100vw - 48px);height:auto;margin:0}
+.hero .pill{margin-top:60px}
+.intro{background:#fff}
+.reviews{background:linear-gradient(to bottom,#e6e6e6 0 216px,#fff 216px calc(100% - 80px),#e6e6e6 calc(100% - 80px))}
+@media(max-width:640px){.hero{padding-top:145px}.hero p{font-size:20px;margin-bottom:52px}.hero .pill{margin-top:56px}.site-header .logo img{width:150px}.reviews{background:#e6e6e6}}

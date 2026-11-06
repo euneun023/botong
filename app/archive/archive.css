@@ -29,3 +29,10 @@ body:has(.archive-page) .site-footer{min-height:200px}
 @media(max-width:600px){.archive-hero{height:auto}.archive-hero-inner{padding:55px 0 45px}.archive-hero h1{font-size:46px}.archive-hero p{font-size:17px;line-height:1.5}.archive-desktop-break{display:none}.archive-section-intro h2{font-size:34px}.archive-section-intro h3{font-size:18px;white-space:normal}.archive-category{gap:12px}.archive-category span{width:calc((100% - 12px)/2);font-size:20px}.archive-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.archive-card h3,.archive-section-film .archive-card h3{font-size:14px;white-space:normal}.archive-card-creator{font-size:14px}.archive-card-description{font-size:13px}}
 @media(max-width:390px){.archive-cards{grid-template-columns:1fr}.archive-card{max-width:240px}}
 @media(min-width:901px) and (max-width:1250px){.archive-card h3,.archive-card-creator,.archive-card-description span{white-space:normal;overflow-wrap:anywhere}}
+.archive-hero{height:450px}
+.archive-hero-inner{padding-top:89px}
+.archive-hero h1{margin-bottom:30px}
+.archive-hero h1 img{width:430px}
+.archive-content{height:1420px;padding-top:77px}
+@media(max-width:900px){.archive-content{height:auto}}
+@media(max-width:600px){.archive-hero{height:auto}.archive-hero-inner{padding-top:65px}.archive-hero h1 img{width:340px}}

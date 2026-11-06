@@ -37,3 +37,8 @@ body:has(.program-application-page) .site-footer{min-height:200px}
 .program-form-feedback{font-size:16px;margin:14px 0 0;color:#222}
 @media(max-width:1248px){.program-application-hero-inner,.program-application-content{width:calc(100% - 48px)}}
 @media(max-width:640px){.program-application-hero{height:auto}.program-application-hero-inner{padding:55px 0 45px}.program-application-hero h1{font-size:44px}.program-application-hero p{font-size:17px}.program-application-content{height:auto;padding:44px 0 80px}.program-privacy-policy{height:300px}.program-form-field label,.program-form-privacy h2{font-size:15px}.program-consent{align-items:flex-start}}
+.program-application-hero-inner{padding-top:77px}
+.program-application-hero h1 img{width:480px}
+.program-application-hero h1{margin-bottom:30px}
+.program-application-content{height:1587px;padding-top:66px}
+@media(max-width:640px){.program-application-hero-inner{padding-top:60px}.program-application-hero h1 img{width:360px}.program-application-content{height:auto}}

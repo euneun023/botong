@@ -2,5 +2,10 @@
 @media(max-width:700px){.about-hero{height:auto;min-height:365px}.about-hero-inner{padding:60px 24px}.about-hero h1{font-size:50px}.about-hero p{font-size:18px}.about-section,.about-section.about-gray,.about-section:last-child{height:auto}.about-column,.about-gray .about-column,.about-section:last-child .about-column{width:auto;margin:0;padding:65px 24px}.about-column h2{font-size:34px}.about-rule{width:100%}.about-lead{font-size:18px}.about-body br,.about-lead br{display:none}}
 .about-hero h1{margin-bottom:16px}.about-section:not(.about-gray) .about-column{padding-top:42px}.about-section.about-gray{height:633px}.about-section:last-child .about-column{padding-top:44px}body:has(.about-page) .site-footer{min-height:201px}
 @media(max-width:700px){.about-section:not(.about-gray) .about-column,.about-section:last-child .about-column{padding-top:65px}.about-section.about-gray{height:auto}}
+.about-hero{height:364px}
+.about-hero-inner{padding-top:103px}
+.about-hero h1{margin-bottom:30px}
+.about-hero h1 img{width:250px}
+@media(max-width:700px){.about-hero{height:auto;min-height:365px}.about-hero-inner{padding-top:75px}}
 
 

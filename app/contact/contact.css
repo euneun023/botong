@@ -27,3 +27,7 @@ body:has(.contact-page) .site-footer{min-height:200px}
 .contact-notice{font-size:16px;margin-top:14px}
 @media(max-width:1248px){.contact-inner,.contact-content{width:calc(100% - 48px)}}
 @media(max-width:640px){.contact-hero{height:auto}.contact-inner{padding:55px 0 65px}.contact-hero h1{font-size:44px}.contact-hero p{font-size:17px}.contact-content{min-height:0;padding:34px 0 80px}.contact-privacy-policy{height:337px}.contact-consent{align-items:flex-start}}
+.contact-inner{padding-top:92px}
+.contact-hero h1 img{width:270px}
+.contact-hero h1{margin-bottom:30px}
+@media(max-width:640px){.contact-inner{padding-top:60px}}

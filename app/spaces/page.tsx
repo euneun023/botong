@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import Image from 'next/image';
 import { SpaceGallery } from '@/components/spaces/SpaceGallery';
 import { lobbyPhotos, classPhotos, studyPhotos, type SpacePhoto } from '@/data/spaces';
 import './spaces.css';
@@ -19,7 +20,7 @@ function SpaceSection({ id, title, facilities, photos, columns }: { id: string; 
 export default function SpacesPage() {
   return <main className="spaces-page">
     <section className="spaces-hero"><div className="spaces-hero-inner">
-      <h1>공간 대여</h1>
+      <h1><Image src="/images/theme/공간 대여.png" alt="공간 대여" width={1176} height={255} priority /></h1>
       <p>인문학을 배우고 나누고 경험할 수 있도록,<br />콘텐츠와 프로그램 그리고 인문학 특화 공간을 연결합니다.</p>
       <div className="spaces-notes">
         <p>※ 장기 대관 등으로 예약이 조기 마감될 수 있으니, 이용을 원하시는 경우 서둘러 예약해 주세요.</p>

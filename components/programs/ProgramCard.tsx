@@ -6,6 +6,7 @@ export function ProgramCard({ program }: { program: Program }) {
     <Image className="programs-card-image" src={program.image} alt={`${program.title} 프로그램 이미지`} width={1128} height={760} />
     <div className="programs-card-body">
       <span className={`programs-badge ${program.type === '세미나' ? 'programs-badge-dark' : ''}`}>{program.type}</span>
+      <span className="programs-card-tags">{(program.tags ?? (program.type === '강좌' ? ['관계', '심리'] : ['문화'])).map(tag => `#${tag}`).join(' ')}</span>
       <h3>{program.title}</h3>
       <dl>
         <div><dt>기간</dt><dd>{program.period}</dd></div>

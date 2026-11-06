@@ -5,13 +5,14 @@ export type Program = {
   period: string;
   schedule: string;
   instructor: string;
+  tags?: string[];
 };
 
 const image = (name: string) => `/images/programs/${name}.png`;
 
 export const newPrograms: Program[] = [
-  { image: image('신규 프로그램_2'), type: '세미나', title: '오늘을 읽는 고전의 힘', period: '26.10.23', schedule: '(금) 19:30~21:00', instructor: '박혜민' },
-  { image: image('신규 프로그램_1'), type: '강좌', title: 'Change with B 3기', period: '26.10.30-27.06.11(32주)', schedule: '(화,목,금) 19:30~21:00', instructor: '박혜민' },
+  { image: image('신규 프로그램_2'), type: '세미나', title: '오늘을 읽는 고전의 힘', period: '26.10.23', schedule: '(금) 19:30~21:00', instructor: '박혜민', tags: ['역사', '문화'] },
+  { image: image('신규 프로그램_1'), type: '강좌', title: 'Change with B 3기', period: '26.10.30-27.06.11(32주)', schedule: '(화,목,금) 19:30~21:00', instructor: '박혜민', tags: ['철학', '종교'] },
 ];
 
 export const pastPrograms: Program[] = [
@@ -27,4 +28,14 @@ export const pastPrograms: Program[] = [
   { image: image('지난 프로그램_10'), type: '강좌', title: 'SSUG 3기', period: '26.04.28-26.12.08(32주)', schedule: '(화,목,금) 19:30~21:00', instructor: '박혜민' },
   { image: image('지난 프로그램_11'), type: '세미나', title: '창조와 진화', period: '26.04.19', schedule: '(토) 14:00~16:00', instructor: '이종익' },
   { image: image('지난 프로그램_12'), type: '강좌', title: 'SSUG 2기', period: '26.03.27-27.11.06(32주)', schedule: '(월,수,금) 19:30~21:00', instructor: '전하얀' },
+];
+
+export const pastProgramGroups = [
+  { id: 'life', title: '인간과 삶', subtitle: '관계 · 심리', programs: [pastPrograms[3], pastPrograms[5], pastPrograms[7]].map(program => ({ ...program, tags: ['관계', '심리'] })) },
+  { id: 'culture', title: '인간과 문명', subtitle: '역사 · 문화 · 예술', programs: [
+    { ...pastPrograms[2], tags: ['문화'] }, { ...pastPrograms[4], tags: ['예술'] },
+    { ...pastPrograms[6], tags: ['역사'] }, { ...pastPrograms[8], tags: ['역사'] },
+  ] },
+  { id: 'future', title: '인간과 미래', subtitle: '기술 · 경제', programs: [pastPrograms[9], pastPrograms[11]].map(program => ({ ...program, tags: ['기술', '경제'] })) },
+  { id: 'reason', title: '인간과 사유', subtitle: '철학 · 종교', programs: [pastPrograms[0], pastPrograms[1], pastPrograms[10]].map(program => ({ ...program, tags: ['철학', '종교'] })) },
 ];

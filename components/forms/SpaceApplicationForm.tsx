@@ -57,8 +57,7 @@ export function SpaceApplicationForm() {
     <div className="space-form-field"><label htmlFor="space-count">참석 인원</label><input id="space-count" name="count" type="number" inputMode="numeric" min="1" placeholder="숫자 입력" required /></div>
     <div className="space-file-field">
       <label className="space-file-heading" htmlFor="space-attendees">회원/참석자 명단</label>
-      <p>*자료실에서 양식을 [다운받아] 명단을 작성해 첨부해 주세요</p>
-      <div className="space-file-row"><input id="space-attendees" name="attendees" type="file" className="space-file-input" onChange={handleFileChange} required /><label className="space-file-button" htmlFor="space-attendees">📤 파일 올리기</label><span className="space-file-name" role="status" aria-live="polite">{fileName || '선택된 파일 없음'}</span></div>
+      <div className="space-file-row"><input id="space-attendees" name="attendees" type="file" className="space-file-input" onChange={handleFileChange} required /><label className="space-file-display" htmlFor="space-attendees" aria-label="회원/참석자 명단 파일 선택"><span className="space-file-name" role="status" aria-live="polite">{fileName || '전체 명단'}</span></label></div>
     </div>
     <div className="space-form-field space-form-field-message"><label htmlFor="space-request">요청 사항</label><textarea id="space-request" name="request" /></div>
     <PrivacyConsent prefix="space" />

@@ -33,3 +33,7 @@ body:has(.spaces-page) .site-footer{min-height:200px}
 @media(max-width:900px){.spaces-content{height:auto;padding-bottom:90px}.spaces-section,.spaces-section-class{height:auto;margin-bottom:100px}.spaces-section:last-child{margin-bottom:0}.spaces-gallery-3,.spaces-gallery-4{grid-template-columns:repeat(2,minmax(0,1fr))}.spaces-photo img{aspect-ratio:4/3}.spaces-facilities{height:auto;min-height:92px}}
 @media(max-width:600px){.spaces-hero{height:auto}.spaces-hero-inner{padding:55px 0 45px}.spaces-hero h1{font-size:46px}.spaces-hero-inner>p{font-size:17px}.spaces-hero-inner>p br{display:none}.spaces-notes{font-size:13px}.spaces-content{padding-top:55px}.spaces-section h2{font-size:34px}.spaces-rule{width:100%}.spaces-facilities{font-size:14px}.spaces-gallery-3,.spaces-gallery-4{gap:24px}.spaces-photo-name{font-size:14px}.spaces-photo-details{font-size:15px;line-height:22px}}
 @media(max-width:420px){.spaces-gallery-3,.spaces-gallery-4{grid-template-columns:1fr}.spaces-photo img{max-height:300px}}
+.spaces-hero-inner{padding-top:61px}
+.spaces-hero h1 img{width:250px}
+.spaces-hero h1{margin-bottom:30px}
+@media(max-width:600px){.spaces-hero-inner{padding-top:55px}}

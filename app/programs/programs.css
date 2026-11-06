@@ -24,3 +24,24 @@
 @media(max-width:1288px){.programs-hero-inner,.programs-content{margin-left:24px;margin-right:24px}.programs-content{width:calc(100% - 48px)}.programs-grid{gap:25px}.programs-card dl{font-size:clamp(11px,1.2vw,15px)}}
 @media(max-width:900px){.programs-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.programs-card dl{font-size:15px}.programs-content{padding-bottom:70px}}
 @media(max-width:600px){.programs-hero{height:auto}.programs-hero-inner{padding:55px 0 45px}.programs-hero h1{font-size:46px}.programs-hero p{font-size:17px;line-height:1.5}.programs-desktop-break{display:none}.programs-content{padding-top:55px}.programs-section h2{font-size:34px}.programs-rule{width:100%}.programs-section-past{margin-top:75px}.programs-grid{grid-template-columns:1fr}.programs-card{max-width:400px}.programs-card dl{font-size:15px}}
+.programs-hero{height:450px}
+.programs-hero-inner{padding-top:84px}
+.programs-hero h1{margin-bottom:30px}
+.programs-hero h1 img{width:360px}
+.programs-card-tags{display:inline-flex;align-items:center;min-height:26px;margin-left:8px;padding:0 9px;border:1px solid #666;border-radius:4px;background:#666;color:#fff;font-size:12px;font-weight:700}
+.programs-section-past{margin-top:145px}
+.programs-section-category{margin-top:100px}
+.programs-past-groups .programs-section:first-child{margin-top:159px}
+.programs-section-category h2{font-size:36px}
+.programs-section-category h2 span{font-size:22px}
+.programs-section-category .programs-grid{margin-top:0}
+.programs-content{padding-top:90px;padding-bottom:58px}
+.programs-section-category:not(:first-child){margin-top:62px}
+.programs-grid{grid-template-columns:repeat(4,284px)}
+.programs-section-past-life .programs-grid,.programs-section-past-reason .programs-grid{column-gap:41px}
+.programs-section-past-culture .programs-grid{column-gap:23px}
+.programs-section-past-future .programs-grid{column-gap:42px}
+body:has(.programs-page) .site-footer{min-height:227px}
+@media(max-width:1288px){.programs-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:900px){.programs-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.programs-hero{height:auto}.programs-hero-inner{padding-top:65px}.programs-hero h1 img{width:300px}.programs-section-past,.programs-section-category,.programs-past-groups .programs-section:first-child{margin-top:80px}.programs-section-category h2{font-size:29px}.programs-section-category h2 span{font-size:17px}.programs-grid{grid-template-columns:1fr}}

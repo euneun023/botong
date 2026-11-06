@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import Image from 'next/image';
 import './about.css';
 
 const styles = { about: 'about-page', hero: 'about-hero', heroInner: 'about-hero-inner', outlineButton: 'about-outline-button', darkButton: 'about-dark-button', section: 'about-section', gray: 'about-gray', column: 'about-column', rule: 'about-rule', lead: 'about-lead', body: 'about-body' };
@@ -18,7 +19,7 @@ function AboutSection({ tone, title, lead, paragraphs, cta, href }: { tone?: boo
 export default function AboutPage() {
   return <main className={styles.about}>
     <section className={styles.hero}><div className={styles.heroInner}>
-      <h1>사업 소개</h1>
+      <h1><Image src="/images/theme/사업 소개.png" alt="사업 소개" width={1179} height={251} priority /></h1>
       <p>보통 사람들을 위한, 보통의 인문학을 소개합니다</p>
       <Link className={styles.outlineButton} href="/apply/program">신청 하기</Link>
     </div></section>
