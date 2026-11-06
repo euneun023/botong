@@ -1,0 +1,1716 @@
+{
+  "phase": "after",
+  "pages": [
+    {
+      "route": "/",
+      "name": "home",
+      "status": 200,
+      "sourceHeight": 2085,
+      "actualHeight": 2085,
+      "normalizedRMSE": 0.1244313274885998,
+      "desktop": {
+        "title": "보통의 인문학",
+        "lang": "ko",
+        "h1": 1,
+        "fonts": [
+          {
+            "family": "cafe",
+            "weight": "300",
+            "status": "unloaded"
+          },
+          {
+            "family": "cafe",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "cafe",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "cafe Fallback",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "jandari",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "jandari Fallback",
+            "weight": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "images": [
+          {
+            "src": "/_next/image?url=%2Fimages%2Fhome%2Fbook.png&w=640&q=75",
+            "complete": true,
+            "width": 320,
+            "alt": "펼쳐진 책 일러스트"
+          }
+        ],
+        "unlabelled": [],
+        "sections": [
+          {
+            "class": "hero",
+            "y": 80,
+            "height": 720,
+            "bottom": 800
+          },
+          {
+            "class": "intro",
+            "y": 800,
+            "height": 524,
+            "bottom": 1324
+          },
+          {
+            "class": "reviews",
+            "y": 1324,
+            "height": 559,
+            "bottom": 1883
+          },
+          {
+            "class": "site-footer",
+            "y": 1883,
+            "height": 202,
+            "bottom": 2085
+          }
+        ],
+        "links": [
+          {
+            "label": "보통의 인문학;",
+            "href": "/"
+          },
+          {
+            "label": "사업 소개",
+            "href": "/about"
+          },
+          {
+            "label": "세미나 · 강좌",
+            "href": "/programs"
+          },
+          {
+            "label": "콘텐츠 아카이브",
+            "href": "/archive"
+          },
+          {
+            "label": "공간 대여",
+            "href": "/spaces"
+          },
+          {
+            "label": "신청 · 문의",
+            "href": "/apply/program"
+          },
+          {
+            "label": "더 알아보기",
+            "href": "/about"
+          },
+          {
+            "label": "더 알아보기",
+            "href": "/about"
+          }
+        ]
+      },
+      "responsive": [
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "height": 2314,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 2290,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "height": 2085,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "height": 2085,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "height": 2085,
+          "overflow": [],
+          "textClipping": []
+        }
+      ]
+    },
+    {
+      "route": "/about",
+      "name": "about",
+      "status": 200,
+      "sourceHeight": 2496,
+      "actualHeight": 2496,
+      "normalizedRMSE": 0.11355464886613525,
+      "desktop": {
+        "title": "사업 소개 | 보통의 인문학",
+        "lang": "ko",
+        "h1": 1,
+        "fonts": [
+          {
+            "family": "cafe",
+            "weight": "300",
+            "status": "unloaded"
+          },
+          {
+            "family": "cafe",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "cafe",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "cafe Fallback",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "jandari",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "jandari Fallback",
+            "weight": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "images": [],
+        "unlabelled": [],
+        "sections": [
+          {
+            "class": "about-hero",
+            "y": 80,
+            "height": 400,
+            "bottom": 480
+          },
+          {
+            "class": "about-section ",
+            "y": 480,
+            "height": 642,
+            "bottom": 1122
+          },
+          {
+            "class": "about-section about-gray",
+            "y": 1122,
+            "height": 633,
+            "bottom": 1755
+          },
+          {
+            "class": "about-section ",
+            "y": 1755,
+            "height": 540,
+            "bottom": 2295
+          },
+          {
+            "class": "site-footer",
+            "y": 2295,
+            "height": 201,
+            "bottom": 2496
+          }
+        ],
+        "links": [
+          {
+            "label": "보통의 인문학;",
+            "href": "/"
+          },
+          {
+            "label": "사업 소개",
+            "href": "/about"
+          },
+          {
+            "label": "세미나 · 강좌",
+            "href": "/programs"
+          },
+          {
+            "label": "콘텐츠 아카이브",
+            "href": "/archive"
+          },
+          {
+            "label": "공간 대여",
+            "href": "/spaces"
+          },
+          {
+            "label": "신청 · 문의",
+            "href": "/apply/program"
+          },
+          {
+            "label": "신청 하기",
+            "href": "/apply/program"
+          },
+          {
+            "label": "세미나 · 강좌 둘러보기",
+            "href": "/programs"
+          },
+          {
+            "label": "콘텐츠 둘러보기",
+            "href": "/archive"
+          },
+          {
+            "label": "공간 둘러보기",
+            "href": "/spaces"
+          }
+        ]
+      },
+      "responsive": [
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "height": 2646,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 2598,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "height": 2496,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "height": 2496,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "height": 2496,
+          "overflow": [],
+          "textClipping": []
+        }
+      ]
+    },
+    {
+      "route": "/programs",
+      "name": "programs",
+      "status": 200,
+      "sourceHeight": 2720,
+      "actualHeight": 2721,
+      "normalizedRMSE": 0.11143968373722868,
+      "desktop": {
+        "title": "세미나 · 강좌 | 보통의 인문학",
+        "lang": "ko",
+        "h1": 1,
+        "fonts": [
+          {
+            "family": "cafe",
+            "weight": "300",
+            "status": "unloaded"
+          },
+          {
+            "family": "cafe",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "cafe",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "cafe Fallback",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "jandari",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "jandari Fallback",
+            "weight": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "images": [
+          {
+            "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%8B%A0%EA%B7%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_2.png&w=3840&q=75",
+            "complete": true,
+            "width": 1128,
+            "alt": "오늘을 읽는 고전의 힘 프로그램 이미지"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%8B%A0%EA%B7%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_1.png&w=3840&q=75",
+            "complete": true,
+            "width": 1128,
+            "alt": "Change with B 3기 프로그램 이미지"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_1.png&w=3840&q=75",
+            "complete": true,
+            "width": 1128,
+            "alt": "Change with B 2기 프로그램 이미지"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_2.png&w=3840&q=75",
+            "complete": true,
+            "width": 1128,
+            "alt": "Change with B 1기 프로그램 이미지"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_3.png&w=3840&q=75",
+            "complete": true,
+            "width": 1128,
+            "alt": "생각의 힘, 뇌의 발견 프로그램 이미지"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_4.png&w=3840&q=75",
+            "complete": true,
+            "width": 1128,
+            "alt": "Better than I 3기 프로그램 이미지"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_5.png&w=3840&q=75",
+            "complete": true,
+            "width": 1128,
+            "alt": "아주 보통의 하루 프로그램 이미지"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_6.png&w=3840&q=75",
+            "complete": true,
+            "width": 1128,
+            "alt": "Better than I 2기 프로그램 이미지"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_7.png&w=3840&q=75",
+            "complete": true,
+            "width": 1128,
+            "alt": "나를 살리는 골든타임 프로그램 이미지"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_8.png&w=3840&q=75",
+            "complete": true,
+            "width": 1128,
+            "alt": "Better than I 1기 프로그램 이미지"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_9.png&w=3840&q=75",
+            "complete": true,
+            "width": 1128,
+            "alt": "어쩌지 어른 프로그램 이미지"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_10.png&w=3840&q=75",
+            "complete": true,
+            "width": 1128,
+            "alt": "SSUG 3기 프로그램 이미지"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_11.png&w=3840&q=75",
+            "complete": true,
+            "width": 1128,
+            "alt": "창조와 진화 프로그램 이미지"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_12.png&w=3840&q=75",
+            "complete": true,
+            "width": 1128,
+            "alt": "SSUG 2기 프로그램 이미지"
+          }
+        ],
+        "unlabelled": [],
+        "sections": [
+          {
+            "class": "programs-hero",
+            "y": 80,
+            "height": 400,
+            "bottom": 480
+          },
+          {
+            "class": "programs-content",
+            "y": 480,
+            "height": 2038.6875,
+            "bottom": 2518.6875
+          },
+          {
+            "class": "programs-section ",
+            "y": 547,
+            "height": 481.515625,
+            "bottom": 1028.515625
+          },
+          {
+            "class": "programs-section programs-section-past",
+            "y": 1154.515625,
+            "height": 1304.171875,
+            "bottom": 2458.6875
+          },
+          {
+            "class": "site-footer",
+            "y": 2518.6875,
+            "height": 202,
+            "bottom": 2720.6875
+          }
+        ],
+        "links": [
+          {
+            "label": "보통의 인문학;",
+            "href": "/"
+          },
+          {
+            "label": "사업 소개",
+            "href": "/about"
+          },
+          {
+            "label": "세미나 · 강좌",
+            "href": "/programs"
+          },
+          {
+            "label": "콘텐츠 아카이브",
+            "href": "/archive"
+          },
+          {
+            "label": "공간 대여",
+            "href": "/spaces"
+          },
+          {
+            "label": "신청 · 문의",
+            "href": "/apply/program"
+          },
+          {
+            "label": "신청 하기",
+            "href": "/apply/program"
+          }
+        ]
+      },
+      "responsive": [
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "height": 7084,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 7225,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "height": 4237,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "height": 2551,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "height": 2721,
+          "overflow": [],
+          "textClipping": []
+        }
+      ]
+    },
+    {
+      "route": "/archive",
+      "name": "archive",
+      "status": 200,
+      "sourceHeight": 2090,
+      "actualHeight": 2090,
+      "normalizedRMSE": 0.10888253099084824,
+      "desktop": {
+        "title": "콘텐츠 아카이브 | 보통의 인문학",
+        "lang": "ko",
+        "h1": 1,
+        "fonts": [
+          {
+            "family": "cafe",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "cafe",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "cafe",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "cafe Fallback",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "jandari",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "jandari Fallback",
+            "weight": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "images": [
+          {
+            "src": "/_next/image?url=%2Fimages%2Farchive%2Fcard.png&w=1920&q=75",
+            "complete": true,
+            "width": 884,
+            "alt": "소크라테스의 변명 콘텐츠 표지"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Farchive%2Fcard-1.png&w=1920&q=75",
+            "complete": true,
+            "width": 884,
+            "alt": "그리스 비극 걸작선 콘텐츠 표지"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Farchive%2Fcard-2.png&w=1920&q=75",
+            "complete": true,
+            "width": 884,
+            "alt": "사기열전 콘텐츠 표지"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Farchive%2Fcard%20%EB%B3%B5%EC%82%AC%EB%B3%B8.png&w=1920&q=75",
+            "complete": true,
+            "width": 884,
+            "alt": "매트릭스 (The Matrix) 콘텐츠 표지"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Farchive%2Fcard%20%EB%B3%B5%EC%82%AC%EB%B3%B8.png&w=1920&q=75",
+            "complete": true,
+            "width": 884,
+            "alt": "맨 오브 라만차 (Man of La Mancha) 콘텐츠 표지"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Farchive%2Fcard%20%EB%B3%B5%EC%82%AC%EB%B3%B8.png&w=1920&q=75",
+            "complete": true,
+            "width": 884,
+            "alt": "인생은 아름다워 (Life Is Beautiful) 콘텐츠 표지"
+          }
+        ],
+        "unlabelled": [],
+        "sections": [
+          {
+            "class": "archive-hero",
+            "y": 80,
+            "height": 400,
+            "bottom": 480
+          },
+          {
+            "class": "archive-content",
+            "y": 480,
+            "height": 1410,
+            "bottom": 1890
+          },
+          {
+            "class": "site-footer",
+            "y": 1890,
+            "height": 200,
+            "bottom": 2090
+          }
+        ],
+        "links": [
+          {
+            "label": "보통의 인문학;",
+            "href": "/"
+          },
+          {
+            "label": "사업 소개",
+            "href": "/about"
+          },
+          {
+            "label": "세미나 · 강좌",
+            "href": "/programs"
+          },
+          {
+            "label": "콘텐츠 아카이브",
+            "href": "/archive"
+          },
+          {
+            "label": "공간 대여",
+            "href": "/spaces"
+          },
+          {
+            "label": "신청 · 문의",
+            "href": "/apply/program"
+          },
+          {
+            "label": "문의 하기",
+            "href": "/contact"
+          }
+        ]
+      },
+      "responsive": [
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "height": 4149,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 4149,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "height": 2367,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "height": 2090,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "height": 2090,
+          "overflow": [],
+          "textClipping": []
+        }
+      ]
+    },
+    {
+      "route": "/spaces",
+      "name": "spaces",
+      "status": 200,
+      "sourceHeight": 3436,
+      "actualHeight": 3436,
+      "normalizedRMSE": 0.06295948468044595,
+      "desktop": {
+        "title": "공간 대여 | 보통의 인문학",
+        "lang": "ko",
+        "h1": 1,
+        "fonts": [
+          {
+            "family": "cafe",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "cafe",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "cafe",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "cafe Fallback",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "jandari",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "jandari Fallback",
+            "weight": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "images": [
+          {
+            "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%A1%9C%EB%B9%843.png&w=3840&q=75",
+            "complete": true,
+            "width": 1448,
+            "alt": "식물과 테이블, 음료 시설이 있는 밝은 로비"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%A1%9C%EB%B9%841.png&w=3840&q=75",
+            "complete": true,
+            "width": 1448,
+            "alt": "벽면 거울과 작은 테이블이 있는 로비"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%A1%9C%EB%B9%842.png&w=3840&q=75",
+            "complete": true,
+            "width": 1448,
+            "alt": "유리문 옆에 테이블이 놓인 넓은 로비"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%B3%B5%EB%8F%841.png&w=3840&q=75",
+            "complete": true,
+            "width": 1448,
+            "alt": "중앙 기둥을 사이에 둔 복도"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%B3%B5%EB%8F%843.png&w=3840&q=75",
+            "complete": true,
+            "width": 1448,
+            "alt": "여러 공간의 문이 이어진 복도"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%B3%B5%EB%8F%842.png&w=3840&q=75",
+            "complete": true,
+            "width": 1448,
+            "alt": "노란 꽃 화분이 있는 복도"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EA%B0%95%EC%9D%98%EC%8B%A41.png&w=3840&q=75",
+            "complete": true,
+            "width": 1448,
+            "alt": "칠판을 정면으로 바라보는 강의실 1"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EA%B0%95%EC%9D%98%EC%8B%A42.png&w=3840&q=75",
+            "complete": true,
+            "width": 1448,
+            "alt": "여러 줄의 책상과 의자가 놓인 강의실 2"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EA%B0%95%EC%9D%98%EC%8B%A43.png&w=3840&q=75",
+            "complete": true,
+            "width": 1448,
+            "alt": "측면 책상이 보이는 강의실 3"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EC%84%B8%EB%AF%B8%EB%82%98%EC%8B%A41.png&w=3840&q=75",
+            "complete": true,
+            "width": 1448,
+            "alt": "대형 화면과 의자가 있는 세미나실"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%A3%B81%202.png&w=3840&q=75",
+            "complete": true,
+            "width": 1448,
+            "alt": "네 명이 마주 앉을 수 있는 스터디룸 1"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%A3%B82.png&w=3840&q=75",
+            "complete": true,
+            "width": 1448,
+            "alt": "네 명이 앉을 수 있는 스터디룸 2"
+          },
+          {
+            "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%A3%B81.png&w=3840&q=75",
+            "complete": true,
+            "width": 1448,
+            "alt": "창가 쪽에 책상이 놓인 스터디룸 3 사진"
+          }
+        ],
+        "unlabelled": [],
+        "sections": [
+          {
+            "class": "spaces-hero",
+            "y": 80,
+            "height": 400,
+            "bottom": 480
+          },
+          {
+            "class": "spaces-content",
+            "y": 480,
+            "height": 2756,
+            "bottom": 3236
+          },
+          {
+            "class": "spaces-section spaces-section-lobby",
+            "y": 547,
+            "height": 1114,
+            "bottom": 1661
+          },
+          {
+            "class": "spaces-section spaces-section-class",
+            "y": 1661,
+            "height": 820,
+            "bottom": 2481
+          },
+          {
+            "class": "spaces-section spaces-section-study",
+            "y": 2481,
+            "height": 695.1875,
+            "bottom": 3176.1875
+          },
+          {
+            "class": "site-footer",
+            "y": 3236,
+            "height": 200,
+            "bottom": 3436
+          }
+        ],
+        "links": [
+          {
+            "label": "보통의 인문학;",
+            "href": "/"
+          },
+          {
+            "label": "사업 소개",
+            "href": "/about"
+          },
+          {
+            "label": "세미나 · 강좌",
+            "href": "/programs"
+          },
+          {
+            "label": "콘텐츠 아카이브",
+            "href": "/archive"
+          },
+          {
+            "label": "공간 대여",
+            "href": "/spaces"
+          },
+          {
+            "label": "신청 · 문의",
+            "href": "/apply/program"
+          },
+          {
+            "label": "예약 하기",
+            "href": "/apply/space"
+          },
+          {
+            "label": "예약 하기",
+            "href": "/apply/space"
+          },
+          {
+            "label": "예약 하기",
+            "href": "/apply/space"
+          },
+          {
+            "label": "예약 하기",
+            "href": "/apply/space"
+          }
+        ]
+      },
+      "responsive": [
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "height": 6176,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 6322,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "height": 4366,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "height": 3436,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "height": 3436,
+          "overflow": [],
+          "textClipping": []
+        }
+      ],
+      "comparisonHeight": 3595
+    },
+    {
+      "route": "/apply/program",
+      "name": "apply-program",
+      "status": 200,
+      "sourceHeight": 2235,
+      "actualHeight": 2235,
+      "normalizedRMSE": 0.06855943258971524,
+      "desktop": {
+        "title": "강좌 신청 | 보통의 인문학",
+        "lang": "ko",
+        "h1": 1,
+        "fonts": [
+          {
+            "family": "cafe",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "cafe",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "cafe",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "cafe Fallback",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "jandari",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "jandari Fallback",
+            "weight": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "images": [],
+        "unlabelled": [],
+        "sections": [
+          {
+            "class": "program-application-hero",
+            "y": 130,
+            "height": 350,
+            "bottom": 480
+          },
+          {
+            "class": "program-application-content",
+            "y": 480,
+            "height": 1555,
+            "bottom": 2035
+          },
+          {
+            "class": "site-footer",
+            "y": 2035,
+            "height": 200,
+            "bottom": 2235
+          }
+        ],
+        "links": [
+          {
+            "label": "보통의 인문학;",
+            "href": "/"
+          },
+          {
+            "label": "사업 소개",
+            "href": "/about"
+          },
+          {
+            "label": "세미나 · 강좌",
+            "href": "/programs"
+          },
+          {
+            "label": "콘텐츠 아카이브",
+            "href": "/archive"
+          },
+          {
+            "label": "공간 대여",
+            "href": "/spaces"
+          },
+          {
+            "label": "신청 · 문의",
+            "href": "/apply/program"
+          },
+          {
+            "label": "강좌 신청",
+            "href": "/apply/program"
+          },
+          {
+            "label": "대관 신청",
+            "href": "/apply/space"
+          },
+          {
+            "label": "문의 하기",
+            "href": "/contact"
+          },
+          {
+            "label": "세미나 · 강좌 둘러보기",
+            "href": "/programs"
+          }
+        ]
+      },
+      "responsive": [
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "height": 2217,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 2167,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "height": 2235,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "height": 2235,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "height": 2235,
+          "overflow": [],
+          "textClipping": []
+        }
+      ]
+    },
+    {
+      "route": "/apply/space",
+      "name": "apply-space",
+      "status": 200,
+      "sourceHeight": 2363,
+      "actualHeight": 2363,
+      "normalizedRMSE": 0.06564195318184975,
+      "desktop": {
+        "title": "대관 신청 | 보통의 인문학",
+        "lang": "ko",
+        "h1": 1,
+        "fonts": [
+          {
+            "family": "cafe",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "cafe",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "cafe",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "cafe Fallback",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "jandari",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "jandari Fallback",
+            "weight": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "images": [],
+        "unlabelled": [],
+        "sections": [
+          {
+            "class": "space-application-hero",
+            "y": 130,
+            "height": 350,
+            "bottom": 480
+          },
+          {
+            "class": "space-application-content",
+            "y": 480,
+            "height": 1683,
+            "bottom": 2163
+          },
+          {
+            "class": "site-footer",
+            "y": 2163,
+            "height": 200,
+            "bottom": 2363
+          }
+        ],
+        "links": [
+          {
+            "label": "보통의 인문학;",
+            "href": "/"
+          },
+          {
+            "label": "사업 소개",
+            "href": "/about"
+          },
+          {
+            "label": "세미나 · 강좌",
+            "href": "/programs"
+          },
+          {
+            "label": "콘텐츠 아카이브",
+            "href": "/archive"
+          },
+          {
+            "label": "공간 대여",
+            "href": "/spaces"
+          },
+          {
+            "label": "신청 · 문의",
+            "href": "/apply/program"
+          },
+          {
+            "label": "강좌 신청",
+            "href": "/apply/program"
+          },
+          {
+            "label": "대관 신청",
+            "href": "/apply/space"
+          },
+          {
+            "label": "문의 하기",
+            "href": "/contact"
+          },
+          {
+            "label": "공간 둘러보기",
+            "href": "/spaces"
+          }
+        ]
+      },
+      "responsive": [
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "height": 2246,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 2246,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "height": 2363,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "height": 2363,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "height": 2363,
+          "overflow": [],
+          "textClipping": []
+        }
+      ]
+    },
+    {
+      "route": "/contact",
+      "name": "contact",
+      "status": 200,
+      "sourceHeight": 1917,
+      "actualHeight": 1917,
+      "normalizedRMSE": 0.062353665856675296,
+      "desktop": {
+        "title": "문의 하기 | 보통의 인문학",
+        "lang": "ko",
+        "h1": 1,
+        "fonts": [
+          {
+            "family": "cafe",
+            "weight": "300",
+            "status": "loaded"
+          },
+          {
+            "family": "cafe",
+            "weight": "400",
+            "status": "loaded"
+          },
+          {
+            "family": "cafe",
+            "weight": "700",
+            "status": "loaded"
+          },
+          {
+            "family": "cafe Fallback",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "jandari",
+            "weight": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "jandari Fallback",
+            "weight": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "images": [],
+        "unlabelled": [],
+        "sections": [
+          {
+            "class": "contact-hero",
+            "y": 130,
+            "height": 350,
+            "bottom": 480
+          },
+          {
+            "class": "contact-content",
+            "y": 480,
+            "height": 1237,
+            "bottom": 1717
+          },
+          {
+            "class": "site-footer",
+            "y": 1717,
+            "height": 200,
+            "bottom": 1917
+          }
+        ],
+        "links": [
+          {
+            "label": "보통의 인문학;",
+            "href": "/"
+          },
+          {
+            "label": "사업 소개",
+            "href": "/about"
+          },
+          {
+            "label": "세미나 · 강좌",
+            "href": "/programs"
+          },
+          {
+            "label": "콘텐츠 아카이브",
+            "href": "/archive"
+          },
+          {
+            "label": "공간 대여",
+            "href": "/spaces"
+          },
+          {
+            "label": "신청 · 문의",
+            "href": "/apply/program"
+          },
+          {
+            "label": "강좌 신청",
+            "href": "/apply/program"
+          },
+          {
+            "label": "대관 신청",
+            "href": "/apply/space"
+          },
+          {
+            "label": "문의 하기",
+            "href": "/contact"
+          }
+        ]
+      },
+      "responsive": [
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "height": 1812,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 1812,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "height": 1917,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "height": 1917,
+          "overflow": [],
+          "textClipping": []
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "height": 1917,
+          "overflow": [],
+          "textClipping": []
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "href": "/",
+      "status": 200
+    },
+    {
+      "href": "/about",
+      "status": 200
+    },
+    {
+      "href": "/programs",
+      "status": 200
+    },
+    {
+      "href": "/archive",
+      "status": 200
+    },
+    {
+      "href": "/spaces",
+      "status": 200
+    },
+    {
+      "href": "/apply/program",
+      "status": 200
+    },
+    {
+      "href": "/contact",
+      "status": 200
+    },
+    {
+      "href": "/apply/space",
+      "status": 200
+    }
+  ],
+  "navigation": [
+    {
+      "href": "/about",
+      "ok": true
+    },
+    {
+      "href": "/programs",
+      "ok": true
+    },
+    {
+      "href": "/archive",
+      "ok": true
+    },
+    {
+      "href": "/spaces",
+      "ok": true
+    },
+    {
+      "href": "/apply/program",
+      "ok": true
+    },
+    {
+      "href": "/apply/space",
+      "ok": true
+    },
+    {
+      "href": "/contact",
+      "ok": true
+    },
+    {
+      "href": "/apply/program",
+      "ok": true
+    }
+  ],
+  "forms": [
+    {
+      "route": "/apply/program",
+      "fields": [
+        {
+          "name": "applicant",
+          "type": "text",
+          "required": true,
+          "pattern": "",
+          "label": "신청자 혹은 신청 단체"
+        },
+        {
+          "name": "phone",
+          "type": "tel",
+          "required": true,
+          "pattern": "0[0-9]{1,2}-?[0-9]{3,4}-?[0-9]{4}",
+          "label": "연락처"
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "required": true,
+          "pattern": "",
+          "label": "이메일"
+        },
+        {
+          "name": "course",
+          "type": "select-one",
+          "required": true,
+          "pattern": "",
+          "label": "신청 강좌"
+        },
+        {
+          "name": "time",
+          "type": "datetime-local",
+          "required": true,
+          "pattern": "",
+          "label": "신청 시간"
+        },
+        {
+          "name": "count",
+          "type": "number",
+          "required": true,
+          "pattern": "",
+          "label": "참석 인원"
+        },
+        {
+          "name": "attendees",
+          "type": "text",
+          "required": false,
+          "pattern": "",
+          "label": "참석자 명단"
+        },
+        {
+          "name": "notes",
+          "type": "textarea",
+          "required": false,
+          "pattern": "",
+          "label": "특이 사항"
+        },
+        {
+          "name": "privacyConsent",
+          "type": "checkbox",
+          "required": true,
+          "pattern": "",
+          "label": "개인정보 수집 및 이용에 동의합니다."
+        }
+      ],
+      "checks": {
+        "required": true,
+        "invalidPhoneRejected": true,
+        "invalidEmailRejected": true,
+        "phoneFeedback": true,
+        "invalidDateRejected": true,
+        "positiveCount": true,
+        "consentRequired": true,
+        "keyboardConsent": true,
+        "notice": [
+          "신청 접수 기능을 준비 중입니다. 입력하신 내용은 전송되거나 저장되지 않았습니다."
+        ],
+        "requests": [],
+        "consoleCount": 0,
+        "storage": {
+          "local": 0,
+          "session": 0,
+          "writes": 0
+        }
+      }
+    },
+    {
+      "route": "/apply/space",
+      "fields": [
+        {
+          "name": "applicant",
+          "type": "text",
+          "required": true,
+          "pattern": "",
+          "label": "신청자 혹은 신청 단체"
+        },
+        {
+          "name": "phone",
+          "type": "tel",
+          "required": true,
+          "pattern": "0[0-9]{1,2}-?[0-9]{3,4}-?[0-9]{4}",
+          "label": "연락처"
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "required": true,
+          "pattern": "",
+          "label": "이메일"
+        },
+        {
+          "name": "purpose",
+          "type": "text",
+          "required": true,
+          "pattern": "",
+          "label": "공간 이용 목적(세미나/행사 주제)"
+        },
+        {
+          "name": "startTime",
+          "type": "datetime-local",
+          "required": true,
+          "pattern": "",
+          "label": "시작 시간"
+        },
+        {
+          "name": "endTime",
+          "type": "datetime-local",
+          "required": true,
+          "pattern": "",
+          "label": "끝나는 시간"
+        },
+        {
+          "name": "count",
+          "type": "number",
+          "required": true,
+          "pattern": "",
+          "label": "참석 인원"
+        },
+        {
+          "name": "attendees",
+          "type": "file",
+          "required": true,
+          "pattern": "",
+          "label": "회원/참석자 명단"
+        },
+        {
+          "name": "request",
+          "type": "textarea",
+          "required": false,
+          "pattern": "",
+          "label": "요청 사항"
+        },
+        {
+          "name": "privacyConsent",
+          "type": "checkbox",
+          "required": true,
+          "pattern": "",
+          "label": "개인정보 수집 및 이용에 동의합니다."
+        }
+      ],
+      "checks": {
+        "required": true,
+        "invalidPhoneRejected": true,
+        "invalidEmailRejected": true,
+        "phoneFeedback": true,
+        "fileAttachment": true,
+        "positiveCount": true,
+        "consentRequired": true,
+        "keyboardConsent": true,
+        "timeOrder": true,
+        "notice": [
+          "qa-attendees.txt",
+          "현재 신청 접수 기능을 준비 중입니다. 입력한 내용과 첨부파일은 전송되거나 저장되지 않았습니다."
+        ],
+        "requests": [],
+        "consoleCount": 0,
+        "storage": {
+          "local": 0,
+          "session": 0,
+          "writes": 0
+        }
+      }
+    },
+    {
+      "route": "/contact",
+      "fields": [
+        {
+          "name": "name",
+          "type": "text",
+          "required": true,
+          "pattern": "",
+          "label": "이름"
+        },
+        {
+          "name": "company",
+          "type": "text",
+          "required": false,
+          "pattern": "",
+          "label": "회사/소속"
+        },
+        {
+          "name": "phone",
+          "type": "tel",
+          "required": true,
+          "pattern": "0[0-9]{1,2}-?[0-9]{3,4}-?[0-9]{4}",
+          "label": "연락처"
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "required": true,
+          "pattern": "",
+          "label": "이메일"
+        },
+        {
+          "name": "message",
+          "type": "textarea",
+          "required": true,
+          "pattern": "",
+          "label": "문의 내용"
+        },
+        {
+          "name": "privacyConsent",
+          "type": "checkbox",
+          "required": true,
+          "pattern": "",
+          "label": "개인정보 수집 및 이용에 동의합니다."
+        }
+      ],
+      "checks": {
+        "required": true,
+        "invalidPhoneRejected": true,
+        "invalidEmailRejected": true,
+        "phoneFeedback": true,
+        "consentRequired": true,
+        "keyboardConsent": true,
+        "notice": [
+          "현재 문의 접수 기능을 준비 중입니다"
+        ],
+        "requests": [],
+        "consoleCount": 0,
+        "storage": {
+          "local": 0,
+          "session": 0,
+          "writes": 0
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "failures": []
+}

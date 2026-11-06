@@ -1,0 +1,30 @@
+[
+  {
+    "file": "Cafe24PROSlim-Light.woff2",
+    "reference": "https://cdn.jsdelivr.net/gh/projectnoonnu/2511-1@1.0/Cafe24PROSlim-Light.woff2",
+    "localSHA256": "AD8D83F0DA09659CD1C530EA933A240E18A9380596C8877EECFB82B53B667B22",
+    "referenceSHA256": "AD8D83F0DA09659CD1C530EA933A240E18A9380596C8877EECFB82B53B667B22",
+    "identical": true
+  },
+  {
+    "file": "Cafe24PROSlim-Regular.woff2",
+    "reference": "https://cdn.jsdelivr.net/gh/projectnoonnu/2511-1@1.0/Cafe24PROSlim-Regular.woff2",
+    "localSHA256": "8946DC8C4249A5F0A71E9B48150C2C83B46281CBA97F40543173D9E627E8EB5C",
+    "referenceSHA256": "8946DC8C4249A5F0A71E9B48150C2C83B46281CBA97F40543173D9E627E8EB5C",
+    "identical": true
+  },
+  {
+    "file": "Cafe24PROSlim-Bold.woff2",
+    "reference": "https://cdn.jsdelivr.net/gh/projectnoonnu/2511-1@1.0/Cafe24PROSlim-Bold.woff2",
+    "localSHA256": "EAB7BD3AB703A99F475B839C4DD2D6D77AA103B3337F1D8A8B4075C38F5A7FA7",
+    "referenceSHA256": "EAB7BD3AB703A99F475B839C4DD2D6D77AA103B3337F1D8A8B4075C38F5A7FA7",
+    "identical": true
+  },
+  {
+    "file": "HSJandari.woff2",
+    "reference": "https://cdn.jsdelivr.net/gh/projectnoonnu/2510-2@1.0/HSJandari.woff2",
+    "localSHA256": "66D8E9FCD150C618E1D4264914A4B99433C7F5696B0E1BC631E3AFE74C434545",
+    "referenceSHA256": "66D8E9FCD150C618E1D4264914A4B99433C7F5696B0E1BC631E3AFE74C434545",
+    "identical": true
+  }
+]

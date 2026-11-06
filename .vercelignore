@@ -1,0 +1,11 @@
+# Local QA evidence and design references are not runtime assets.
+visual-review/
+이미지 소스/
+QA_REPORT.md
+AGENTS.md
+node_modules/
+.next/
+.git/
+.vercel/
+.env*
+*.log

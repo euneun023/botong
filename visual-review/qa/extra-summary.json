@@ -1,0 +1,545 @@
+{
+  "cta": [
+    {
+      "from": "/",
+      "to": "/about",
+      "ok": true
+    },
+    {
+      "from": "/about",
+      "to": "/apply/program",
+      "ok": true
+    },
+    {
+      "from": "/about",
+      "to": "/programs",
+      "ok": true
+    },
+    {
+      "from": "/about",
+      "to": "/archive",
+      "ok": true
+    },
+    {
+      "from": "/about",
+      "to": "/spaces",
+      "ok": true
+    },
+    {
+      "from": "/programs",
+      "to": "/apply/program",
+      "ok": true
+    },
+    {
+      "from": "/archive",
+      "to": "/contact",
+      "ok": true
+    },
+    {
+      "from": "/spaces",
+      "to": "/apply/space",
+      "ok": true
+    },
+    {
+      "from": "/apply/program",
+      "to": "/apply/program",
+      "ok": true
+    },
+    {
+      "from": "/apply/program",
+      "to": "/apply/space",
+      "ok": true
+    },
+    {
+      "from": "/apply/program",
+      "to": "/contact",
+      "ok": true
+    },
+    {
+      "from": "/apply/program",
+      "to": "/programs",
+      "ok": true
+    },
+    {
+      "from": "/apply/space",
+      "to": "/apply/program",
+      "ok": true
+    },
+    {
+      "from": "/apply/space",
+      "to": "/apply/space",
+      "ok": true
+    },
+    {
+      "from": "/apply/space",
+      "to": "/contact",
+      "ok": true
+    },
+    {
+      "from": "/apply/space",
+      "to": "/spaces",
+      "ok": true
+    },
+    {
+      "from": "/contact",
+      "to": "/apply/program",
+      "ok": true
+    },
+    {
+      "from": "/contact",
+      "to": "/apply/space",
+      "ok": true
+    },
+    {
+      "from": "/contact",
+      "to": "/contact",
+      "ok": true
+    }
+  ],
+  "keyboard": [
+    {
+      "route": "/",
+      "firstFocus": {
+        "tag": "A",
+        "href": "/",
+        "outline": "auto"
+      }
+    },
+    {
+      "route": "/about",
+      "firstFocus": {
+        "tag": "A",
+        "href": "/",
+        "outline": "auto"
+      }
+    },
+    {
+      "route": "/programs",
+      "firstFocus": {
+        "tag": "A",
+        "href": "/",
+        "outline": "auto"
+      }
+    },
+    {
+      "route": "/archive",
+      "firstFocus": {
+        "tag": "A",
+        "href": "/",
+        "outline": "auto"
+      }
+    },
+    {
+      "route": "/spaces",
+      "firstFocus": {
+        "tag": "A",
+        "href": "/",
+        "outline": "auto"
+      }
+    },
+    {
+      "route": "/apply/program",
+      "firstFocus": {
+        "tag": "A",
+        "href": "/",
+        "outline": "auto"
+      }
+    },
+    {
+      "route": "/apply/space",
+      "firstFocus": {
+        "tag": "A",
+        "href": "/",
+        "outline": "auto"
+      }
+    },
+    {
+      "route": "/contact",
+      "firstFocus": {
+        "tag": "A",
+        "href": "/",
+        "outline": "auto"
+      }
+    }
+  ],
+  "desktopRegression": [
+    {
+      "route": "/",
+      "beforeHeight": 2085,
+      "afterHeight": 2085,
+      "changedChannels": 0,
+      "visualPixelsIdentical": true
+    },
+    {
+      "route": "/about",
+      "beforeHeight": 2496,
+      "afterHeight": 2496,
+      "changedChannels": 0,
+      "visualPixelsIdentical": true
+    },
+    {
+      "route": "/programs",
+      "beforeHeight": 2721,
+      "afterHeight": 2721,
+      "changedChannels": 0,
+      "visualPixelsIdentical": true
+    },
+    {
+      "route": "/archive",
+      "beforeHeight": 2090,
+      "afterHeight": 2090,
+      "changedChannels": 0,
+      "visualPixelsIdentical": true
+    },
+    {
+      "route": "/spaces",
+      "beforeHeight": 3595,
+      "afterHeight": 3436,
+      "changedChannels": 0,
+      "visualPixelsIdentical": true
+    },
+    {
+      "route": "/apply/program",
+      "beforeHeight": 2235,
+      "afterHeight": 2235,
+      "changedChannels": 2027,
+      "visualPixelsIdentical": false
+    },
+    {
+      "route": "/apply/space",
+      "beforeHeight": 2363,
+      "afterHeight": 2363,
+      "changedChannels": 0,
+      "visualPixelsIdentical": true
+    },
+    {
+      "route": "/contact",
+      "beforeHeight": 1917,
+      "afterHeight": 1917,
+      "changedChannels": 0,
+      "visualPixelsIdentical": true
+    }
+  ],
+  "accessibility": [
+    {
+      "route": "/",
+      "main": 1,
+      "h1": 1,
+      "lang": "ko",
+      "skipLink": false,
+      "smallTargets": [
+        "로그인",
+        "회원가입"
+      ],
+      "privacyKeyboard": true,
+      "missingImageAlt": 0
+    },
+    {
+      "route": "/about",
+      "main": 1,
+      "h1": 1,
+      "lang": "ko",
+      "skipLink": false,
+      "smallTargets": [
+        "로그인",
+        "회원가입"
+      ],
+      "privacyKeyboard": true,
+      "missingImageAlt": 0
+    },
+    {
+      "route": "/programs",
+      "main": 1,
+      "h1": 1,
+      "lang": "ko",
+      "skipLink": false,
+      "smallTargets": [
+        "로그인",
+        "회원가입"
+      ],
+      "privacyKeyboard": true,
+      "missingImageAlt": 0
+    },
+    {
+      "route": "/archive",
+      "main": 1,
+      "h1": 1,
+      "lang": "ko",
+      "skipLink": false,
+      "smallTargets": [
+        "로그인",
+        "회원가입"
+      ],
+      "privacyKeyboard": true,
+      "missingImageAlt": 0
+    },
+    {
+      "route": "/spaces",
+      "main": 1,
+      "h1": 1,
+      "lang": "ko",
+      "skipLink": false,
+      "smallTargets": [
+        "로그인",
+        "회원가입"
+      ],
+      "privacyKeyboard": true,
+      "missingImageAlt": 0
+    },
+    {
+      "route": "/apply/program",
+      "main": 1,
+      "h1": 1,
+      "lang": "ko",
+      "skipLink": false,
+      "smallTargets": [
+        "로그인",
+        "회원가입",
+        "강좌 신청",
+        "대관 신청",
+        "문의 하기"
+      ],
+      "privacyKeyboard": true,
+      "missingImageAlt": 0
+    },
+    {
+      "route": "/apply/space",
+      "main": 1,
+      "h1": 1,
+      "lang": "ko",
+      "skipLink": false,
+      "smallTargets": [
+        "로그인",
+        "회원가입",
+        "강좌 신청",
+        "대관 신청",
+        "문의 하기"
+      ],
+      "privacyKeyboard": true,
+      "missingImageAlt": 0
+    },
+    {
+      "route": "/contact",
+      "main": 1,
+      "h1": 1,
+      "lang": "ko",
+      "skipLink": false,
+      "smallTargets": [
+        "로그인",
+        "회원가입",
+        "강좌 신청",
+        "대관 신청",
+        "문의 하기"
+      ],
+      "privacyKeyboard": true,
+      "missingImageAlt": 0
+    }
+  ],
+  "fontFiles": [
+    {
+      "route": "/",
+      "faces": [
+        {
+          "family": "cafe",
+          "weight": "300",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "700",
+          "status": "loaded"
+        },
+        {
+          "family": "jandari",
+          "weight": "normal",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "route": "/about",
+      "faces": [
+        {
+          "family": "cafe",
+          "weight": "300",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "700",
+          "status": "loaded"
+        },
+        {
+          "family": "jandari",
+          "weight": "normal",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "route": "/programs",
+      "faces": [
+        {
+          "family": "cafe",
+          "weight": "300",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "700",
+          "status": "loaded"
+        },
+        {
+          "family": "jandari",
+          "weight": "normal",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "route": "/archive",
+      "faces": [
+        {
+          "family": "cafe",
+          "weight": "300",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "700",
+          "status": "loaded"
+        },
+        {
+          "family": "jandari",
+          "weight": "normal",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "route": "/spaces",
+      "faces": [
+        {
+          "family": "cafe",
+          "weight": "300",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "700",
+          "status": "loaded"
+        },
+        {
+          "family": "jandari",
+          "weight": "normal",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "route": "/apply/program",
+      "faces": [
+        {
+          "family": "cafe",
+          "weight": "300",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "700",
+          "status": "loaded"
+        },
+        {
+          "family": "jandari",
+          "weight": "normal",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "route": "/apply/space",
+      "faces": [
+        {
+          "family": "cafe",
+          "weight": "300",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "700",
+          "status": "loaded"
+        },
+        {
+          "family": "jandari",
+          "weight": "normal",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "route": "/contact",
+      "faces": [
+        {
+          "family": "cafe",
+          "weight": "300",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "700",
+          "status": "loaded"
+        },
+        {
+          "family": "jandari",
+          "weight": "normal",
+          "status": "loaded"
+        }
+      ]
+    }
+  ],
+  "spacesComparison": {
+    "sourceHeight": 3436,
+    "height": 3595,
+    "normalizedRMSE": 0.06295948468044595
+  }
+}

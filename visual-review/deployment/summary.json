@@ -1,0 +1,103 @@
+{
+  "assetCounts": {
+    "public": 37,
+    "이미지 소스": 41,
+    "app/fonts": 4,
+    "app": 1,
+    "visual-review": 210
+  },
+  "unreferencedPublic": [
+    "public/file.svg",
+    "public/globe.svg",
+    "public/next.svg",
+    "public/vercel.svg",
+    "public/window.svg"
+  ],
+  "routes": [
+    {
+      "route": "/",
+      "status": 200
+    },
+    {
+      "route": "/about",
+      "status": 200
+    },
+    {
+      "route": "/programs",
+      "status": 200
+    },
+    {
+      "route": "/archive",
+      "status": 200
+    },
+    {
+      "route": "/spaces",
+      "status": 200
+    },
+    {
+      "route": "/apply/program",
+      "status": 200
+    },
+    {
+      "route": "/apply/space",
+      "status": 200
+    },
+    {
+      "route": "/contact",
+      "status": 200
+    }
+  ],
+  "forms": [
+    {
+      "route": "/apply/program",
+      "notice": [
+        "신청 접수 기능을 준비 중입니다. 입력하신 내용은 전송되거나 저장되지 않았습니다."
+      ],
+      "requests": [],
+      "consoleOutputCount": 0,
+      "storage": {
+        "local": 0,
+        "session": 0,
+        "writes": 0
+      },
+      "initialReadyNoticeVisible": false
+    },
+    {
+      "route": "/apply/space",
+      "notice": [
+        "deployment-check.txt",
+        "현재 신청 접수 기능을 준비 중입니다. 입력한 내용과 첨부파일은 전송되거나 저장되지 않았습니다."
+      ],
+      "requests": [],
+      "consoleOutputCount": 0,
+      "storage": {
+        "local": 0,
+        "session": 0,
+        "writes": 0
+      },
+      "initialReadyNoticeVisible": false
+    },
+    {
+      "route": "/contact",
+      "notice": [
+        "현재 문의 접수 기능을 준비 중입니다"
+      ],
+      "requests": [],
+      "consoleOutputCount": 0,
+      "storage": {
+        "local": 0,
+        "session": 0,
+        "writes": 0
+      },
+      "initialReadyNoticeVisible": false
+    }
+  ],
+  "browserErrors": [],
+  "brokenReferences": [],
+  "secretScan": {
+    "scope": "current tracked text files and app/components/data; no historical blob scan",
+    "files": 37,
+    "findings": []
+  },
+  "trackedSensitiveOrBuildFiles": []
+}

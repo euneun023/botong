@@ -1,0 +1,144 @@
+{
+  "phase": "after",
+  "rmse": 0.062353665856675296,
+  "layout": {
+    ".site-header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 80
+    },
+    ".application-nav": {
+      "x": 0,
+      "y": 80,
+      "width": 1440,
+      "height": 50
+    },
+    ".contact-hero": {
+      "x": 0,
+      "y": 130,
+      "width": 1440,
+      "height": 350
+    },
+    ".contact-content": {
+      "x": 120,
+      "y": 480,
+      "width": 1200,
+      "height": 1237
+    },
+    ".contact-field input": {
+      "x": 120,
+      "y": 542,
+      "width": 1200,
+      "height": 48
+    },
+    ".contact-field textarea": {
+      "x": 120,
+      "y": 966,
+      "width": 1200,
+      "height": 140
+    },
+    ".contact-privacy-policy": {
+      "x": 120,
+      "y": 1166,
+      "width": 1200,
+      "height": 337
+    },
+    ".contact-submit": {
+      "x": 120,
+      "y": 1561,
+      "width": 1200,
+      "height": 56
+    },
+    ".site-footer": {
+      "x": 0,
+      "y": 1717,
+      "width": 1440,
+      "height": 200
+    }
+  },
+  "formTests": "passed: required, phone, email, multiline, consent, keyboard, notice, no request, no storage",
+  "regressions": [
+    {
+      "route": "/",
+      "status": 200,
+      "height": 2085,
+      "baseline": "apply-space-home-regression.png",
+      "changedChannels": 10978
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "height": 2496,
+      "baseline": "apply-space-about-regression.png",
+      "changedChannels": 11729
+    },
+    {
+      "route": "/programs",
+      "status": 200,
+      "height": 2721,
+      "baseline": "apply-space-programs-regression.png",
+      "changedChannels": -1
+    },
+    {
+      "route": "/archive",
+      "status": 200,
+      "height": 2090,
+      "baseline": "apply-space-archive-regression.png",
+      "changedChannels": 13468
+    },
+    {
+      "route": "/spaces",
+      "status": 200,
+      "height": 3595,
+      "baseline": "apply-space-spaces-regression.png",
+      "changedChannels": -1
+    },
+    {
+      "route": "/apply/program",
+      "status": 200,
+      "height": 2235,
+      "baseline": "apply-space-program-regression.png",
+      "changedChannels": 1260
+    },
+    {
+      "route": "/apply/space",
+      "status": 200,
+      "height": 2363,
+      "baseline": "apply-space-after.png",
+      "changedChannels": 1260
+    }
+  ],
+  "navigation": [
+    {
+      "route": "/apply/program",
+      "current": "/apply/program"
+    },
+    {
+      "route": "/apply/space",
+      "current": "/apply/space"
+    },
+    {
+      "route": "/contact",
+      "current": "/contact"
+    }
+  ],
+  "mobile": [
+    {
+      "width": 375,
+      "scrollWidth": 375
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390
+    },
+    {
+      "width": 640,
+      "scrollWidth": 640
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768
+    }
+  ]
+}

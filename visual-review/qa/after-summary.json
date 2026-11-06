@@ -1,0 +1,356 @@
+{
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "height": 2085,
+      "rmse": 0.1244313274885998,
+      "overflow": [],
+      "clipping": []
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "height": 2496,
+      "rmse": 0.11355464886613525,
+      "overflow": [],
+      "clipping": []
+    },
+    {
+      "route": "/programs",
+      "status": 200,
+      "height": 2721,
+      "rmse": 0.11143968373722868,
+      "overflow": [],
+      "clipping": []
+    },
+    {
+      "route": "/archive",
+      "status": 200,
+      "height": 2090,
+      "rmse": 0.10888253099084824,
+      "overflow": [],
+      "clipping": []
+    },
+    {
+      "route": "/spaces",
+      "status": 200,
+      "height": 3436,
+      "rmse": 0.06439972820801387,
+      "overflow": [],
+      "clipping": []
+    },
+    {
+      "route": "/apply/program",
+      "status": 200,
+      "height": 2235,
+      "rmse": 0.06855943258971524,
+      "overflow": [],
+      "clipping": []
+    },
+    {
+      "route": "/apply/space",
+      "status": 200,
+      "height": 2363,
+      "rmse": 0.06564195318184975,
+      "overflow": [],
+      "clipping": []
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "height": 1917,
+      "rmse": 0.062353665856675296,
+      "overflow": [],
+      "clipping": []
+    }
+  ],
+  "links": [
+    {
+      "href": "/",
+      "status": 200
+    },
+    {
+      "href": "/about",
+      "status": 200
+    },
+    {
+      "href": "/programs",
+      "status": 200
+    },
+    {
+      "href": "/archive",
+      "status": 200
+    },
+    {
+      "href": "/spaces",
+      "status": 200
+    },
+    {
+      "href": "/apply/program",
+      "status": 200
+    },
+    {
+      "href": "/contact",
+      "status": 200
+    },
+    {
+      "href": "/apply/space",
+      "status": 200
+    }
+  ],
+  "forms": [
+    {
+      "route": "/apply/program",
+      "fields": [
+        {
+          "name": "applicant",
+          "type": "text",
+          "required": true,
+          "pattern": "",
+          "label": "신청자 혹은 신청 단체"
+        },
+        {
+          "name": "phone",
+          "type": "tel",
+          "required": true,
+          "pattern": "0[0-9]{1,2}-?[0-9]{3,4}-?[0-9]{4}",
+          "label": "연락처"
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "required": true,
+          "pattern": "",
+          "label": "이메일"
+        },
+        {
+          "name": "course",
+          "type": "select-one",
+          "required": true,
+          "pattern": "",
+          "label": "신청 강좌"
+        },
+        {
+          "name": "time",
+          "type": "datetime-local",
+          "required": true,
+          "pattern": "",
+          "label": "신청 시간"
+        },
+        {
+          "name": "count",
+          "type": "number",
+          "required": true,
+          "pattern": "",
+          "label": "참석 인원"
+        },
+        {
+          "name": "attendees",
+          "type": "text",
+          "required": false,
+          "pattern": "",
+          "label": "참석자 명단"
+        },
+        {
+          "name": "notes",
+          "type": "textarea",
+          "required": false,
+          "pattern": "",
+          "label": "특이 사항"
+        },
+        {
+          "name": "privacyConsent",
+          "type": "checkbox",
+          "required": true,
+          "pattern": "",
+          "label": "개인정보 수집 및 이용에 동의합니다."
+        }
+      ],
+      "checks": {
+        "required": true,
+        "invalidPhoneRejected": true,
+        "invalidEmailRejected": true,
+        "phoneFeedback": true,
+        "invalidDateRejected": true,
+        "positiveCount": true,
+        "consentRequired": true,
+        "keyboardConsent": true,
+        "notice": [
+          "신청 접수 기능을 준비 중입니다. 입력하신 내용은 전송되거나 저장되지 않았습니다."
+        ],
+        "requests": [],
+        "consoleCount": 0,
+        "storage": {
+          "local": 0,
+          "session": 0,
+          "writes": 0
+        }
+      }
+    },
+    {
+      "route": "/apply/space",
+      "fields": [
+        {
+          "name": "applicant",
+          "type": "text",
+          "required": true,
+          "pattern": "",
+          "label": "신청자 혹은 신청 단체"
+        },
+        {
+          "name": "phone",
+          "type": "tel",
+          "required": true,
+          "pattern": "0[0-9]{1,2}-?[0-9]{3,4}-?[0-9]{4}",
+          "label": "연락처"
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "required": true,
+          "pattern": "",
+          "label": "이메일"
+        },
+        {
+          "name": "purpose",
+          "type": "text",
+          "required": true,
+          "pattern": "",
+          "label": "공간 이용 목적(세미나/행사 주제)"
+        },
+        {
+          "name": "startTime",
+          "type": "datetime-local",
+          "required": true,
+          "pattern": "",
+          "label": "시작 시간"
+        },
+        {
+          "name": "endTime",
+          "type": "datetime-local",
+          "required": true,
+          "pattern": "",
+          "label": "끝나는 시간"
+        },
+        {
+          "name": "count",
+          "type": "number",
+          "required": true,
+          "pattern": "",
+          "label": "참석 인원"
+        },
+        {
+          "name": "attendees",
+          "type": "file",
+          "required": true,
+          "pattern": "",
+          "label": "회원/참석자 명단"
+        },
+        {
+          "name": "request",
+          "type": "textarea",
+          "required": false,
+          "pattern": "",
+          "label": "요청 사항"
+        },
+        {
+          "name": "privacyConsent",
+          "type": "checkbox",
+          "required": true,
+          "pattern": "",
+          "label": "개인정보 수집 및 이용에 동의합니다."
+        }
+      ],
+      "checks": {
+        "required": true,
+        "invalidPhoneRejected": true,
+        "invalidEmailRejected": true,
+        "phoneFeedback": true,
+        "fileAttachment": true,
+        "positiveCount": true,
+        "consentRequired": true,
+        "keyboardConsent": true,
+        "timeOrder": true,
+        "notice": [
+          "qa-attendees.txt",
+          "현재 신청 접수 기능을 준비 중입니다. 입력한 내용과 첨부파일은 전송되거나 저장되지 않았습니다."
+        ],
+        "requests": [],
+        "consoleCount": 0,
+        "storage": {
+          "local": 0,
+          "session": 0,
+          "writes": 0
+        }
+      }
+    },
+    {
+      "route": "/contact",
+      "fields": [
+        {
+          "name": "name",
+          "type": "text",
+          "required": true,
+          "pattern": "",
+          "label": "이름"
+        },
+        {
+          "name": "company",
+          "type": "text",
+          "required": false,
+          "pattern": "",
+          "label": "회사/소속"
+        },
+        {
+          "name": "phone",
+          "type": "tel",
+          "required": true,
+          "pattern": "0[0-9]{1,2}-?[0-9]{3,4}-?[0-9]{4}",
+          "label": "연락처"
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "required": true,
+          "pattern": "",
+          "label": "이메일"
+        },
+        {
+          "name": "message",
+          "type": "textarea",
+          "required": true,
+          "pattern": "",
+          "label": "문의 내용"
+        },
+        {
+          "name": "privacyConsent",
+          "type": "checkbox",
+          "required": true,
+          "pattern": "",
+          "label": "개인정보 수집 및 이용에 동의합니다."
+        }
+      ],
+      "checks": {
+        "required": true,
+        "invalidPhoneRejected": true,
+        "invalidEmailRejected": true,
+        "phoneFeedback": true,
+        "consentRequired": true,
+        "keyboardConsent": true,
+        "notice": [
+          "현재 문의 접수 기능을 준비 중입니다"
+        ],
+        "requests": [],
+        "consoleCount": 0,
+        "storage": {
+          "local": 0,
+          "session": 0,
+          "writes": 0
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "failures": []
+}

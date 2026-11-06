@@ -1,0 +1,109 @@
+{
+  "runtimeChanged": [],
+  "routes": [
+    {
+      "route": "/",
+      "status": 200
+    },
+    {
+      "route": "/about",
+      "status": 200
+    },
+    {
+      "route": "/programs",
+      "status": 200
+    },
+    {
+      "route": "/archive",
+      "status": 200
+    },
+    {
+      "route": "/spaces",
+      "status": 200
+    },
+    {
+      "route": "/apply/program",
+      "status": 200
+    },
+    {
+      "route": "/apply/space",
+      "status": 200
+    },
+    {
+      "route": "/contact",
+      "status": 200
+    }
+  ],
+  "missingReferences": [],
+  "consoleErrors": [],
+  "forms": [
+    {
+      "route": "/apply/program",
+      "initialReadyNoticeVisible": false,
+      "requests": 0,
+      "console": 0,
+      "storage": {
+        "local": 0,
+        "session": 0,
+        "writes": 0
+      }
+    },
+    {
+      "route": "/apply/space",
+      "initialReadyNoticeVisible": false,
+      "requests": 0,
+      "console": 0,
+      "storage": {
+        "local": 0,
+        "session": 0,
+        "writes": 0
+      }
+    },
+    {
+      "route": "/contact",
+      "initialReadyNoticeVisible": false,
+      "requests": 0,
+      "console": 0,
+      "storage": {
+        "local": 0,
+        "session": 0,
+        "writes": 0
+      }
+    }
+  ],
+  "fontHashes": [
+    {
+      "file": "Cafe24PROSlim-Light.woff2",
+      "identical": true
+    },
+    {
+      "file": "Cafe24PROSlim-Regular.woff2",
+      "identical": true
+    },
+    {
+      "file": "Cafe24PROSlim-Bold.woff2",
+      "identical": true
+    },
+    {
+      "file": "HSJandari.woff2",
+      "identical": true
+    }
+  ],
+  "assetCounts": {
+    "public": 37,
+    "이미지 소스": 41,
+    "app/fonts": 4,
+    "app": 1,
+    "visual-review": 210
+  },
+  "secretFindings": [],
+  "trackedSensitiveOrBuildFiles": [],
+  "productionAudit": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  }
+}

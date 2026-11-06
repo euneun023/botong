@@ -1,9 +1,9 @@
-type PrivacyConsentProps = { prefix: 'program' | 'space' };
+type PrivacyConsentProps = { prefix: 'program' | 'space' | 'contact' };
 
 export function PrivacyConsent({ prefix }: PrivacyConsentProps) {
   return <div className={`${prefix}-form-privacy`}>
     <h2>개인정보 수집 및 이용 동의</h2>
-    <div className={`${prefix}-privacy-policy`} aria-label="개인정보 처리방침">
+    <div className={`${prefix}-privacy-policy`} role="region" tabIndex={0} aria-label="개인정보 처리방침">
       <p>[개인정보 처리방침 전문]</p>
       <p>보통의 인문학(이하 &apos;회사&apos;라 한다)는 개인정보 보호법 제30조에 따라 정보 주체의 개인정보를 보호하고 이와 관련한 고충을 신속하고 원활하게 처리할 수 있도록 하기 위하여 다음과 같이 개인정보 처리지침을 수립, 공개합니다.</p>
       <p>1. 개인정보 수집 및 이용 목적<br />서비스 회원가입, 상담 신청 접수, 서비스 제공 및 운영, 이용자 문의 응대, 공지사항 전달</p>

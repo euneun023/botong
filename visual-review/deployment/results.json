@@ -1,0 +1,3348 @@
+{
+  "checked": "2026-11-06",
+  "git": {
+    "branch": "main",
+    "remote": "https://github.com/euneun023/botong.git",
+    "status": " M .gitignore\n M app/apply/program/program.css\n M app/archive/archive.css\n M app/globals.css\n M app/spaces/spaces.css\n M components/forms/PrivacyConsent.tsx\n M components/forms/ProgramApplicationForm.tsx\n M components/layout/SiteHeader.tsx\n?? .vercelignore\n?? QA_REPORT.md\n?? app/contact/\n?? components/forms/ContactForm.tsx\n?? visual-review/contact-about-baseline.png\n?? visual-review/contact-about-regression.png\n?? visual-review/contact-after-report.json\n?? visual-review/contact-after.png\n?? visual-review/contact-apply-program-baseline.png\n?? visual-review/contact-apply-program-regression.png\n?? visual-review/contact-apply-space-baseline.png\n?? visual-review/contact-apply-space-regression.png\n?? visual-review/contact-archive-baseline.png\n?? visual-review/contact-archive-regression.png\n?? visual-review/contact-before-report.json\n?? visual-review/contact-before.png\n?? visual-review/contact-diff-after.png\n?? visual-review/contact-home-baseline.png\n?? visual-review/contact-home-regression.png\n?? visual-review/contact-overlay-after.png\n?? visual-review/contact-programs-baseline.png\n?? visual-review/contact-programs-regression.png\n?? visual-review/contact-regression-report.json\n?? visual-review/contact-review.cjs\n?? visual-review/contact-side-by-side-after.png\n?? visual-review/contact-spaces-baseline.png\n?? visual-review/contact-spaces-regression.png\n?? visual-review/deployment/\n?? visual-review/qa-extra.cjs\n?? visual-review/qa/\n?? visual-review/site-qa.cjs\n"
+  },
+  "assetCounts": {
+    "public": 37,
+    "이미지 소스": 41,
+    "app/fonts": 4,
+    "app": 1,
+    "visual-review": 210
+  },
+  "assets": [
+    {
+      "path": "public/file.svg",
+      "bytes": 391,
+      "sha256": "2b67812c325c199a02536cdbeea0c593a72f707d323b72ee3e08dbab06753bd4",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "public/globe.svg",
+      "bytes": 1035,
+      "sha256": "b614b9bf183925957661ac851498fe1d8029fd43a62fbfed86f9e2624a57e7cf",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "public/images/archive/card 복사본.png",
+      "bytes": 91684,
+      "sha256": "c313e6e465fe8faa8daac452971ecfd4a55e4f3fe4e3ddf9c5fb8fe4c69f6a30",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/콘텐츠 아카이브/card 복사본.png"
+      ]
+    },
+    {
+      "path": "public/images/archive/card-1.png",
+      "bytes": 500498,
+      "sha256": "0b16a2d39fed0909c568d93253b5b13eaf1778f8a1dffce298291d5740899a77",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/콘텐츠 아카이브/card-1.png"
+      ]
+    },
+    {
+      "path": "public/images/archive/card-2.png",
+      "bytes": 597514,
+      "sha256": "8a8a537acd8be3a7fc320854050c1127632463ae0aeba08cfdcad0646b37bd0b",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/콘텐츠 아카이브/card-2.png"
+      ]
+    },
+    {
+      "path": "public/images/archive/card.png",
+      "bytes": 768898,
+      "sha256": "c7d1b47aff0334c0e05cee13db8b18f7d9578bb216130ebf9c29e1d7a2d6638a",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/콘텐츠 아카이브/card.png"
+      ]
+    },
+    {
+      "path": "public/images/home/book.png",
+      "bytes": 26011,
+      "sha256": "1bb2b98d41157d64be53f2a93e4f6fa86727b13170066e28cda22c0fcc872a77",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": []
+    },
+    {
+      "path": "public/images/programs/신규 프로그램_1.png",
+      "bytes": 20904,
+      "sha256": "796d7892a7d3b8087d614fd72ce576b780580346a4c10209d29f41c53279ffbd",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/세미나 강좌/신규 프로그램_1.png"
+      ]
+    },
+    {
+      "path": "public/images/programs/신규 프로그램_2.png",
+      "bytes": 21022,
+      "sha256": "33b949975549dcf4c5db0575e7fa5c79f766f43327c905f9aa622dcc71de5026",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/세미나 강좌/신규 프로그램_2.png"
+      ]
+    },
+    {
+      "path": "public/images/programs/지난 프로그램_1.png",
+      "bytes": 20905,
+      "sha256": "50d5295a2641bcb689a4311ba49d9f96954c6d636f08438993b3ee7405689bc0",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/세미나 강좌/지난 프로그램_1.png"
+      ]
+    },
+    {
+      "path": "public/images/programs/지난 프로그램_10.png",
+      "bytes": 18415,
+      "sha256": "0728b1f837ac27a7f146fb6440b949b38e05726e4c1dcc4a917d56a3d7336fa9",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/세미나 강좌/지난 프로그램_10.png"
+      ]
+    },
+    {
+      "path": "public/images/programs/지난 프로그램_11.png",
+      "bytes": 17432,
+      "sha256": "1baf80e24f8f44b45079250abea569355e159dca1c37243b4b99c398bfe2f634",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/세미나 강좌/지난 프로그램_11.png"
+      ]
+    },
+    {
+      "path": "public/images/programs/지난 프로그램_12.png",
+      "bytes": 18406,
+      "sha256": "5894f41d0a4617753e1b866ecde74901e76cab9de93d4759f696c324e6f62578",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/세미나 강좌/지난 프로그램_12.png"
+      ]
+    },
+    {
+      "path": "public/images/programs/지난 프로그램_2.png",
+      "bytes": 20411,
+      "sha256": "5231ceb3c9fd6a546e09e0e10643b0a7e9e20d9ef5da2abc6dc3dc6c5a564ec2",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/세미나 강좌/지난 프로그램_2.png"
+      ]
+    },
+    {
+      "path": "public/images/programs/지난 프로그램_3.png",
+      "bytes": 20452,
+      "sha256": "e90322c11dbeb04b5549743bc3fcef7ce1da0ca6fbae7d803560c93d1bf75017",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/세미나 강좌/지난 프로그램_3.png"
+      ]
+    },
+    {
+      "path": "public/images/programs/지난 프로그램_4.png",
+      "bytes": 19222,
+      "sha256": "2449a0bd64e84d989d1d1ae8fd0f467e2f77d2345827d5d6612a87c8bdfdd260",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/세미나 강좌/지난 프로그램_4.png"
+      ]
+    },
+    {
+      "path": "public/images/programs/지난 프로그램_5.png",
+      "bytes": 18933,
+      "sha256": "76042c587b0f4ac6fe14b69c4be318e4249e1701242265e31af13162e9de1e49",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/세미나 강좌/지난 프로그램_5.png"
+      ]
+    },
+    {
+      "path": "public/images/programs/지난 프로그램_6.png",
+      "bytes": 19214,
+      "sha256": "a68ef13c3bdc0620f20285393cc800564898a84bed6aa1e96d099dbf6887f4b2",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/세미나 강좌/지난 프로그램_6.png"
+      ]
+    },
+    {
+      "path": "public/images/programs/지난 프로그램_7.png",
+      "bytes": 20703,
+      "sha256": "496c5d81612745b30a4d732378239bfeae9e7511f073a6a3cfa5297c2b467093",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/세미나 강좌/지난 프로그램_7.png"
+      ]
+    },
+    {
+      "path": "public/images/programs/지난 프로그램_8.png",
+      "bytes": 18685,
+      "sha256": "65d4b42c88bf7426ff35556a75768a04a29e467411771eaf4f98dfae45eff095",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/세미나 강좌/지난 프로그램_8.png"
+      ]
+    },
+    {
+      "path": "public/images/programs/지난 프로그램_9.png",
+      "bytes": 16989,
+      "sha256": "15dc69751f348dd04651b161430269c0a0bb1c685c95f1417de80f59274f9d6d",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/세미나 강좌/지난 프로그램_9.png"
+      ]
+    },
+    {
+      "path": "public/images/spaces/강의실1.png",
+      "bytes": 2117319,
+      "sha256": "78708677e143c76213ea071d4d3cc8bfe430668e5ecda98b290b4e7b08d6f956",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/공간 대여/강의실1.png"
+      ]
+    },
+    {
+      "path": "public/images/spaces/강의실2.png",
+      "bytes": 2576115,
+      "sha256": "5de3ece9505a9b81bb8735aaa64bab7985018483718e31f1c886ed39f14c14a8",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/공간 대여/강의실2.png"
+      ]
+    },
+    {
+      "path": "public/images/spaces/강의실3.png",
+      "bytes": 2268721,
+      "sha256": "d4ce6238c18b23cc9405dd240227719fc796c4ea73ce687abf91d9c6ddec4714",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/공간 대여/강의실3.png"
+      ]
+    },
+    {
+      "path": "public/images/spaces/로비1.png",
+      "bytes": 2147856,
+      "sha256": "f2d41c6806ff9f1e15a8236c12226086995202f0fa287b99fbbdb97ce89c4662",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/공간 대여/로비1.png"
+      ]
+    },
+    {
+      "path": "public/images/spaces/로비2.png",
+      "bytes": 1960447,
+      "sha256": "326b7e87be6585c290d357828648a4260a6fb94d67616c9d1e04ca0ad3b241d1",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/공간 대여/로비2.png"
+      ]
+    },
+    {
+      "path": "public/images/spaces/로비3.png",
+      "bytes": 2092273,
+      "sha256": "179863640a74319f96d855b388397a32c8d26e6348ed4bd84ae7744863bb141a",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/공간 대여/로비3.png"
+      ]
+    },
+    {
+      "path": "public/images/spaces/룸1 2.png",
+      "bytes": 1840115,
+      "sha256": "5da40061e35bf875fe285496bed031d468739bdd3a8dba59b2a2406867d2127d",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/공간 대여/룸1 2.png"
+      ]
+    },
+    {
+      "path": "public/images/spaces/룸1.png",
+      "bytes": 1935656,
+      "sha256": "5cb6ebc02b6d4998750da30eaa5bc9208bd88132ba96182e68e200c668f6abbb",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/공간 대여/룸1.png"
+      ]
+    },
+    {
+      "path": "public/images/spaces/룸2.png",
+      "bytes": 1818546,
+      "sha256": "bf4209ae6d52a4892cd5ec56c0b9854ed46f045dccd02f38eb0ce599faf752c2",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/공간 대여/룸2.png"
+      ]
+    },
+    {
+      "path": "public/images/spaces/복도1.png",
+      "bytes": 1817277,
+      "sha256": "4755986b3408b34068d0bbd3d9e6fffdbf59b7ea53164aa91dcb2881312a010b",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/공간 대여/복도1.png"
+      ]
+    },
+    {
+      "path": "public/images/spaces/복도2.png",
+      "bytes": 1920900,
+      "sha256": "16a6672a8db405e4e1ba19e187ccd275ef75ed2aa98a29b8ec7be815a79d4909",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/공간 대여/복도2.png"
+      ]
+    },
+    {
+      "path": "public/images/spaces/복도3.png",
+      "bytes": 1787755,
+      "sha256": "8935e68aa4bf64ff10c31db54787d52c3e2a1dfdf990f9236e60ea134bda0f0d",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/공간 대여/복도3.png"
+      ]
+    },
+    {
+      "path": "public/images/spaces/세미나실1.png",
+      "bytes": 2062021,
+      "sha256": "9c25396e2d96cb9f070436b6dd83081f87593d9c11faa6878774e80f9124c815",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": [
+        "이미지 소스/공간 대여/세미나실1.png"
+      ]
+    },
+    {
+      "path": "public/next.svg",
+      "bytes": 1375,
+      "sha256": "55995dfad6ecb4945a1e856ddca03c5e16aa5bf13fd21b4df6a74ae79357bcfc",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "public/vercel.svg",
+      "bytes": 128,
+      "sha256": "f081337b2fee635b455b63275406a3e7f39d6a014e25ad90dab5a67e62a12ac4",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "public/window.svg",
+      "bytes": 385,
+      "sha256": "644768c4aaeb4767bce293344eeb0c125fb804a94d801440424072202d85e3a1",
+      "category": "public",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "이미지 소스/공간 대여/강의실1.png",
+      "bytes": 2117319,
+      "sha256": "78708677e143c76213ea071d4d3cc8bfe430668e5ecda98b290b4e7b08d6f956",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/spaces/강의실1.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/공간 대여/강의실2.png",
+      "bytes": 2576115,
+      "sha256": "5de3ece9505a9b81bb8735aaa64bab7985018483718e31f1c886ed39f14c14a8",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/spaces/강의실2.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/공간 대여/강의실3.png",
+      "bytes": 2268721,
+      "sha256": "d4ce6238c18b23cc9405dd240227719fc796c4ea73ce687abf91d9c6ddec4714",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/spaces/강의실3.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/공간 대여/로비1.png",
+      "bytes": 2147856,
+      "sha256": "f2d41c6806ff9f1e15a8236c12226086995202f0fa287b99fbbdb97ce89c4662",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/spaces/로비1.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/공간 대여/로비2.png",
+      "bytes": 1960447,
+      "sha256": "326b7e87be6585c290d357828648a4260a6fb94d67616c9d1e04ca0ad3b241d1",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/spaces/로비2.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/공간 대여/로비3.png",
+      "bytes": 2092273,
+      "sha256": "179863640a74319f96d855b388397a32c8d26e6348ed4bd84ae7744863bb141a",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/spaces/로비3.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/공간 대여/룸1 2.png",
+      "bytes": 1840115,
+      "sha256": "5da40061e35bf875fe285496bed031d468739bdd3a8dba59b2a2406867d2127d",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/spaces/룸1 2.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/공간 대여/룸1.png",
+      "bytes": 1935656,
+      "sha256": "5cb6ebc02b6d4998750da30eaa5bc9208bd88132ba96182e68e200c668f6abbb",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/spaces/룸1.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/공간 대여/룸2 2.png",
+      "bytes": 1938941,
+      "sha256": "9bc9f1633a3e1b10d99a22e504e90051a9ba9b2f7d6d5590c4985662704a6930",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "이미지 소스/공간 대여/룸2.png",
+      "bytes": 1818546,
+      "sha256": "bf4209ae6d52a4892cd5ec56c0b9854ed46f045dccd02f38eb0ce599faf752c2",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/spaces/룸2.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/공간 대여/복도1.png",
+      "bytes": 1817277,
+      "sha256": "4755986b3408b34068d0bbd3d9e6fffdbf59b7ea53164aa91dcb2881312a010b",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/spaces/복도1.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/공간 대여/복도2.png",
+      "bytes": 1920900,
+      "sha256": "16a6672a8db405e4e1ba19e187ccd275ef75ed2aa98a29b8ec7be815a79d4909",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/spaces/복도2.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/공간 대여/복도3.png",
+      "bytes": 1787755,
+      "sha256": "8935e68aa4bf64ff10c31db54787d52c3e2a1dfdf990f9236e60ea134bda0f0d",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/spaces/복도3.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/공간 대여/세미나실1.png",
+      "bytes": 2062021,
+      "sha256": "9c25396e2d96cb9f070436b6dd83081f87593d9c11faa6878774e80f9124c815",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/spaces/세미나실1.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/공간 대여/세미나실2.png",
+      "bytes": 1977925,
+      "sha256": "6c643bd6288ebd3474346c77c44f3e31de0ef09737b81af6bed330caeeec1cdb",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "이미지 소스/세미나 강좌/신규 프로그램_1.png",
+      "bytes": 20904,
+      "sha256": "796d7892a7d3b8087d614fd72ce576b780580346a4c10209d29f41c53279ffbd",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/programs/신규 프로그램_1.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/세미나 강좌/신규 프로그램_2.png",
+      "bytes": 21022,
+      "sha256": "33b949975549dcf4c5db0575e7fa5c79f766f43327c905f9aa622dcc71de5026",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/programs/신규 프로그램_2.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/세미나 강좌/지난 프로그램_1.png",
+      "bytes": 20905,
+      "sha256": "50d5295a2641bcb689a4311ba49d9f96954c6d636f08438993b3ee7405689bc0",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/programs/지난 프로그램_1.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/세미나 강좌/지난 프로그램_10.png",
+      "bytes": 18415,
+      "sha256": "0728b1f837ac27a7f146fb6440b949b38e05726e4c1dcc4a917d56a3d7336fa9",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/programs/지난 프로그램_10.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/세미나 강좌/지난 프로그램_11.png",
+      "bytes": 17432,
+      "sha256": "1baf80e24f8f44b45079250abea569355e159dca1c37243b4b99c398bfe2f634",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/programs/지난 프로그램_11.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/세미나 강좌/지난 프로그램_12.png",
+      "bytes": 18406,
+      "sha256": "5894f41d0a4617753e1b866ecde74901e76cab9de93d4759f696c324e6f62578",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/programs/지난 프로그램_12.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/세미나 강좌/지난 프로그램_2.png",
+      "bytes": 20411,
+      "sha256": "5231ceb3c9fd6a546e09e0e10643b0a7e9e20d9ef5da2abc6dc3dc6c5a564ec2",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/programs/지난 프로그램_2.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/세미나 강좌/지난 프로그램_3.png",
+      "bytes": 20452,
+      "sha256": "e90322c11dbeb04b5549743bc3fcef7ce1da0ca6fbae7d803560c93d1bf75017",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/programs/지난 프로그램_3.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/세미나 강좌/지난 프로그램_4.png",
+      "bytes": 19222,
+      "sha256": "2449a0bd64e84d989d1d1ae8fd0f467e2f77d2345827d5d6612a87c8bdfdd260",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/programs/지난 프로그램_4.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/세미나 강좌/지난 프로그램_5.png",
+      "bytes": 18933,
+      "sha256": "76042c587b0f4ac6fe14b69c4be318e4249e1701242265e31af13162e9de1e49",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/programs/지난 프로그램_5.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/세미나 강좌/지난 프로그램_6.png",
+      "bytes": 19214,
+      "sha256": "a68ef13c3bdc0620f20285393cc800564898a84bed6aa1e96d099dbf6887f4b2",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/programs/지난 프로그램_6.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/세미나 강좌/지난 프로그램_7.png",
+      "bytes": 20703,
+      "sha256": "496c5d81612745b30a4d732378239bfeae9e7511f073a6a3cfa5297c2b467093",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/programs/지난 프로그램_7.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/세미나 강좌/지난 프로그램_8.png",
+      "bytes": 18685,
+      "sha256": "65d4b42c88bf7426ff35556a75768a04a29e467411771eaf4f98dfae45eff095",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/programs/지난 프로그램_8.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/세미나 강좌/지난 프로그램_9.png",
+      "bytes": 16989,
+      "sha256": "15dc69751f348dd04651b161430269c0a0bb1c685c95f1417de80f59274f9d6d",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/programs/지난 프로그램_9.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/콘텐츠 아카이브/card 복사본.png",
+      "bytes": 91684,
+      "sha256": "c313e6e465fe8faa8daac452971ecfd4a55e4f3fe4e3ddf9c5fb8fe4c69f6a30",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/archive/card 복사본.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/콘텐츠 아카이브/card-1.png",
+      "bytes": 500498,
+      "sha256": "0b16a2d39fed0909c568d93253b5b13eaf1778f8a1dffce298291d5740899a77",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/archive/card-1.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/콘텐츠 아카이브/card-2.png",
+      "bytes": 597514,
+      "sha256": "8a8a537acd8be3a7fc320854050c1127632463ae0aeba08cfdcad0646b37bd0b",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/archive/card-2.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/콘텐츠 아카이브/card.png",
+      "bytes": 768898,
+      "sha256": "c7d1b47aff0334c0e05cee13db8b18f7d9578bb216130ebf9c29e1d7a2d6638a",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": [
+        "public/images/archive/card.png"
+      ]
+    },
+    {
+      "path": "이미지 소스/페이지별/1p_Home.png",
+      "bytes": 172755,
+      "sha256": "a2a352fc19d96c2b2fa1a1b83eff98fae9e20ac07bf8f68ca7b5ad869f2dba26",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "이미지 소스/페이지별/2p_사업 소개.png",
+      "bytes": 148120,
+      "sha256": "bdf089809bc1b46071366d0913171955538f0bd51c9e9343c2d28aaa63230256",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "이미지 소스/페이지별/3p_세미나・강좌.png",
+      "bytes": 167443,
+      "sha256": "2c499caa6902a13fdde39e07bb667cd82fde954f4c12747f364f0347b6c338c6",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "이미지 소스/페이지별/4p_콘텐츠 아카이브.png",
+      "bytes": 350145,
+      "sha256": "cafdaee3aaecd48291e4ad64523e3fdc07314034da3f13b88b436b4681f302a3",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "이미지 소스/페이지별/5p_공간 대여.png",
+      "bytes": 2471951,
+      "sha256": "66f738ea8a38120ec5dd3fbf60c041d2321398113a18db4768a2460c09d83ce1",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "이미지 소스/페이지별/6p_강좌 신청.png",
+      "bytes": 95195,
+      "sha256": "a88ab3c872353aab097b78940d39fcfed15530f36fb275d51c24d70b578eabfd",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "이미지 소스/페이지별/7p_대관 신청.png",
+      "bytes": 99079,
+      "sha256": "d48b1e126050c247b5565188f062c64c2a65d20371659a263b7a5f84e79818ae",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "이미지 소스/페이지별/8p_문의 하기.png",
+      "bytes": 83411,
+      "sha256": "09fb3f8f5cd1622b0478f12655d6ba376d917d306c28b2b52b12576c4c8373b3",
+      "category": "이미지 소스",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "app/fonts/Cafe24PROSlim-Bold.woff2",
+      "bytes": 156460,
+      "sha256": "eab7bd3ab703a99f475b839c4dd2d6d77aa103b3337f1d8a8b4075c38f5a7fa7",
+      "category": "app/fonts",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": []
+    },
+    {
+      "path": "app/fonts/Cafe24PROSlim-Light.woff2",
+      "bytes": 145096,
+      "sha256": "ad8d83f0da09659cd1c530ea933a240e18a9380596c8877eecfb82b53b667b22",
+      "category": "app/fonts",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": []
+    },
+    {
+      "path": "app/fonts/Cafe24PROSlim-Regular.woff2",
+      "bytes": 142572,
+      "sha256": "8946dc8c4249a5f0a71e9b48150c2c83b46281cba97f40543173d9e627e8eb5c",
+      "category": "app/fonts",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": []
+    },
+    {
+      "path": "app/fonts/HSJandari.woff2",
+      "bytes": 177140,
+      "sha256": "66d8e9fcd150c618e1d4264914a4b99433c7f5696b0e1bc631e3afe74c434545",
+      "category": "app/fonts",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/about-after.png",
+      "bytes": 157128,
+      "sha256": "01387d0f3cdf71492b237abaa9d9caf827c152bb52bcd21f91ddbd79334c5d45",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/about-before.png",
+      "bytes": 157160,
+      "sha256": "8de72ace78cbfb1b47f5d26cbb17b8ef7f74bd0dc9ef7f9569759d8eb747ec83",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/about-diff-after.png",
+      "bytes": 90180,
+      "sha256": "aa41d98900d2730c92647afab96b3751985d078434a27ff1d2218edd9926f8f4",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/about-diff-before.png",
+      "bytes": 92504,
+      "sha256": "d4fb82737c8acb0ca2905ee48384217f8bd173a5a4fecfeefcb44813234b1bc6",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/about-overlay-after.png",
+      "bytes": 338118,
+      "sha256": "7c0e96e10dfe3841dbcd087fa8b8ed8d5c1cef19d1e5603f6cbf4cd34c4ba379",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/about-overlay-before.png",
+      "bytes": 353241,
+      "sha256": "cdc2880db9f9be5b2b0776145bd6bda0dafcaae1f4093a8f5a59b35325dce030",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/about-side-by-side-after.png",
+      "bytes": 386261,
+      "sha256": "b75c80a54c78b95ae0b92247cd121c2958bf921618a04f6667d546e16f950cbd",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/about-side-by-side-before.png",
+      "bytes": 386649,
+      "sha256": "16731478b99c39ed0a3a30aec6ec767d20c891ec47ede11137a5843502d7464f",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/about-styled.png",
+      "bytes": 157160,
+      "sha256": "8de72ace78cbfb1b47f5d26cbb17b8ef7f74bd0dc9ef7f9569759d8eb747ec83",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/apply-program-about-regression.png",
+      "bytes": 157128,
+      "sha256": "01387d0f3cdf71492b237abaa9d9caf827c152bb52bcd21f91ddbd79334c5d45",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/apply-program-after.png",
+      "bytes": 105563,
+      "sha256": "0e63dea573dc3a9372472cbba596b0dd9aa2e09ee25624cb6e0a76c12d206f3e",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/apply-program-archive-regression.png",
+      "bytes": 316893,
+      "sha256": "ba09b4ec5ffca8ecfefc9acf5c9eabdbec27d44fcaeb3be2001757b4224c0974",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/apply-program-before.png",
+      "bytes": 106954,
+      "sha256": "1d8a16e1db5df6510c7bf4ccd80099a311ee7dfe16eaaf4db808ff3e0aa4a521",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/apply-program-diff-after.png",
+      "bytes": 54147,
+      "sha256": "f45cd1fb80f5175efb344123cb4f32ff60ae5057acba6f6ba74982a22b268248",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/apply-program-home-regression.png",
+      "bytes": 147574,
+      "sha256": "aeb4877b5f54b211d65fecfca86e733e1c789bd1f4570176713b31bf87962ed9",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/apply-program-overlay-after.png",
+      "bytes": 204367,
+      "sha256": "60491455aea3be351cad6749b329c22494c61a8da9844356b99b716fba2ee0aa",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/apply-program-programs-regression.png",
+      "bytes": 214920,
+      "sha256": "09f577c67d16bff9ef85013977730c3f787d0be5aca17fc8e96fb18c2062068a",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/apply-program-side-by-side-after.png",
+      "bytes": 250581,
+      "sha256": "eb5514fb697863829ca7b09b278128362d1f05c6c9911a505139de693dc15375",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/apply-space-about-regression.png",
+      "bytes": 157128,
+      "sha256": "01387d0f3cdf71492b237abaa9d9caf827c152bb52bcd21f91ddbd79334c5d45",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/apply-space-after.png",
+      "bytes": 107487,
+      "sha256": "70bc76d8800cabbf72e22196c1a5affec0e50be0a68930f2147cfa2b7c1f054a",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/apply-space-archive-regression.png",
+      "bytes": 316893,
+      "sha256": "ba09b4ec5ffca8ecfefc9acf5c9eabdbec27d44fcaeb3be2001757b4224c0974",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/apply-space-before.png",
+      "bytes": 107489,
+      "sha256": "f83da791d407df6321d383c9053c22e5265bb9071aea397f0c7592ef5fad2611",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/apply-space-diff-after.png",
+      "bytes": 56351,
+      "sha256": "0b9efaf476d83248cfd75b45d83ba7efab667c4c54abbd7307d42c17a7b1151f",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/apply-space-home-regression.png",
+      "bytes": 147574,
+      "sha256": "aeb4877b5f54b211d65fecfca86e733e1c789bd1f4570176713b31bf87962ed9",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/apply-space-overlay-after.png",
+      "bytes": 209297,
+      "sha256": "85e4044c08f12d55c300a433e0a8ed25e0cc3eb56cdd89edffb0a7e6939bc732",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/apply-space-program-regression.png",
+      "bytes": 105563,
+      "sha256": "0e63dea573dc3a9372472cbba596b0dd9aa2e09ee25624cb6e0a76c12d206f3e",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/apply-space-programs-regression.png",
+      "bytes": 214920,
+      "sha256": "09f577c67d16bff9ef85013977730c3f787d0be5aca17fc8e96fb18c2062068a",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/apply-space-side-by-side-after.png",
+      "bytes": 258173,
+      "sha256": "710375ab8b5786df540016f50698887c1111aa5df148a937e7d805e3827c864a",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/apply-space-spaces-regression.png",
+      "bytes": 1558290,
+      "sha256": "26c4a0ae365c1230b60d6e12874932a17138639e30b0009708eba9dc0758a535",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/archive-about-regression.png",
+      "bytes": 157128,
+      "sha256": "01387d0f3cdf71492b237abaa9d9caf827c152bb52bcd21f91ddbd79334c5d45",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/archive-after.png",
+      "bytes": 316893,
+      "sha256": "ba09b4ec5ffca8ecfefc9acf5c9eabdbec27d44fcaeb3be2001757b4224c0974",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/archive-before.png",
+      "bytes": 314036,
+      "sha256": "942e7b5783963d15006ef184cf3d2d4ad9caed97c985a064360b3d2be9237f1c",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/archive-diff-after.png",
+      "bytes": 336495,
+      "sha256": "681e1d298cc9490cb3217c0a2191e84985a760c5de2363a2b052c15d660b260a",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/archive-home-regression.png",
+      "bytes": 147574,
+      "sha256": "aeb4877b5f54b211d65fecfca86e733e1c789bd1f4570176713b31bf87962ed9",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/archive-overlay-after.png",
+      "bytes": 537271,
+      "sha256": "7c9ad5fe19a4c0e565b05971eb3cb7e3df6ae011829798a5ca01941af4b7afc5",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/archive-programs-regression.png",
+      "bytes": 214920,
+      "sha256": "09f577c67d16bff9ef85013977730c3f787d0be5aca17fc8e96fb18c2062068a",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/archive-side-by-side-after.png",
+      "bytes": 758137,
+      "sha256": "284636d47cc038426c577f34fbcc2f97a25123098c7cd016ec5bab853aedb697",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/contact-about-baseline.png",
+      "bytes": 155411,
+      "sha256": "e0b8d84bcd75351b54bcbd00a454850e8bea728c3dd5189b548dd6b048d090d7",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/contact-about-regression.png",
+      "bytes": 155411,
+      "sha256": "e0b8d84bcd75351b54bcbd00a454850e8bea728c3dd5189b548dd6b048d090d7",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/contact-after.png",
+      "bytes": 90157,
+      "sha256": "d716e73e916508c16d90aaf9395421b0a80620803a8034a80f6cb7d70ea49a52",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/contact-apply-program-baseline.png",
+      "bytes": 104011,
+      "sha256": "dec5716834db27db53f483af8b3e501554217bdeccb3b81ff445e102a2d2aae0",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/contact-apply-program-regression.png",
+      "bytes": 104011,
+      "sha256": "dec5716834db27db53f483af8b3e501554217bdeccb3b81ff445e102a2d2aae0",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/contact-apply-space-baseline.png",
+      "bytes": 105834,
+      "sha256": "d828537b32c4a3c2ea5aaaa0da77bb58cce8d37902cc3a6d57092e9c67755b79",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/contact-apply-space-regression.png",
+      "bytes": 105834,
+      "sha256": "d828537b32c4a3c2ea5aaaa0da77bb58cce8d37902cc3a6d57092e9c67755b79",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/contact-archive-baseline.png",
+      "bytes": 315355,
+      "sha256": "4b3b2721f97c69e15844ba1f829b9187d6563f6213e454daea45e340df25dfe5",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/contact-archive-regression.png",
+      "bytes": 315355,
+      "sha256": "4b3b2721f97c69e15844ba1f829b9187d6563f6213e454daea45e340df25dfe5",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/contact-before.png",
+      "bytes": 90201,
+      "sha256": "5dba42a60310b95a84f7932ca18eee3f3e8de9f7804817cc007169b26cd8a641",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/contact-diff-after.png",
+      "bytes": 113161,
+      "sha256": "646cf4c0ddf1d6430c3d25637d08b752e33320aea02418c27fb53a931f547881",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/contact-home-baseline.png",
+      "bytes": 145751,
+      "sha256": "25f0589068596bb4d7f190551a8af2da5ba492b4732055f3ef550f3aaf8e690c",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/contact-home-regression.png",
+      "bytes": 145751,
+      "sha256": "25f0589068596bb4d7f190551a8af2da5ba492b4732055f3ef550f3aaf8e690c",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/contact-overlay-after.png",
+      "bytes": 120267,
+      "sha256": "36671e01e215f30c6c02e77a6ff4a1396fad26af784f81a5ed449d558ceba76f",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/contact-programs-baseline.png",
+      "bytes": 213319,
+      "sha256": "5e5bbc4502572007080d99e218c1194375605ec2cf70f12ba3b9afe9190fda19",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/contact-programs-regression.png",
+      "bytes": 213319,
+      "sha256": "5e5bbc4502572007080d99e218c1194375605ec2cf70f12ba3b9afe9190fda19",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/contact-side-by-side-after.png",
+      "bytes": 188578,
+      "sha256": "4c8b15924f20e42d12456e8328e97ad9f34380708a72d93465a4195df95a61b7",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/contact-spaces-baseline.png",
+      "bytes": 1607327,
+      "sha256": "77efa4d1dba18f16809369b6ff5e7214957601eb9d85b2833d455bc8bd802565",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/contact-spaces-regression.png",
+      "bytes": 1607327,
+      "sha256": "77efa4d1dba18f16809369b6ff5e7214957601eb9d85b2833d455bc8bd802565",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/deployment/cafe24-license-page1.png",
+      "bytes": 70876,
+      "sha256": "46d274f5e20fa68af8c941e040bfba3459eb0e7dab847c890ec9b207eab6ca6e",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/diff-after.png",
+      "bytes": 203427,
+      "sha256": "ca749075109a518847097126b800e65e0bcf9914c5c42fd83f0804e2a4702983",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/diff-before.png",
+      "bytes": 202256,
+      "sha256": "55aec202abaabb138bc4ffe5983ed7a786295e94ba4ea4e2abd96a0d51d45cd9",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/home-after.png",
+      "bytes": 147574,
+      "sha256": "aeb4877b5f54b211d65fecfca86e733e1c789bd1f4570176713b31bf87962ed9",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/home-before.png",
+      "bytes": 146642,
+      "sha256": "9e1b9dbe3e3f37113fc04beec27d2d53316d926ddfa4016f94736b6da41998d6",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/overlay-after.png",
+      "bytes": 316283,
+      "sha256": "614a3dd5c42f8c4a74c35c605066201f87517909d83146f5ca87fb9acec97ab0",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/overlay-before.png",
+      "bytes": 324993,
+      "sha256": "b23491f1c2eb656b103235fc5cac0c47bb89777608c37cb1abe597956a8efcc1",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/programs-about-regression.png",
+      "bytes": 157128,
+      "sha256": "01387d0f3cdf71492b237abaa9d9caf827c152bb52bcd21f91ddbd79334c5d45",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/programs-after.png",
+      "bytes": 214920,
+      "sha256": "09f577c67d16bff9ef85013977730c3f787d0be5aca17fc8e96fb18c2062068a",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/programs-before.png",
+      "bytes": 222763,
+      "sha256": "2c4450cba1ba708f690e62aaa20e367ac1d67407eba8feabd9f6c75771f50452",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/programs-diff-after.png",
+      "bytes": 116459,
+      "sha256": "0c73bebf30ce8f070c049b815eb4d14373db3be653677e95fa88c59779fa9f48",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/programs-diff-before.png",
+      "bytes": 121557,
+      "sha256": "8009e93f4383f58cb1f9503d24c418345f6c079d8c1b5d34c7bb1992e59d0257",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/programs-home-regression.png",
+      "bytes": 147574,
+      "sha256": "aeb4877b5f54b211d65fecfca86e733e1c789bd1f4570176713b31bf87962ed9",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/programs-overlay-after.png",
+      "bytes": 417182,
+      "sha256": "35a256c2fd8a9906b90e7caa1630b42e61069176feac962749dd534a579f1fc3",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/programs-side-by-side-after.png",
+      "bytes": 485174,
+      "sha256": "d25cf1f042fcf94cf3a7ca75a7c50e2effcaef60ddcfd0a094a153cd8ab7c606",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/about-1024.png",
+      "bytes": 149603,
+      "sha256": "b030bfc540fd7c04b3b003ec81f65383f2e5abd96dee84b1a1c125f3dd425e9f",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/about-1440.png",
+      "bytes": 155411,
+      "sha256": "e0b8d84bcd75351b54bcbd00a454850e8bea728c3dd5189b548dd6b048d090d7",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/about-375.png",
+      "bytes": 128552,
+      "sha256": "52c6ac185b5eaff931a0cf9b5b01a54b86e1abac2b9b2b41f1ab20d4ee89e07c",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/about-390.png",
+      "bytes": 128500,
+      "sha256": "2cbc48cde8f465f709cd2fd554ae157f22e05412813d0001a0ae7dc0daf4aff2",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/about-768.png",
+      "bytes": 143795,
+      "sha256": "7353ce92db999b321308ac283c6b2f4aecce96539c0031d8724921eecb97bab6",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/about-diff.png",
+      "bytes": 219419,
+      "sha256": "5a03cae8ca468fb5987c91cfe551aa0212db460a64925cb4a674bae63d02efb0",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/about-overlay.png",
+      "bytes": 225279,
+      "sha256": "a31835409471d515321dce439648a962efbcd4fb22e7c7a5993fdbfca961a33f",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/about-side-by-side.png",
+      "bytes": 327642,
+      "sha256": "11002a614eb6508e5e5aa613e8ed6846333fd1e363126f260335ec677f34ed53",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/apply-program-1024.png",
+      "bytes": 100219,
+      "sha256": "e9534eb0164a8d0c343bc3139438dc813602f8a4a6c8c2c4c39cb8b3865289fa",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/apply-program-1440.png",
+      "bytes": 104010,
+      "sha256": "9c22f8836969371d4cfe0981ceca7464cf813f4ea6a402896d135de501c7a636",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/apply-program-375.png",
+      "bytes": 73935,
+      "sha256": "7415afe8cd84c8bfbe6cc1a7c81df96b42e43196c36606dbfc1beb2364ab5491",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/apply-program-390.png",
+      "bytes": 73662,
+      "sha256": "e4968eeb9a3e569339fe360a68017de5c87d11636ede1fd79853fc2a218ce428",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/apply-program-768.png",
+      "bytes": 96005,
+      "sha256": "a3a9f90657edb44f8e242199d0f17372afaeaa17df3e41f5d6e2a0b3da99a0ae",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/apply-program-diff.png",
+      "bytes": 134504,
+      "sha256": "a5371d023ffa984c74b7286639cc8a716707d6809e3020d526c41c5647f6db50",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/apply-program-overlay.png",
+      "bytes": 141666,
+      "sha256": "051bc4171bb717d508dc208085cc523759f82a3a33f1204d7b60f7cff44ceeef",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/apply-program-side-by-side.png",
+      "bytes": 214724,
+      "sha256": "abf2b94a5e05d5955db9a782f3223bdd45f4eff4af1dea0f8a25bc360d517088",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/apply-space-1024.png",
+      "bytes": 102869,
+      "sha256": "fdbd5ff37ab4fb7f590df307a6b63c982f2b80c91672fb6bd942e36217c588d4",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/apply-space-1440.png",
+      "bytes": 105834,
+      "sha256": "d828537b32c4a3c2ea5aaaa0da77bb58cce8d37902cc3a6d57092e9c67755b79",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/apply-space-375.png",
+      "bytes": 76464,
+      "sha256": "8ab408d65265d4979a6ba00f0cb4c7f44d62f6d9201a2dd0df04299df9b0893b",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/apply-space-390.png",
+      "bytes": 76493,
+      "sha256": "81f896e749f94572d16310548e1ec034912dac65d2a4428745a33da63970f9d6",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/apply-space-768.png",
+      "bytes": 98912,
+      "sha256": "6abad8a4209898bf19fc2b2973bdd2c7cb08515f98f8fdcaf10e9d4e293ab64a",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/apply-space-diff.png",
+      "bytes": 137864,
+      "sha256": "fe2a97d0edc286f73ea96fcf945c81bee2fc2958729f32e4c541df5b248336a2",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/apply-space-overlay.png",
+      "bytes": 146790,
+      "sha256": "96ace65acc16ff2d292d4c07366d01e1c837d9afd8a05c42deac3d4689a0ed32",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/apply-space-side-by-side.png",
+      "bytes": 219354,
+      "sha256": "23e42d9d029e31477d6afb7e6c7ec39ce19d527de01ecb3d40e0bd1041935679",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/archive-1024.png",
+      "bytes": 244562,
+      "sha256": "da455fc03c02e9ce17b6b66c4fb3d27c376aa52df4734b43d2ccc50338aba732",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/archive-1440.png",
+      "bytes": 315355,
+      "sha256": "4b3b2721f97c69e15844ba1f829b9187d6563f6213e454daea45e340df25dfe5",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/archive-375.png",
+      "bytes": 353093,
+      "sha256": "41fac54c992749700d574d0b69c810966c6bfd25e7f6177061ba6ed7ce5bc7c2",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/archive-390.png",
+      "bytes": 354076,
+      "sha256": "74eeb28d9197acce6112331d55d7c8ee85aa1752f3af5766c933c426ecf5c45b",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/archive-768.png",
+      "bytes": 318119,
+      "sha256": "d08e34cb104381991ac03fabbc1ee3013d138fb4b037505e8aa3447143165e9d",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/archive-diff.png",
+      "bytes": 396548,
+      "sha256": "c4029c1fffeb080d1945e11d3f8025e917b59f483cd870e053785e86e39e65e3",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/archive-overlay.png",
+      "bytes": 487720,
+      "sha256": "4bff77f826ba0d9d5c9b1f45edd9d23778598a1b764654d451ff8381a7beb57c",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/archive-side-by-side.png",
+      "bytes": 827496,
+      "sha256": "c8a5c988566cac54f4cf3f60540a32826e656af8d50209c81eaba67757391acc",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/contact-1024.png",
+      "bytes": 85379,
+      "sha256": "a9e6ff9d6e0ce0c3ba7ae4199e436375b411b84ecb6c0f32114af6401bf44d29",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/contact-1440.png",
+      "bytes": 90157,
+      "sha256": "d716e73e916508c16d90aaf9395421b0a80620803a8034a80f6cb7d70ea49a52",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/contact-375.png",
+      "bytes": 66860,
+      "sha256": "7a3b86473311e5021b59f4af1aaafa5b12fd90b8f40a6b17504cc6640557f1a5",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/contact-390.png",
+      "bytes": 66944,
+      "sha256": "29a2fefc502106bbc3e58def945dc4d8332d5c51f6cf7a5ae9719dcc6be681ad",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/contact-768.png",
+      "bytes": 82604,
+      "sha256": "a50c87e0d6fe55c3c7e7db0bb67e5b23e2305399b92a571e835b358faf5c6835",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/contact-diff.png",
+      "bytes": 113161,
+      "sha256": "646cf4c0ddf1d6430c3d25637d08b752e33320aea02418c27fb53a931f547881",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/contact-overlay.png",
+      "bytes": 120267,
+      "sha256": "36671e01e215f30c6c02e77a6ff4a1396fad26af784f81a5ed449d558ceba76f",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/contact-side-by-side.png",
+      "bytes": 188578,
+      "sha256": "4c8b15924f20e42d12456e8328e97ad9f34380708a72d93465a4195df95a61b7",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/home-1024.png",
+      "bytes": 138457,
+      "sha256": "eb6720d87345caa56807db874f212a4d31904702178e2768bcb6c1dee5c474f7",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/home-1440.png",
+      "bytes": 145751,
+      "sha256": "25f0589068596bb4d7f190551a8af2da5ba492b4732055f3ef550f3aaf8e690c",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/home-375.png",
+      "bytes": 118582,
+      "sha256": "d81f8cb379596380ff89eb35ec4de5d26feb55f447860691301e36e1c76a9939",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/home-390.png",
+      "bytes": 117945,
+      "sha256": "41641fa147f4c95535f8993dd0fe5bcb6a6a22a9e5544a03fab306ea12507f8c",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/home-768.png",
+      "bytes": 132239,
+      "sha256": "071edf855e71df36f660f9b8b4ac1c0618248529c433f766b336aca253f86cdd",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/home-diff.png",
+      "bytes": 219987,
+      "sha256": "3da76c712b63f95fb54604aa7f4f776e81cf680bc193e54da16509514df74278",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/home-overlay.png",
+      "bytes": 223478,
+      "sha256": "e8beb1301f54fe77600e2dad0490153ef01957949e4361cd41ee3711a2597a57",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/home-side-by-side.png",
+      "bytes": 316865,
+      "sha256": "a04aae152e8000bf8d7c2f8192e7e29c23df5fd86ee95b33b7992d4f2596a94f",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/programs-1024.png",
+      "bytes": 188509,
+      "sha256": "0f08ce81c28927f6209f8ed95edf2ec15fdeabed1f50c29535a84c82eeaf7c48",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/programs-1440.png",
+      "bytes": 213319,
+      "sha256": "5e5bbc4502572007080d99e218c1194375605ec2cf70f12ba3b9afe9190fda19",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/programs-375.png",
+      "bytes": 273143,
+      "sha256": "e9a1e6029f99b945e788f2b707cd4b376c89bad62dea14db7450557e65db9f36",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/programs-390.png",
+      "bytes": 281890,
+      "sha256": "65942773111b0499275483d0aa472808da42a76e7138450928f67e1bd0ab5470",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/programs-768.png",
+      "bytes": 274120,
+      "sha256": "99b1220577d1ad4d99c3e7e307f2213507748558a7e394269a5893777ba2d3ac",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/programs-diff.png",
+      "bytes": 323889,
+      "sha256": "6263e1fd22412373bd994b1e0cb14e3ee513a8484356b432331d5a52242f83f7",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/programs-overlay.png",
+      "bytes": 325576,
+      "sha256": "0c011fcea97fa3efa8b410c0d99ae297267a5f56520975d0bfd96a94a675dd8a",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/programs-side-by-side.png",
+      "bytes": 459233,
+      "sha256": "58e4e1b847fcac4ae26b5cf06421a7740dc26fd5cb808d368cf774e7586e9bbc",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/spaces-1024.png",
+      "bytes": 987264,
+      "sha256": "7c94b5489521258bd72115e6d34a2b5f0ff76e4dd850945d39bb5674c5c5e9b6",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/spaces-1440.png",
+      "bytes": 1605933,
+      "sha256": "3d1a22c6bb5fbf4e1244b2bca598872ba8ae71cf4d698bb6368b3e64e91e2cdd",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/spaces-375.png",
+      "bytes": 1268235,
+      "sha256": "8a587eac7568481b6c01f0538ca95e01b6aac0030608a0da7de841365cd51a97",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/spaces-390.png",
+      "bytes": 1351982,
+      "sha256": "05d2900d214ed0e8ee110a404556369df21c6aa0a4fe70ee5c44bbe14dc558de",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/spaces-768.png",
+      "bytes": 1369804,
+      "sha256": "9c94e5cb2dc7d8c0e1a67fb705bdc1144742f4ec1019a6bb868064740c877e8d",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/spaces-diff.png",
+      "bytes": 1844694,
+      "sha256": "a386cdbc1440ff4960186b567e14a72686050a0d25de4b479751be1bd9434ca1",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/spaces-overlay.png",
+      "bytes": 2596853,
+      "sha256": "bd4da05af8a6e603571795e5b3547bdd77ab1aa9da7e4c72ffc58bd9df08cf82",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/after/spaces-side-by-side.png",
+      "bytes": 5286969,
+      "sha256": "77bead07ee0a6c41529185ba541958d8165f359754a211c0c67c5d2c9907dc65",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/about-1024.png",
+      "bytes": 149603,
+      "sha256": "b030bfc540fd7c04b3b003ec81f65383f2e5abd96dee84b1a1c125f3dd425e9f",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/about-1440.png",
+      "bytes": 155411,
+      "sha256": "e0b8d84bcd75351b54bcbd00a454850e8bea728c3dd5189b548dd6b048d090d7",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/about-375.png",
+      "bytes": 128552,
+      "sha256": "52c6ac185b5eaff931a0cf9b5b01a54b86e1abac2b9b2b41f1ab20d4ee89e07c",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/about-390.png",
+      "bytes": 128500,
+      "sha256": "2cbc48cde8f465f709cd2fd554ae157f22e05412813d0001a0ae7dc0daf4aff2",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/about-768.png",
+      "bytes": 143795,
+      "sha256": "7353ce92db999b321308ac283c6b2f4aecce96539c0031d8724921eecb97bab6",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/about-diff.png",
+      "bytes": 219419,
+      "sha256": "5a03cae8ca468fb5987c91cfe551aa0212db460a64925cb4a674bae63d02efb0",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/about-overlay.png",
+      "bytes": 225279,
+      "sha256": "a31835409471d515321dce439648a962efbcd4fb22e7c7a5993fdbfca961a33f",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/about-side-by-side.png",
+      "bytes": 327642,
+      "sha256": "11002a614eb6508e5e5aa613e8ed6846333fd1e363126f260335ec677f34ed53",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/apply-program-1024.png",
+      "bytes": 100219,
+      "sha256": "5e66ac078bd65bbab6762a38a946c812731c476fde444b9ed60dcac499daf857",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/apply-program-1440.png",
+      "bytes": 104011,
+      "sha256": "dec5716834db27db53f483af8b3e501554217bdeccb3b81ff445e102a2d2aae0",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/apply-program-375.png",
+      "bytes": 73936,
+      "sha256": "f1c05aba34afef4ca82944c94f06711344471a200ea80eecc1cdeaf4505cd163",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/apply-program-390.png",
+      "bytes": 73660,
+      "sha256": "e43c573732bb9e874fc72f09ed1d7e87036e9d7c1a11e20c2b1515b8449c347a",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/apply-program-768.png",
+      "bytes": 96005,
+      "sha256": "267ebba473edf5fb5c9ef29bf7497310ffcf61c7a0aaa4f301b84fef54f4f4d3",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/apply-program-diff.png",
+      "bytes": 134547,
+      "sha256": "3fd27ed782618f5ebbd192a6751411f281fac649891baf10566c2252603ea762",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/apply-program-overlay.png",
+      "bytes": 141695,
+      "sha256": "8f075eadaa33b0a30b5d02f5bf49454116ff810e361ce9a8dfdd4937088ee4a1",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/apply-program-side-by-side.png",
+      "bytes": 214730,
+      "sha256": "a2baf19dea7bb1b71e193e4afccd4ce7b52ebb0b1e47723b13248b3452f5c26e",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/apply-space-1024.png",
+      "bytes": 102869,
+      "sha256": "fdbd5ff37ab4fb7f590df307a6b63c982f2b80c91672fb6bd942e36217c588d4",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/apply-space-1440.png",
+      "bytes": 105834,
+      "sha256": "d828537b32c4a3c2ea5aaaa0da77bb58cce8d37902cc3a6d57092e9c67755b79",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/apply-space-375.png",
+      "bytes": 76464,
+      "sha256": "8ab408d65265d4979a6ba00f0cb4c7f44d62f6d9201a2dd0df04299df9b0893b",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/apply-space-390.png",
+      "bytes": 76493,
+      "sha256": "81f896e749f94572d16310548e1ec034912dac65d2a4428745a33da63970f9d6",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/apply-space-768.png",
+      "bytes": 98912,
+      "sha256": "6abad8a4209898bf19fc2b2973bdd2c7cb08515f98f8fdcaf10e9d4e293ab64a",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/apply-space-diff.png",
+      "bytes": 137864,
+      "sha256": "fe2a97d0edc286f73ea96fcf945c81bee2fc2958729f32e4c541df5b248336a2",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/apply-space-overlay.png",
+      "bytes": 146790,
+      "sha256": "96ace65acc16ff2d292d4c07366d01e1c837d9afd8a05c42deac3d4689a0ed32",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/apply-space-side-by-side.png",
+      "bytes": 219354,
+      "sha256": "23e42d9d029e31477d6afb7e6c7ec39ce19d527de01ecb3d40e0bd1041935679",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/archive-1024.png",
+      "bytes": 240902,
+      "sha256": "c0aa3b27db0dd42215e2da50e3aa156139122294fb3091a1f847e7d5595f6078",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/archive-1440.png",
+      "bytes": 315355,
+      "sha256": "4b3b2721f97c69e15844ba1f829b9187d6563f6213e454daea45e340df25dfe5",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/archive-375.png",
+      "bytes": 353093,
+      "sha256": "41fac54c992749700d574d0b69c810966c6bfd25e7f6177061ba6ed7ce5bc7c2",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/archive-390.png",
+      "bytes": 354076,
+      "sha256": "74eeb28d9197acce6112331d55d7c8ee85aa1752f3af5766c933c426ecf5c45b",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/archive-768.png",
+      "bytes": 318119,
+      "sha256": "d08e34cb104381991ac03fabbc1ee3013d138fb4b037505e8aa3447143165e9d",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/archive-diff.png",
+      "bytes": 396548,
+      "sha256": "c4029c1fffeb080d1945e11d3f8025e917b59f483cd870e053785e86e39e65e3",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/archive-overlay.png",
+      "bytes": 487720,
+      "sha256": "4bff77f826ba0d9d5c9b1f45edd9d23778598a1b764654d451ff8381a7beb57c",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/archive-side-by-side.png",
+      "bytes": 827496,
+      "sha256": "c8a5c988566cac54f4cf3f60540a32826e656af8d50209c81eaba67757391acc",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/contact-1024.png",
+      "bytes": 85379,
+      "sha256": "a9e6ff9d6e0ce0c3ba7ae4199e436375b411b84ecb6c0f32114af6401bf44d29",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/contact-1440.png",
+      "bytes": 90157,
+      "sha256": "d716e73e916508c16d90aaf9395421b0a80620803a8034a80f6cb7d70ea49a52",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/contact-375.png",
+      "bytes": 66860,
+      "sha256": "7a3b86473311e5021b59f4af1aaafa5b12fd90b8f40a6b17504cc6640557f1a5",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/contact-390.png",
+      "bytes": 66944,
+      "sha256": "29a2fefc502106bbc3e58def945dc4d8332d5c51f6cf7a5ae9719dcc6be681ad",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/contact-768.png",
+      "bytes": 82604,
+      "sha256": "a50c87e0d6fe55c3c7e7db0bb67e5b23e2305399b92a571e835b358faf5c6835",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/contact-diff.png",
+      "bytes": 113161,
+      "sha256": "646cf4c0ddf1d6430c3d25637d08b752e33320aea02418c27fb53a931f547881",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/contact-overlay.png",
+      "bytes": 120267,
+      "sha256": "36671e01e215f30c6c02e77a6ff4a1396fad26af784f81a5ed449d558ceba76f",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/contact-side-by-side.png",
+      "bytes": 188578,
+      "sha256": "4c8b15924f20e42d12456e8328e97ad9f34380708a72d93465a4195df95a61b7",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/home-1024.png",
+      "bytes": 138457,
+      "sha256": "eb6720d87345caa56807db874f212a4d31904702178e2768bcb6c1dee5c474f7",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/home-1440.png",
+      "bytes": 145751,
+      "sha256": "25f0589068596bb4d7f190551a8af2da5ba492b4732055f3ef550f3aaf8e690c",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/home-375.png",
+      "bytes": 118582,
+      "sha256": "d81f8cb379596380ff89eb35ec4de5d26feb55f447860691301e36e1c76a9939",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/home-390.png",
+      "bytes": 117945,
+      "sha256": "41641fa147f4c95535f8993dd0fe5bcb6a6a22a9e5544a03fab306ea12507f8c",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/home-768.png",
+      "bytes": 132239,
+      "sha256": "071edf855e71df36f660f9b8b4ac1c0618248529c433f766b336aca253f86cdd",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/home-diff.png",
+      "bytes": 219987,
+      "sha256": "3da76c712b63f95fb54604aa7f4f776e81cf680bc193e54da16509514df74278",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/home-overlay.png",
+      "bytes": 223478,
+      "sha256": "e8beb1301f54fe77600e2dad0490153ef01957949e4361cd41ee3711a2597a57",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/home-side-by-side.png",
+      "bytes": 316865,
+      "sha256": "a04aae152e8000bf8d7c2f8192e7e29c23df5fd86ee95b33b7992d4f2596a94f",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/programs-1024.png",
+      "bytes": 188509,
+      "sha256": "0f08ce81c28927f6209f8ed95edf2ec15fdeabed1f50c29535a84c82eeaf7c48",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/programs-1440.png",
+      "bytes": 213319,
+      "sha256": "5e5bbc4502572007080d99e218c1194375605ec2cf70f12ba3b9afe9190fda19",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/programs-375.png",
+      "bytes": 273143,
+      "sha256": "e9a1e6029f99b945e788f2b707cd4b376c89bad62dea14db7450557e65db9f36",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/programs-390.png",
+      "bytes": 281890,
+      "sha256": "65942773111b0499275483d0aa472808da42a76e7138450928f67e1bd0ab5470",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/programs-768.png",
+      "bytes": 274120,
+      "sha256": "99b1220577d1ad4d99c3e7e307f2213507748558a7e394269a5893777ba2d3ac",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/programs-diff.png",
+      "bytes": 323889,
+      "sha256": "6263e1fd22412373bd994b1e0cb14e3ee513a8484356b432331d5a52242f83f7",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/programs-overlay.png",
+      "bytes": 325576,
+      "sha256": "0c011fcea97fa3efa8b410c0d99ae297267a5f56520975d0bfd96a94a675dd8a",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/programs-side-by-side.png",
+      "bytes": 459233,
+      "sha256": "58e4e1b847fcac4ae26b5cf06421a7740dc26fd5cb808d368cf774e7586e9bbc",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/spaces-1024.png",
+      "bytes": 988194,
+      "sha256": "b3cecb2d55560a1092c917edece512e048e061b7b180380bfb5f74f7b67dae9e",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/spaces-1440.png",
+      "bytes": 1607327,
+      "sha256": "77efa4d1dba18f16809369b6ff5e7214957601eb9d85b2833d455bc8bd802565",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/spaces-375.png",
+      "bytes": 1268235,
+      "sha256": "8a587eac7568481b6c01f0538ca95e01b6aac0030608a0da7de841365cd51a97",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/spaces-390.png",
+      "bytes": 1351982,
+      "sha256": "05d2900d214ed0e8ee110a404556369df21c6aa0a4fe70ee5c44bbe14dc558de",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/spaces-768.png",
+      "bytes": 1369804,
+      "sha256": "9c94e5cb2dc7d8c0e1a67fb705bdc1144742f4ec1019a6bb868064740c877e8d",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/spaces-diff.png",
+      "bytes": 1844694,
+      "sha256": "a386cdbc1440ff4960186b567e14a72686050a0d25de4b479751be1bd9434ca1",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/spaces-overlay.png",
+      "bytes": 2596853,
+      "sha256": "bd4da05af8a6e603571795e5b3547bdd77ab1aa9da7e4c72ffc58bd9df08cf82",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/qa/before/spaces-side-by-side.png",
+      "bytes": 5286969,
+      "sha256": "77bead07ee0a6c41529185ba541958d8165f359754a211c0c67c5d2c9907dc65",
+      "category": "visual-review",
+      "tracked": false,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/side-by-side-after.png",
+      "bytes": 393859,
+      "sha256": "fb89614a01437f5a37161dcf0a3ae02d6be1d1144a6f8a836e40e492f89b4f4e",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/side-by-side-before.png",
+      "bytes": 392499,
+      "sha256": "ab3c5978fa3f8bba046a5ed0503895d80ea003a9dcc99cd79acede131927e35d",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/spaces-about-regression.png",
+      "bytes": 157128,
+      "sha256": "01387d0f3cdf71492b237abaa9d9caf827c152bb52bcd21f91ddbd79334c5d45",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/spaces-after.png",
+      "bytes": 1417357,
+      "sha256": "f720a03131256663560ce652fecc8ff9f6d7f8841d015de20e8ac15c31184635",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/spaces-archive-regression.png",
+      "bytes": 316893,
+      "sha256": "ba09b4ec5ffca8ecfefc9acf5c9eabdbec27d44fcaeb3be2001757b4224c0974",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/spaces-before.png",
+      "bytes": 1607607,
+      "sha256": "77ed8b7d553222b11481a59837c0af37311f688b594cb98ea64ce374548fed4f",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/spaces-diff-after.png",
+      "bytes": 1493766,
+      "sha256": "43e8198b29b25ebb2b5921e8e08af9b296481c43630f11e8f70542354297f379",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/spaces-home-regression.png",
+      "bytes": 147574,
+      "sha256": "aeb4877b5f54b211d65fecfca86e733e1c789bd1f4570176713b31bf87962ed9",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/spaces-overlay-after.png",
+      "bytes": 2202702,
+      "sha256": "4f45529d58f872985d57624ba27b0d601329943fa0869be607729e8402602828",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/spaces-programs-regression.png",
+      "bytes": 214920,
+      "sha256": "09f577c67d16bff9ef85013977730c3f787d0be5aca17fc8e96fb18c2062068a",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "visual-review/spaces-side-by-side-after.png",
+      "bytes": 4252593,
+      "sha256": "59e53cb4556fec7072c0cd0edf1e799b4d911f9dd3daeed1dc574311acc1227a",
+      "category": "visual-review",
+      "tracked": true,
+      "runtimeUsed": false,
+      "sameBytesAs": []
+    },
+    {
+      "path": "app/favicon.ico",
+      "bytes": 15086,
+      "sha256": "c28fdd2a4f31e2dc64f653962286da5c82a4cdfc518b242d32812c624e9a19a4",
+      "category": "app",
+      "tracked": true,
+      "runtimeUsed": true,
+      "sameBytesAs": []
+    }
+  ],
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "images": [
+        {
+          "src": "/_next/image?url=%2Fimages%2Fhome%2Fbook.png&w=640&q=75",
+          "width": 320
+        }
+      ],
+      "fonts": [
+        {
+          "family": "cafe",
+          "weight": "300",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "700",
+          "status": "loaded"
+        },
+        {
+          "family": "jandari",
+          "weight": "normal",
+          "status": "loaded"
+        }
+      ],
+      "links": [
+        "/",
+        "/about",
+        "/programs",
+        "/archive",
+        "/spaces",
+        "/apply/program",
+        "/about",
+        "/about"
+      ]
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "images": [],
+      "fonts": [
+        {
+          "family": "cafe",
+          "weight": "300",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "700",
+          "status": "loaded"
+        },
+        {
+          "family": "jandari",
+          "weight": "normal",
+          "status": "loaded"
+        }
+      ],
+      "links": [
+        "/",
+        "/about",
+        "/programs",
+        "/archive",
+        "/spaces",
+        "/apply/program",
+        "/apply/program",
+        "/programs",
+        "/archive",
+        "/spaces"
+      ]
+    },
+    {
+      "route": "/programs",
+      "status": 200,
+      "images": [
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%8B%A0%EA%B7%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_2.png&w=3840&q=75",
+          "width": 1128
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%8B%A0%EA%B7%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_1.png&w=3840&q=75",
+          "width": 1128
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_1.png&w=3840&q=75",
+          "width": 1128
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_2.png&w=3840&q=75",
+          "width": 1128
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_3.png&w=3840&q=75",
+          "width": 1128
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_4.png&w=3840&q=75",
+          "width": 1128
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_5.png&w=3840&q=75",
+          "width": 1128
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_6.png&w=3840&q=75",
+          "width": 1128
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_7.png&w=3840&q=75",
+          "width": 1128
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_8.png&w=3840&q=75",
+          "width": 1128
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_9.png&w=3840&q=75",
+          "width": 1128
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_10.png&w=3840&q=75",
+          "width": 1128
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_11.png&w=3840&q=75",
+          "width": 1128
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_12.png&w=3840&q=75",
+          "width": 1128
+        }
+      ],
+      "fonts": [
+        {
+          "family": "cafe",
+          "weight": "300",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "700",
+          "status": "loaded"
+        },
+        {
+          "family": "jandari",
+          "weight": "normal",
+          "status": "loaded"
+        }
+      ],
+      "links": [
+        "/",
+        "/about",
+        "/programs",
+        "/archive",
+        "/spaces",
+        "/apply/program",
+        "/apply/program"
+      ]
+    },
+    {
+      "route": "/archive",
+      "status": 200,
+      "images": [
+        {
+          "src": "/_next/image?url=%2Fimages%2Farchive%2Fcard.png&w=1920&q=75",
+          "width": 884
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Farchive%2Fcard-1.png&w=1920&q=75",
+          "width": 884
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Farchive%2Fcard-2.png&w=1920&q=75",
+          "width": 884
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Farchive%2Fcard%20%EB%B3%B5%EC%82%AC%EB%B3%B8.png&w=1920&q=75",
+          "width": 884
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Farchive%2Fcard%20%EB%B3%B5%EC%82%AC%EB%B3%B8.png&w=1920&q=75",
+          "width": 884
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Farchive%2Fcard%20%EB%B3%B5%EC%82%AC%EB%B3%B8.png&w=1920&q=75",
+          "width": 884
+        }
+      ],
+      "fonts": [
+        {
+          "family": "cafe",
+          "weight": "300",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "700",
+          "status": "loaded"
+        },
+        {
+          "family": "jandari",
+          "weight": "normal",
+          "status": "loaded"
+        }
+      ],
+      "links": [
+        "/",
+        "/about",
+        "/programs",
+        "/archive",
+        "/spaces",
+        "/apply/program",
+        "/contact"
+      ]
+    },
+    {
+      "route": "/spaces",
+      "status": 200,
+      "images": [
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%A1%9C%EB%B9%843.png&w=3840&q=75",
+          "width": 1448
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%A1%9C%EB%B9%841.png&w=3840&q=75",
+          "width": 1448
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%A1%9C%EB%B9%842.png&w=3840&q=75",
+          "width": 1448
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%B3%B5%EB%8F%841.png&w=3840&q=75",
+          "width": 1448
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%B3%B5%EB%8F%843.png&w=3840&q=75",
+          "width": 1448
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%B3%B5%EB%8F%842.png&w=3840&q=75",
+          "width": 1448
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EA%B0%95%EC%9D%98%EC%8B%A41.png&w=3840&q=75",
+          "width": 1448
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EA%B0%95%EC%9D%98%EC%8B%A42.png&w=3840&q=75",
+          "width": 1448
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EA%B0%95%EC%9D%98%EC%8B%A43.png&w=3840&q=75",
+          "width": 1448
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EC%84%B8%EB%AF%B8%EB%82%98%EC%8B%A41.png&w=3840&q=75",
+          "width": 1448
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%A3%B81%202.png&w=3840&q=75",
+          "width": 1448
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%A3%B82.png&w=3840&q=75",
+          "width": 1448
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%A3%B81.png&w=3840&q=75",
+          "width": 1448
+        }
+      ],
+      "fonts": [
+        {
+          "family": "cafe",
+          "weight": "300",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "700",
+          "status": "loaded"
+        },
+        {
+          "family": "jandari",
+          "weight": "normal",
+          "status": "loaded"
+        }
+      ],
+      "links": [
+        "/",
+        "/about",
+        "/programs",
+        "/archive",
+        "/spaces",
+        "/apply/program",
+        "/apply/space",
+        "/apply/space",
+        "/apply/space",
+        "/apply/space"
+      ]
+    },
+    {
+      "route": "/apply/program",
+      "status": 200,
+      "images": [],
+      "fonts": [
+        {
+          "family": "cafe",
+          "weight": "300",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "700",
+          "status": "loaded"
+        },
+        {
+          "family": "jandari",
+          "weight": "normal",
+          "status": "loaded"
+        }
+      ],
+      "links": [
+        "/",
+        "/about",
+        "/programs",
+        "/archive",
+        "/spaces",
+        "/apply/program",
+        "/apply/program",
+        "/apply/space",
+        "/contact",
+        "/programs"
+      ]
+    },
+    {
+      "route": "/apply/space",
+      "status": 200,
+      "images": [],
+      "fonts": [
+        {
+          "family": "cafe",
+          "weight": "300",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "700",
+          "status": "loaded"
+        },
+        {
+          "family": "jandari",
+          "weight": "normal",
+          "status": "loaded"
+        }
+      ],
+      "links": [
+        "/",
+        "/about",
+        "/programs",
+        "/archive",
+        "/spaces",
+        "/apply/program",
+        "/apply/program",
+        "/apply/space",
+        "/contact",
+        "/spaces"
+      ]
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "images": [],
+      "fonts": [
+        {
+          "family": "cafe",
+          "weight": "300",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "400",
+          "status": "loaded"
+        },
+        {
+          "family": "cafe",
+          "weight": "700",
+          "status": "loaded"
+        },
+        {
+          "family": "jandari",
+          "weight": "normal",
+          "status": "loaded"
+        }
+      ],
+      "links": [
+        "/",
+        "/about",
+        "/programs",
+        "/archive",
+        "/spaces",
+        "/apply/program",
+        "/apply/program",
+        "/apply/space",
+        "/contact"
+      ]
+    }
+  ],
+  "forms": [
+    {
+      "route": "/apply/program",
+      "notice": [
+        "신청 접수 기능을 준비 중입니다. 입력하신 내용은 전송되거나 저장되지 않았습니다."
+      ],
+      "requests": [],
+      "consoleOutputCount": 0,
+      "storage": {
+        "local": 0,
+        "session": 0,
+        "writes": 0
+      },
+      "initialReadyNoticeVisible": false
+    },
+    {
+      "route": "/apply/space",
+      "notice": [
+        "deployment-check.txt",
+        "현재 신청 접수 기능을 준비 중입니다. 입력한 내용과 첨부파일은 전송되거나 저장되지 않았습니다."
+      ],
+      "requests": [],
+      "consoleOutputCount": 0,
+      "storage": {
+        "local": 0,
+        "session": 0,
+        "writes": 0
+      },
+      "initialReadyNoticeVisible": false
+    },
+    {
+      "route": "/contact",
+      "notice": [
+        "현재 문의 접수 기능을 준비 중입니다"
+      ],
+      "requests": [],
+      "consoleOutputCount": 0,
+      "storage": {
+        "local": 0,
+        "session": 0,
+        "writes": 0
+      },
+      "initialReadyNoticeVisible": false
+    }
+  ],
+  "links": [
+    {
+      "href": "/",
+      "status": 200
+    },
+    {
+      "href": "/about",
+      "status": 200
+    },
+    {
+      "href": "/programs",
+      "status": 200
+    },
+    {
+      "href": "/archive",
+      "status": 200
+    },
+    {
+      "href": "/spaces",
+      "status": 200
+    },
+    {
+      "href": "/apply/program",
+      "status": 200
+    },
+    {
+      "href": "/contact",
+      "status": 200
+    },
+    {
+      "href": "/apply/space",
+      "status": 200
+    }
+  ],
+  "browserErrors": [],
+  "brokenReferences": [],
+  "trackedSensitiveOrBuildFiles": [],
+  "secretScan": {
+    "scope": "current tracked text files and app/components/data; no historical blob scan",
+    "files": 37,
+    "findings": []
+  },
+  "runtimeFingerprint": {
+    "app/about/about.css": "d8f89d4d7ffafd392592f3c36e1a5341ac64429640ebbe9c11024f8c34ee3bd4",
+    "app/about/page.tsx": "49ffa4fae71d4b2de741618357ff595fb393bb1487063562274722ad823b8a31",
+    "app/apply/program/page.tsx": "14170192d4a8f3e0865570c83fca68561705ac6d4ce35d9f93aa8db3d0a411a8",
+    "app/apply/program/program.css": "9479806ae3d75a7108249d407f0293b736a75b4bc717385c41d1c43d31f2d6ed",
+    "app/apply/space/page.tsx": "496230e27e7f69d109fe7277da28f81464aeec008a40a88abf1f3933c1d360b5",
+    "app/apply/space/space-application.css": "e63336a064e09a8720ddcabd84c01ec11191680a9780a37f25ae7e8e0ddd80b9",
+    "app/archive/archive.css": "a86f8a01b7ea79009e456a81f7598e7b3135430648eb79d61a0355013abd9dc2",
+    "app/archive/page.tsx": "7a1463a638bdc91773f583152dcc80c6f81e132f7f14a80f99507b44b7669143",
+    "app/contact/contact.css": "22544b32bc615931927e5044c227336805a5219b6263641b3608cd43b5e8914a",
+    "app/contact/page.tsx": "f3f34d8d4a12f138572482e27bc1c414bf9a1791d87c1702ef38c2e82b360a5c",
+    "app/favicon.ico": "c28fdd2a4f31e2dc64f653962286da5c82a4cdfc518b242d32812c624e9a19a4",
+    "app/fonts/Cafe24PROSlim-Bold.woff2": "eab7bd3ab703a99f475b839c4dd2d6d77aa103b3337f1d8a8b4075c38f5a7fa7",
+    "app/fonts/Cafe24PROSlim-Light.woff2": "ad8d83f0da09659cd1c530ea933a240e18a9380596c8877eecfb82b53b667b22",
+    "app/fonts/Cafe24PROSlim-Regular.woff2": "8946dc8c4249a5f0a71e9b48150c2c83b46281cba97f40543173d9e627e8eb5c",
+    "app/fonts/HSJandari.woff2": "66d8e9fcd150c618e1d4264914a4b99433c7f5696b0e1bc631e3afe74c434545",
+    "app/globals.css": "b47bbb800cc243ade0daa585cad578ab83e2459bea33e1648ac158d4d836a7b0",
+    "app/layout.tsx": "cee68e19c338c232ed6a7977607661e809c3c6bf5274c9c784d90b5ac681f2ff",
+    "app/page.tsx": "eda96a95fac6bd7fe87976ce7b0ed27adc64e2deb75849fd6e7e623bdd84e04c",
+    "app/programs/page.tsx": "72b258913f54c45284e8a974273f874ab12aa8d78b8a3f4a3dd1dd0d8afe98da",
+    "app/programs/programs.css": "515a2057daa0518012ceed364a5d55709bab9056184a059d834feb65f2083326",
+    "app/spaces/page.tsx": "a79d3465ef64a76ed9c4be8caec56d1c45d1e6c424b2b4932afb47ff7affb301",
+    "app/spaces/spaces.css": "cbaaee533a4d89423f95ac9ac6a7d98d477b349594e248ad705ee4cb9c8c2eee",
+    "components/archive/ArchiveCard.tsx": "2d229e3db42ff832a92693cac763827dc8542937199e1d48f561c2866089e436",
+    "components/forms/ContactForm.tsx": "7a4f51f9d3b50a504babeb41e507ebbbd9e17ee2432822d816c0d78ab35e439f",
+    "components/forms/PrivacyConsent.tsx": "602095a21ed206ecd99b2bc6074a353788a050fc6f857ad6ebe22b244fdd2216",
+    "components/forms/ProgramApplicationForm.tsx": "d22e95cee401b2417adf142585a708b92f635d4ece763d9f92dc51da6d889bc7",
+    "components/forms/SpaceApplicationForm.tsx": "8a937e58c5738c058d81aee944c8b037db36dde0bb915a2d722afb79b989109b",
+    "components/layout/application-nav.css": "d0d64b272e2132527299a6aca7eb344aeb9d7fecb5c81026348edb70467d72c9",
+    "components/layout/ApplicationNav.tsx": "b26623a9c25e73f6db9ac91a50fc1d9a3b32689bbc53affac987e97bca18fb7a",
+    "components/layout/SiteFooter.tsx": "39f64877f1e4a097fa11df01c78dd67827053176e00f586a379dfeb7bd47d1d5",
+    "components/layout/SiteHeader.tsx": "2c163ef108ce0521b6cb683c3db05958e7913005881ca578e8731e86e5b7e821",
+    "components/programs/ProgramCard.tsx": "824213fafea7dc447e90ad71aa24c4a0b0bf328868ebc8e502a69449b034eb58",
+    "components/spaces/SpaceGallery.tsx": "afae7ff26851a7d03222edc867b3733ccd9857ffba2f588c38d2b022570fa18d",
+    "data/archive.ts": "23b88a2a3881d9580dca87a1878dcf04e7ef47d42efaf4d7afa34cb4a93e5e47",
+    "data/programs.ts": "7435b89f6f3852ed874611e58443a1033ad3915b7e6f50a94c1369aaf4c1ad46",
+    "data/spaces.ts": "759ea2ea23687dcf59081cc111435e5de60a62759738c5ff12968fa25a946a13"
+  }
+}

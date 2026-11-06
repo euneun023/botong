@@ -13,6 +13,11 @@ body:has(.program-application-page) .site-footer{min-height:200px}
 .program-form-field label,.program-form-privacy h2{display:block;font-size:16px;font-weight:700;line-height:20px;margin:0 0 8px}
 .program-form-field input,.program-form-field select,.program-form-field textarea{display:block;width:100%;height:48px;border:1px solid #ddd;border-radius:4px;background:#fff;padding:0 16px;font:400 16px/1.4 var(--font-cafe),sans-serif;color:#000}
 .program-form-field input::placeholder{color:#888;opacity:1}
+.program-date-field{position:relative}
+.program-date-field span{position:absolute;top:0;left:16px;height:48px;display:flex;align-items:center;color:#888;font-size:16px;pointer-events:none}
+.program-date-field input:invalid:not(:focus){color:transparent}
+.program-date-field input:focus+span,.program-date-field input:valid+span{display:none}
+.program-date-field input::-webkit-calendar-picker-indicator{opacity:0;cursor:pointer}
 .program-form-field select{appearance:none;cursor:pointer}
 .program-form-field input[type=number]{appearance:textfield}
 .program-form-field input[type=number]::-webkit-inner-spin-button,.program-form-field input[type=number]::-webkit-outer-spin-button{appearance:none;margin:0}
