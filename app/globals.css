@@ -15,5 +15,5 @@
 .hero h1 img{display:block;width:700px;max-width:calc(100vw - 48px);height:auto;margin:0}
 .hero .pill{margin-top:60px}
 .intro{background:#fff}
-.reviews{background:linear-gradient(to bottom,#e6e6e6 0 216px,#fff 216px calc(100% - 80px),#e6e6e6 calc(100% - 80px))}
+.reviews{background:linear-gradient(to bottom,#e6e6e6 0 216px,#fff 216px calc(100% - 56px),#e6e6e6 calc(100% - 56px))}
 @media(max-width:640px){.hero{padding-top:145px}.hero p{font-size:20px;margin-bottom:52px}.hero .pill{margin-top:56px}.site-header .logo img{width:150px}.reviews{background:#e6e6e6}}
