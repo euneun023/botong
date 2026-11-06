@@ -1,0 +1,245 @@
+{
+  "results": [
+    {
+      "route": "/",
+      "name": "home",
+      "status": 200,
+      "sourceHeight": 2085,
+      "actualHeight": 2085,
+      "normalizedRMSE": 0.12670995330762913,
+      "widths": [
+        {
+          "width": 375,
+          "scrollWidth": 375
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        }
+      ]
+    },
+    {
+      "route": "/about",
+      "name": "about",
+      "status": 200,
+      "sourceHeight": 2460,
+      "actualHeight": 2460,
+      "normalizedRMSE": 0.11216583027185588,
+      "widths": [
+        {
+          "width": 375,
+          "scrollWidth": 375
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        }
+      ]
+    },
+    {
+      "route": "/programs",
+      "name": "programs",
+      "status": 200,
+      "sourceHeight": 3635,
+      "actualHeight": 3705,
+      "normalizedRMSE": 0.29882915817677475,
+      "widths": [
+        {
+          "width": 375,
+          "scrollWidth": 375
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        }
+      ]
+    },
+    {
+      "route": "/archive",
+      "name": "archive",
+      "status": 200,
+      "sourceHeight": 2150,
+      "actualHeight": 2150,
+      "normalizedRMSE": 0.1817325954937359,
+      "widths": [
+        {
+          "width": 375,
+          "scrollWidth": 375
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        }
+      ]
+    },
+    {
+      "route": "/spaces",
+      "name": "spaces",
+      "status": 200,
+      "sourceHeight": 3436,
+      "actualHeight": 3436,
+      "normalizedRMSE": 0.06492786530344191,
+      "widths": [
+        {
+          "width": 375,
+          "scrollWidth": 375
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        }
+      ]
+    },
+    {
+      "route": "/apply/program",
+      "name": "apply-program",
+      "status": 200,
+      "sourceHeight": 2267,
+      "actualHeight": 2267,
+      "normalizedRMSE": 0.06471442964224935,
+      "widths": [
+        {
+          "width": 375,
+          "scrollWidth": 375
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        }
+      ]
+    },
+    {
+      "route": "/apply/space",
+      "name": "apply-space",
+      "status": 200,
+      "sourceHeight": 2341,
+      "actualHeight": 2341,
+      "normalizedRMSE": 0.060998079804676544,
+      "widths": [
+        {
+          "width": 375,
+          "scrollWidth": 375
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        }
+      ]
+    },
+    {
+      "route": "/contact",
+      "name": "contact",
+      "status": 200,
+      "sourceHeight": 1917,
+      "actualHeight": 1917,
+      "normalizedRMSE": 0.06197851468128817,
+      "widths": [
+        {
+          "width": 375,
+          "scrollWidth": 375
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

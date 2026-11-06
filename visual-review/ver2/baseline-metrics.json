@@ -1,0 +1,42 @@
+{
+  "home": {
+    "baselineHeight": 2085,
+    "ver2Height": 2085,
+    "baselineRMSE": 0.2038975954055786
+  },
+  "about": {
+    "baselineHeight": 2496,
+    "ver2Height": 2460,
+    "baselineRMSE": 0.2483637034893036
+  },
+  "programs": {
+    "baselineHeight": 2721,
+    "ver2Height": 3635,
+    "baselineRMSE": 0.4732370674610138
+  },
+  "archive": {
+    "baselineHeight": 2090,
+    "ver2Height": 2150,
+    "baselineRMSE": 0.3711307942867279
+  },
+  "spaces": {
+    "baselineHeight": 3436,
+    "ver2Height": 3436,
+    "baselineRMSE": 0.07876896858215332
+  },
+  "apply-program": {
+    "baselineHeight": 2235,
+    "ver2Height": 2267,
+    "baselineRMSE": 0.25106504559516907
+  },
+  "apply-space": {
+    "baselineHeight": 2363,
+    "ver2Height": 2341,
+    "baselineRMSE": 0.20663565397262573
+  },
+  "contact": {
+    "baselineHeight": 1917,
+    "ver2Height": 1917,
+    "baselineRMSE": 0.09615106880664825
+  }
+}

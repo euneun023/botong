@@ -1,0 +1,177 @@
+{
+  "pageStatus": [
+    [
+      "/",
+      200
+    ],
+    [
+      "/about",
+      200
+    ],
+    [
+      "/programs",
+      200
+    ],
+    [
+      "/archive",
+      200
+    ],
+    [
+      "/spaces",
+      200
+    ],
+    [
+      "/apply/program",
+      200
+    ],
+    [
+      "/apply/space",
+      200
+    ],
+    [
+      "/contact",
+      200
+    ]
+  ],
+  "brokenImages": [],
+  "linkStatus": [
+    {
+      "href": "/",
+      "status": 200
+    },
+    {
+      "href": "/about",
+      "status": 200
+    },
+    {
+      "href": "/programs",
+      "status": 200
+    },
+    {
+      "href": "/archive",
+      "status": 200
+    },
+    {
+      "href": "/spaces",
+      "status": 200
+    },
+    {
+      "href": "/apply/program",
+      "status": 200
+    },
+    {
+      "href": "/contact",
+      "status": 200
+    },
+    {
+      "href": "/apply/space",
+      "status": 200
+    }
+  ],
+  "navigation": [
+    {
+      "href": "/about",
+      "ok": true
+    },
+    {
+      "href": "/programs",
+      "ok": true
+    },
+    {
+      "href": "/archive",
+      "ok": true
+    },
+    {
+      "href": "/spaces",
+      "ok": true
+    },
+    {
+      "href": "/apply/program",
+      "ok": true
+    },
+    {
+      "href": "/apply/space",
+      "selected": "page"
+    },
+    {
+      "href": "/contact",
+      "selected": "page"
+    },
+    {
+      "href": "/apply/program",
+      "selected": "page"
+    }
+  ],
+  "forms": [
+    {
+      "route": "/apply/program",
+      "checks": {
+        "requiredRejected": true,
+        "invalidPhoneRejected": true,
+        "invalidEmailRejected": true,
+        "phoneMessage": true,
+        "emailMessage": true,
+        "consentRequired": true,
+        "keyboardConsent": true,
+        "notice": [
+          "신청 접수 기능을 준비 중입니다. 입력하신 내용은 전송되거나 저장되지 않았습니다."
+        ],
+        "requests": [],
+        "consoleOutputCount": 0,
+        "storage": {
+          "local": 0,
+          "session": 0,
+          "writes": 0
+        }
+      }
+    },
+    {
+      "route": "/apply/space",
+      "checks": {
+        "requiredRejected": true,
+        "invalidPhoneRejected": true,
+        "invalidEmailRejected": true,
+        "phoneMessage": true,
+        "emailMessage": true,
+        "fileNameVisible": true,
+        "consentRequired": true,
+        "keyboardConsent": true,
+        "timeOrderRejected": true,
+        "notice": [
+          "synthetic-qa.txt",
+          "현재 신청 접수 기능을 준비 중입니다. 입력한 내용과 첨부파일은 전송되거나 저장되지 않았습니다."
+        ],
+        "requests": [],
+        "consoleOutputCount": 0,
+        "storage": {
+          "local": 0,
+          "session": 0,
+          "writes": 0
+        }
+      }
+    },
+    {
+      "route": "/contact",
+      "checks": {
+        "requiredRejected": true,
+        "invalidPhoneRejected": true,
+        "invalidEmailRejected": true,
+        "phoneMessage": true,
+        "emailMessage": true,
+        "consentRequired": true,
+        "keyboardConsent": true,
+        "notice": [
+          "현재 문의 접수 기능을 준비 중입니다"
+        ],
+        "requests": [],
+        "consoleOutputCount": 0,
+        "storage": {
+          "local": 0,
+          "session": 0,
+          "writes": 0
+        }
+      }
+    }
+  ],
+  "errors": []
+}

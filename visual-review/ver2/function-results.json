@@ -1,0 +1,627 @@
+{
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "images": [
+        {
+          "src": "/_next/image?url=%2Fimages%2Ftheme%2F%EB%A1%9C%EA%B3%A01.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Ftheme%2F%EB%A1%9C%EA%B3%A01.png&w=3840&q=75",
+          "loaded": true
+        }
+      ],
+      "fonts": [
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "jandari",
+          "loaded": true
+        }
+      ],
+      "links": [
+        "/",
+        "/about",
+        "/programs",
+        "/archive",
+        "/spaces",
+        "/apply/program",
+        "/about",
+        "/about"
+      ],
+      "unlabeled": []
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "images": [
+        {
+          "src": "/_next/image?url=%2Fimages%2Ftheme%2F%EB%A1%9C%EA%B3%A01.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Ftheme%2F%EC%82%AC%EC%97%85%20%EC%86%8C%EA%B0%9C.png&w=3840&q=75",
+          "loaded": true
+        }
+      ],
+      "fonts": [
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "jandari",
+          "loaded": true
+        }
+      ],
+      "links": [
+        "/",
+        "/about",
+        "/programs",
+        "/archive",
+        "/spaces",
+        "/apply/program",
+        "/apply/program",
+        "/programs",
+        "/archive",
+        "/spaces"
+      ],
+      "unlabeled": []
+    },
+    {
+      "route": "/programs",
+      "status": 200,
+      "images": [
+        {
+          "src": "/_next/image?url=%2Fimages%2Ftheme%2F%EB%A1%9C%EA%B3%A01.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Ftheme%2F%EC%84%B8%EB%AF%B8%EB%82%98%E3%83%BB%EA%B0%95%EC%A2%8C.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%8B%A0%EA%B7%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_2.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%8B%A0%EA%B7%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_1.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_4.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_6.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_8.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_3.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_5.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_7.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_9.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_10.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_12.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_1.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_2.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fprograms%2F%EC%A7%80%EB%82%9C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8_11.png&w=3840&q=75",
+          "loaded": true
+        }
+      ],
+      "fonts": [
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "jandari",
+          "loaded": true
+        }
+      ],
+      "links": [
+        "/",
+        "/about",
+        "/programs",
+        "/archive",
+        "/spaces",
+        "/apply/program",
+        "/apply/program"
+      ],
+      "unlabeled": []
+    },
+    {
+      "route": "/archive",
+      "status": 200,
+      "images": [
+        {
+          "src": "/_next/image?url=%2Fimages%2Ftheme%2F%EB%A1%9C%EA%B3%A01.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Ftheme%2F%EC%BD%98%ED%85%90%EC%B8%A0%20%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Farchive%2Fcard.png&w=1920&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Farchive%2Fcard-1.png&w=1920&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Farchive%2Fcard-2.png&w=1920&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Farchive%2Fcard%20%EB%B3%B5%EC%82%AC%EB%B3%B8.png&w=1920&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Farchive%2Fcard%20%EB%B3%B5%EC%82%AC%EB%B3%B8.png&w=1920&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Farchive%2Fcard%20%EB%B3%B5%EC%82%AC%EB%B3%B8.png&w=1920&q=75",
+          "loaded": true
+        }
+      ],
+      "fonts": [
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "jandari",
+          "loaded": true
+        }
+      ],
+      "links": [
+        "/",
+        "/about",
+        "/programs",
+        "/archive",
+        "/spaces",
+        "/apply/program",
+        "/contact"
+      ],
+      "unlabeled": []
+    },
+    {
+      "route": "/spaces",
+      "status": 200,
+      "images": [
+        {
+          "src": "/_next/image?url=%2Fimages%2Ftheme%2F%EB%A1%9C%EA%B3%A01.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Ftheme%2F%EA%B3%B5%EA%B0%84%20%EB%8C%80%EC%97%AC.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%A1%9C%EB%B9%843.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%A1%9C%EB%B9%841.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%A1%9C%EB%B9%842.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%B3%B5%EB%8F%841.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%B3%B5%EB%8F%843.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%B3%B5%EB%8F%842.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EA%B0%95%EC%9D%98%EC%8B%A41.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EA%B0%95%EC%9D%98%EC%8B%A42.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EA%B0%95%EC%9D%98%EC%8B%A43.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EC%84%B8%EB%AF%B8%EB%82%98%EC%8B%A41.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%A3%B81%202.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%A3%B82.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Fspaces%2F%EB%A3%B81.png&w=3840&q=75",
+          "loaded": true
+        }
+      ],
+      "fonts": [
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "jandari",
+          "loaded": true
+        }
+      ],
+      "links": [
+        "/",
+        "/about",
+        "/programs",
+        "/archive",
+        "/spaces",
+        "/apply/program",
+        "/apply/space",
+        "/apply/space",
+        "/apply/space",
+        "/apply/space"
+      ],
+      "unlabeled": []
+    },
+    {
+      "route": "/apply/program",
+      "status": 200,
+      "images": [
+        {
+          "src": "/_next/image?url=%2Fimages%2Ftheme%2F%EB%A1%9C%EA%B3%A01.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Ftheme%2F%EC%84%B8%EB%AF%B8%EB%82%98%E3%83%BB%EA%B0%95%EC%A2%8C%20%EC%8B%A0%EC%B2%AD.png&w=3840&q=75",
+          "loaded": true
+        }
+      ],
+      "fonts": [
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "jandari",
+          "loaded": true
+        }
+      ],
+      "links": [
+        "/",
+        "/about",
+        "/programs",
+        "/archive",
+        "/spaces",
+        "/apply/program",
+        "/apply/program",
+        "/apply/space",
+        "/contact",
+        "/programs"
+      ],
+      "unlabeled": []
+    },
+    {
+      "route": "/apply/space",
+      "status": 200,
+      "images": [
+        {
+          "src": "/_next/image?url=%2Fimages%2Ftheme%2F%EB%A1%9C%EA%B3%A01.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Ftheme%2F%EB%8C%80%EA%B4%80%20%EC%8B%A0%EC%B2%AD.png&w=3840&q=75",
+          "loaded": true
+        }
+      ],
+      "fonts": [
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "jandari",
+          "loaded": true
+        }
+      ],
+      "links": [
+        "/",
+        "/about",
+        "/programs",
+        "/archive",
+        "/spaces",
+        "/apply/program",
+        "/apply/program",
+        "/apply/space",
+        "/contact",
+        "/spaces"
+      ],
+      "unlabeled": []
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "images": [
+        {
+          "src": "/_next/image?url=%2Fimages%2Ftheme%2F%EB%A1%9C%EA%B3%A01.png&w=3840&q=75",
+          "loaded": true
+        },
+        {
+          "src": "/_next/image?url=%2Fimages%2Ftheme%2F%EB%AC%B8%EC%9D%98%20%ED%95%98%EA%B8%B0.png&w=3840&q=75",
+          "loaded": true
+        }
+      ],
+      "fonts": [
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "cafe",
+          "loaded": true
+        },
+        {
+          "family": "jandari",
+          "loaded": true
+        }
+      ],
+      "links": [
+        "/",
+        "/about",
+        "/programs",
+        "/archive",
+        "/spaces",
+        "/apply/program",
+        "/apply/program",
+        "/apply/space",
+        "/contact"
+      ],
+      "unlabeled": []
+    }
+  ],
+  "linkStatus": [
+    {
+      "href": "/",
+      "status": 200
+    },
+    {
+      "href": "/about",
+      "status": 200
+    },
+    {
+      "href": "/programs",
+      "status": 200
+    },
+    {
+      "href": "/archive",
+      "status": 200
+    },
+    {
+      "href": "/spaces",
+      "status": 200
+    },
+    {
+      "href": "/apply/program",
+      "status": 200
+    },
+    {
+      "href": "/contact",
+      "status": 200
+    },
+    {
+      "href": "/apply/space",
+      "status": 200
+    }
+  ],
+  "navigation": [
+    {
+      "href": "/about",
+      "ok": true
+    },
+    {
+      "href": "/programs",
+      "ok": true
+    },
+    {
+      "href": "/archive",
+      "ok": true
+    },
+    {
+      "href": "/spaces",
+      "ok": true
+    },
+    {
+      "href": "/apply/program",
+      "ok": true
+    },
+    {
+      "href": "/apply/space",
+      "selected": "page"
+    },
+    {
+      "href": "/contact",
+      "selected": "page"
+    },
+    {
+      "href": "/apply/program",
+      "selected": "page"
+    }
+  ],
+  "forms": [
+    {
+      "route": "/apply/program",
+      "checks": {
+        "requiredRejected": true,
+        "invalidPhoneRejected": true,
+        "invalidEmailRejected": true,
+        "phoneMessage": true,
+        "emailMessage": true,
+        "consentRequired": true,
+        "keyboardConsent": true,
+        "notice": [
+          "신청 접수 기능을 준비 중입니다. 입력하신 내용은 전송되거나 저장되지 않았습니다."
+        ],
+        "requests": [],
+        "consoleOutputCount": 0,
+        "storage": {
+          "local": 0,
+          "session": 0,
+          "writes": 0
+        }
+      }
+    },
+    {
+      "route": "/apply/space",
+      "checks": {
+        "requiredRejected": true,
+        "invalidPhoneRejected": true,
+        "invalidEmailRejected": true,
+        "phoneMessage": true,
+        "emailMessage": true,
+        "fileNameVisible": true,
+        "consentRequired": true,
+        "keyboardConsent": true,
+        "timeOrderRejected": true,
+        "notice": [
+          "synthetic-qa.txt",
+          "현재 신청 접수 기능을 준비 중입니다. 입력한 내용과 첨부파일은 전송되거나 저장되지 않았습니다."
+        ],
+        "requests": [],
+        "consoleOutputCount": 0,
+        "storage": {
+          "local": 0,
+          "session": 0,
+          "writes": 0
+        }
+      }
+    },
+    {
+      "route": "/contact",
+      "checks": {
+        "requiredRejected": true,
+        "invalidPhoneRejected": true,
+        "invalidEmailRejected": true,
+        "phoneMessage": true,
+        "emailMessage": true,
+        "consentRequired": true,
+        "keyboardConsent": true,
+        "notice": [
+          "현재 문의 접수 기능을 준비 중입니다"
+        ],
+        "requests": [],
+        "consoleOutputCount": 0,
+        "storage": {
+          "local": 0,
+          "session": 0,
+          "writes": 0
+        }
+      }
+    }
+  ],
+  "errors": []
+}

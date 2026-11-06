@@ -1,0 +1,257 @@
+{
+  "stage": "first",
+  "base": "http://localhost:3001",
+  "results": [
+    {
+      "route": "/",
+      "name": "home",
+      "status": 200,
+      "sourceHeight": 2085,
+      "actualHeight": 2085,
+      "normalizedRMSE": 0.1289150665549963,
+      "widths": [
+        {
+          "width": 375,
+          "scrollWidth": 375
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        }
+      ]
+    },
+    {
+      "route": "/about",
+      "name": "about",
+      "status": 200,
+      "sourceHeight": 2460,
+      "actualHeight": 2460,
+      "normalizedRMSE": 0.11527830842947068,
+      "widths": [
+        {
+          "width": 375,
+          "scrollWidth": 375
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        }
+      ]
+    },
+    {
+      "route": "/programs",
+      "name": "programs",
+      "status": 200,
+      "sourceHeight": 3635,
+      "actualHeight": 3705,
+      "normalizedRMSE": 0.29926957137360966,
+      "widths": [
+        {
+          "width": 375,
+          "scrollWidth": 375
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        }
+      ]
+    },
+    {
+      "route": "/archive",
+      "name": "archive",
+      "status": 200,
+      "sourceHeight": 2150,
+      "actualHeight": 2150,
+      "normalizedRMSE": 0.18400775758940907,
+      "widths": [
+        {
+          "width": 375,
+          "scrollWidth": 375
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        }
+      ]
+    },
+    {
+      "route": "/spaces",
+      "name": "spaces",
+      "status": 200,
+      "sourceHeight": 3436,
+      "actualHeight": 3436,
+      "normalizedRMSE": 0.06807922167479018,
+      "widths": [
+        {
+          "width": 375,
+          "scrollWidth": 375
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        }
+      ]
+    },
+    {
+      "route": "/apply/program",
+      "name": "apply-program",
+      "status": 200,
+      "sourceHeight": 2267,
+      "actualHeight": 2267,
+      "normalizedRMSE": 0.17223723435313318,
+      "widths": [
+        {
+          "width": 375,
+          "scrollWidth": 375
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        }
+      ]
+    },
+    {
+      "route": "/apply/space",
+      "name": "apply-space",
+      "status": 200,
+      "sourceHeight": 2341,
+      "actualHeight": 2341,
+      "normalizedRMSE": 0.14700649724020767,
+      "widths": [
+        {
+          "width": 375,
+          "scrollWidth": 375
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        }
+      ]
+    },
+    {
+      "route": "/contact",
+      "name": "contact",
+      "status": 200,
+      "sourceHeight": 1917,
+      "actualHeight": 1917,
+      "normalizedRMSE": 0.07007574588461356,
+      "widths": [
+        {
+          "width": 375,
+          "scrollWidth": 375
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024
+        },
+        {
+          "width": 1440,
+          "scrollWidth": 1440
+        }
+      ]
+    }
+  ],
+  "errors": [
+    "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <HTTPAccessFallbackErrorBoundary pathname=\"/\" notFound={<NotAllowedRootHTTPFallbackError>} forbidden={undefined} ...>\n      <RedirectBoundary>\n        <RedirectErrorBoundary router={{...}}>\n          <Head>\n          <__next_root_layout_boundary__>\n            <SegmentViewNode type=\"layout\" pagePath=\"layout.tsx\">\n              <SegmentTrieNode>\n              <link>\n              <script>\n              <RootLayout>\n                <html lang=\"ko\" className=\"cafe_61932...\">\n                  <body>\n                    <SiteHeader>\n                      <header className=\"site-header\">\n                        ...\n                          <a className=\"logo\" aria-label=\"보통의 인문학 홈\" ref={function} onClick={function onClick} ...>\n                            <img\n                              alt=\"보통의 인문학\"\n                              fetchPriority={undefined}\n+                             loading={undefined}\n-                             loading=\"eager\"\n                              width={1736}\n                              height={262}\n                              decoding=\"async\"\n                              data-nimg=\"1\"\n                              className={undefined}\n                              style={{color:\"transparent\"}}\n                              sizes={undefined}\n                              srcSet={\"/_next/image?url=%2Fimages%2Ftheme%2F%EB%A1%9C%EA%B3%A01.png&w=1920&q=75 1x, /...\"}\n                              src={\"/_next/image?url=%2Fimages%2Ftheme%2F%EB%A1%9C%EA%B3%A01.png&w=3840&q=75\"}\n                              ref={function}\n                              onLoad={function onLoad}\n                              onError={function onError}\n                            >\n                            ...\n                    ...\n          ...\n",
+    "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>\n      <LoadingBoundary name=\"/\" loading={null}>\n        <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>\n          <HTTPAccessFallbackErrorBoundary pathname=\"/\" notFound={{...}} forbidden={undefined} unauthorized={undefined} ...>\n            <RedirectBoundary>\n              <RedirectErrorBoundary router={{...}}>\n                <InnerLayoutRouter url=\"/\" tree={[...]} params={{}} renderTree={{...}} segmentPath={[...]} ...>\n                  <SegmentViewNode type=\"page\" pagePath=\"page.tsx\">\n                    <SegmentTrieNode>\n                    <Home>\n                      <main>\n                        <section className=\"hero\">\n                          <p>\n                          <h1>\n                            <img\n                              alt=\"보통의 인문학\"\n                              fetchPriority={undefined}\n+                             loading={undefined}\n-                             loading=\"eager\"\n                              width={1736}\n                              height={262}\n                              decoding=\"async\"\n                              data-nimg=\"1\"\n                              className={undefined}\n                              style={{color:\"transparent\"}}\n                              sizes={undefined}\n                              srcSet={\"/_next/image?url=%2Fimages%2Ftheme%2F%EB%A1%9C%EA%B3%A01.png&w=1920&q=75 1x, /...\"}\n                              src={\"/_next/image?url=%2Fimages%2Ftheme%2F%EB%A1%9C%EA%B3%A01.png&w=3840&q=75\"}\n                              ref={function}\n                              onLoad={function onLoad}\n                              onError={function onError}\n                            >\n                            ...\n                          ...\n                        ...\n                  ...\n                ...\n",
+    "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>\n      <LoadingBoundary name=\"about/\" loading={null}>\n        <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>\n          <RedirectBoundary>\n            <RedirectErrorBoundary router={{...}}>\n              <InnerLayoutRouter url=\"/about\" tree={[...]} params={{}} renderTree={{...}} segmentPath={[...]} ...>\n                <SegmentViewNode type=\"page\" pagePath=\"about/page...\">\n                  <SegmentTrieNode>\n                  <AboutPage>\n                    <main className=\"about-page\">\n                      <section className=\"about-hero\">\n                        <div className=\"about-hero...\">\n                          <h1>\n                            <img\n                              alt=\"사업 소개\"\n                              fetchPriority={undefined}\n+                             loading={undefined}\n-                             loading=\"eager\"\n                              width={1179}\n                              height={251}\n                              decoding=\"async\"\n                              data-nimg=\"1\"\n                              className={undefined}\n                              style={{color:\"transparent\"}}\n                              sizes={undefined}\n                              srcSet={\"/_next/image?url=%2Fimages%2Ftheme%2F%EC%82%AC%EC%97%85%20%EC%86%8C%EA%B0%9C.p...\"}\n                              src={\"/_next/image?url=%2Fimages%2Ftheme%2F%EC%82%AC%EC%97%85%20%EC%86%8C%EA%B0%9C.png&...\"}\n                              ref={function}\n                              onLoad={function onLoad}\n                              onError={function onError}\n                            >\n                            ...\n                          ...\n                      ...\n                ...\n              ...\n",
+    "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <HTTPAccessFallbackErrorBoundary pathname=\"/archive\" notFound={<NotAllowedRootHTTPFallbackError>} ...>\n      <RedirectBoundary>\n        <RedirectErrorBoundary router={{...}}>\n          <Head>\n          <__next_root_layout_boundary__>\n            <SegmentViewNode type=\"layout\" pagePath=\"layout.tsx\">\n              <SegmentTrieNode>\n              <link>\n              <script>\n              <RootLayout>\n                <html lang=\"ko\" className=\"cafe_61932...\">\n                  <body>\n                    <SiteHeader>\n                      <header className=\"site-header\">\n                        ...\n                          <a className=\"logo\" aria-label=\"보통의 인문학 홈\" ref={function} onClick={function onClick} ...>\n                            <img\n                              alt=\"보통의 인문학\"\n                              fetchPriority={undefined}\n+                             loading={undefined}\n-                             loading=\"eager\"\n                              width={1736}\n                              height={262}\n                              decoding=\"async\"\n                              data-nimg=\"1\"\n                              className={undefined}\n                              style={{color:\"transparent\"}}\n                              sizes={undefined}\n                              srcSet={\"/_next/image?url=%2Fimages%2Ftheme%2F%EB%A1%9C%EA%B3%A01.png&w=1920&q=75 1x, /...\"}\n                              src={\"/_next/image?url=%2Fimages%2Ftheme%2F%EB%A1%9C%EA%B3%A01.png&w=3840&q=75\"}\n                              ref={function}\n                              onLoad={function onLoad}\n                              onError={function onError}\n                            >\n                            ...\n                    ...\n          ...\n",
+    "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>\n      <LoadingBoundary name=\"archive/\" loading={null}>\n        <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>\n          <RedirectBoundary>\n            <RedirectErrorBoundary router={{...}}>\n              <InnerLayoutRouter url=\"/archive\" tree={[...]} params={{}} renderTree={{...}} segmentPath={[...]} ...>\n                <SegmentViewNode type=\"page\" pagePath=\"archive/pa...\">\n                  <SegmentTrieNode>\n                  <ArchivePage>\n                    <main className=\"archive-page\">\n                      <section className=\"archive-hero\">\n                        <div className=\"archive-he...\">\n                          <h1>\n                            <img\n                              alt=\"콘텐츠 아카이브\"\n                              fetchPriority={undefined}\n+                             loading={undefined}\n-                             loading=\"eager\"\n                              width={2001}\n                              height={262}\n                              decoding=\"async\"\n                              data-nimg=\"1\"\n                              className={undefined}\n                              style={{color:\"transparent\"}}\n                              sizes={undefined}\n                              srcSet={\"/_next/image?url=%2Fimages%2Ftheme%2F%EC%BD%98%ED%85%90%EC%B8%A0%20%EC%95%84%E...\"}\n                              src={\"/_next/image?url=%2Fimages%2Ftheme%2F%EC%BD%98%ED%85%90%EC%B8%A0%20%EC%95%84%EC%B...\"}\n                              ref={function}\n                              onLoad={function onLoad}\n                              onError={function onError}\n                            >\n                            ...\n                          ...\n                      <div className=\"archive-co...\">\n                        <ArchiveSection>\n                          <section className=\"archive-se...\" aria-labelledby=\"archive-bo...\">\n                            <div>\n                            <div className=\"archive-cards\">\n                              <ArchiveCard>\n                                <article className=\"archive-card\">\n                                  <img\n                                    alt=\"소크라테스의 변명 콘텐츠 표지\"\n                                    fetchPriority={undefined}\n+                                   loading=\"lazy\"\n-                                   loading=\"eager\"\n                                    width={884}\n                                    height={1176}\n                                    decoding=\"async\"\n                                    data-nimg=\"1\"\n                                    className={undefined}\n                                    style={{color:\"transparent\"}}\n                                    sizes={undefined}\n                                    srcSet={\"/_next/image?url=%2Fimages%2Farchive%2Fcard.png&w=1080&q=75 1x, /_next/i...\"}\n                                    src={\"/_next/image?url=%2Fimages%2Farchive%2Fcard.png&w=1920&q=75\"}\n                                    ref={function}\n                                    onLoad={function onLoad}\n                                    onError={function onError}\n                                  >\n                                  ...\n                              <ArchiveCard>\n                                <article className=\"archive-card\">\n                                  <img\n                                    alt=\"그리스 비극 걸작선 콘텐츠 표지\"\n                                    fetchPriority={undefined}\n+                                   loading=\"lazy\"\n-                                   loading=\"eager\"\n                                    width={884}\n                                    height={1176}\n                                    decoding=\"async\"\n                                    data-nimg=\"1\"\n                                    className={undefined}\n                                    style={{color:\"transparent\"}}\n                                    sizes={undefined}\n                                    srcSet={\"/_next/image?url=%2Fimages%2Farchive%2Fcard-1.png&w=1080&q=75 1x, /_next...\"}\n                                    src={\"/_next/image?url=%2Fimages%2Farchive%2Fcard-1.png&w=1920&q=75\"}\n                                    ref={function}\n                                    onLoad={function onLoad}\n                                    onError={function onError}\n                                  >\n                                  ...\n                              <ArchiveCard>\n                                <article className=\"archive-card\">\n                                  <img\n                                    alt=\"사기열전 콘텐츠 표지\"\n                                    fetchPriority={undefined}\n+                                   loading=\"lazy\"\n-                                   loading=\"eager\"\n                                    width={884}\n                                    height={1176}\n                                    decoding=\"async\"\n                                    data-nimg=\"1\"\n                                    className={undefined}\n                                    style={{color:\"transparent\"}}\n                                    sizes={undefined}\n                                    srcSet={\"/_next/image?url=%2Fimages%2Farchive%2Fcard-2.png&w=1080&q=75 1x, /_next...\"}\n                                    src={\"/_next/image?url=%2Fimages%2Farchive%2Fcard-2.png&w=1920&q=75\"}\n                                    ref={function}\n                                    onLoad={function onLoad}\n                                    onError={function onError}\n                                  >\n                                  ...\n                        <ArchiveSection>\n                          <section className=\"archive-se...\" aria-labelledby=\"archive-fi...\">\n                            <div>\n                            <div className=\"archive-cards\">\n                              <ArchiveCard>\n                                <article className=\"archive-card\">\n                                  <img\n                                    alt=\"매트릭스 (The Matrix) 콘텐츠 표지\"\n                                    fetchPriority={undefined}\n+                                   loading=\"lazy\"\n-                                   loading=\"eager\"\n                                    width={884}\n                                    height={1176}\n                                    decoding=\"async\"\n                                    data-nimg=\"1\"\n                                    className={undefined}\n                                    style={{color:\"transparent\"}}\n                                    sizes={undefined}\n                                    srcSet={\"/_next/image?url=%2Fimages%2Farchive%2Fcard%20%EB%B3%B5%EC%82%AC%EB%B3%B...\"}\n                                    src={\"/_next/image?url=%2Fimages%2Farchive%2Fcard%20%EB%B3%B5%EC%82%AC%EB%B3%B8.p...\"}\n                                    ref={function}\n                                    onLoad={function onLoad}\n                                    onError={function onError}\n                                  >\n                                  ...\n                              <ArchiveCard>\n                                <article className=\"archive-card\">\n                                  <img\n                                    alt=\"맨 오브 라만차 (Man of La Mancha) 콘텐츠 표지\"\n                                    fetchPriority={undefined}\n+                                   loading=\"lazy\"\n-                                   loading=\"eager\"\n                                    width={884}\n                                    height={1176}\n                                    decoding=\"async\"\n                                    data-nimg=\"1\"\n                                    className={undefined}\n                                    style={{color:\"transparent\"}}\n                                    sizes={undefined}\n                                    srcSet={\"/_next/image?url=%2Fimages%2Farchive%2Fcard%20%EB%B3%B5%EC%82%AC%EB%B3%B...\"}\n                                    src={\"/_next/image?url=%2Fimages%2Farchive%2Fcard%20%EB%B3%B5%EC%82%AC%EB%B3%B8.p...\"}\n                                    ref={function}\n                                    onLoad={function onLoad}\n                                    onError={function onError}\n                                  >\n                                  ...\n                              <ArchiveCard>\n                                <article className=\"archive-card\">\n                                  <img\n                                    alt=\"인생은 아름다워 (Life Is Beautiful) 콘텐츠 표지\"\n                                    fetchPriority={undefined}\n+                                   loading=\"lazy\"\n-                                   loading=\"eager\"\n                                    width={884}\n                                    height={1176}\n                                    decoding=\"async\"\n                                    data-nimg=\"1\"\n                                    className={undefined}\n                                    style={{color:\"transparent\"}}\n                                    sizes={undefined}\n                                    srcSet={\"/_next/image?url=%2Fimages%2Farchive%2Fcard%20%EB%B3%B5%EC%82%AC%EB%B3%B...\"}\n                                    src={\"/_next/image?url=%2Fimages%2Farchive%2Fcard%20%EB%B3%B5%EC%82%AC%EB%B3%B8.p...\"}\n                                    ref={function}\n                                    onLoad={function onLoad}\n                                    onError={function onError}\n                                  >\n                                  ...\n                ...\n              ...\n",
+    "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>\n      <LoadingBoundary name=\"program/\" loading={null}>\n        <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>\n          <RedirectBoundary>\n            <RedirectErrorBoundary router={{...}}>\n              <InnerLayoutRouter url=\"/apply/pro...\" tree={[...]} params={{}} renderTree={{...}} segmentPath={[...]} ...>\n                <SegmentViewNode type=\"page\" pagePath=\"apply/prog...\">\n                  <SegmentTrieNode>\n                  <ProgramApplicationPage>\n                    <main className=\"program-ap...\">\n                      <nav>\n                      <section className=\"program-ap...\">\n                        <div className=\"program-ap...\">\n                          <h1>\n                            <img\n                              alt=\"세미나·강좌 신청\"\n                              fetchPriority={undefined}\n+                             loading={undefined}\n-                             loading=\"eager\"\n                              width={2115}\n                              height={262}\n                              decoding=\"async\"\n                              data-nimg=\"1\"\n                              className={undefined}\n                              style={{color:\"transparent\"}}\n                              sizes={undefined}\n                              srcSet={\"/_next/image?url=%2Fimages%2Ftheme%2F%EC%84%B8%EB%AF%B8%EB%82%98%E3%83%BB%EA%B...\"}\n                              src={\"/_next/image?url=%2Fimages%2Ftheme%2F%EC%84%B8%EB%AF%B8%EB%82%98%E3%83%BB%EA%B0%9...\"}\n                              ref={function}\n                              onLoad={function onLoad}\n                              onError={function onError}\n                            >\n                            ...\n                          ...\n                      ...\n                ...\n              ...\n",
+    "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <HTTPAccessFallbackErrorBoundary pathname=\"/apply/space\" notFound={<NotAllowedRootHTTPFallbackError>} ...>\n      <RedirectBoundary>\n        <RedirectErrorBoundary router={{...}}>\n          <Head>\n          <__next_root_layout_boundary__>\n            <SegmentViewNode type=\"layout\" pagePath=\"layout.tsx\">\n              <SegmentTrieNode>\n              <link>\n              <script>\n              <RootLayout>\n                <html lang=\"ko\" className=\"cafe_61932...\">\n                  <body>\n                    <SiteHeader>\n                      <header className=\"site-header\">\n                        ...\n                          <a className=\"logo\" aria-label=\"보통의 인문학 홈\" ref={function} onClick={function onClick} ...>\n                            <img\n                              alt=\"보통의 인문학\"\n                              fetchPriority={undefined}\n+                             loading={undefined}\n-                             loading=\"eager\"\n                              width={1736}\n                              height={262}\n                              decoding=\"async\"\n                              data-nimg=\"1\"\n                              className={undefined}\n                              style={{color:\"transparent\"}}\n                              sizes={undefined}\n                              srcSet={\"/_next/image?url=%2Fimages%2Ftheme%2F%EB%A1%9C%EA%B3%A01.png&w=1920&q=75 1x, /...\"}\n                              src={\"/_next/image?url=%2Fimages%2Ftheme%2F%EB%A1%9C%EA%B3%A01.png&w=3840&q=75\"}\n                              ref={function}\n                              onLoad={function onLoad}\n                              onError={function onError}\n                            >\n                            ...\n                    ...\n          ...\n",
+    "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>\n      <LoadingBoundary name=\"space/\" loading={null}>\n        <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>\n          <RedirectBoundary>\n            <RedirectErrorBoundary router={{...}}>\n              <InnerLayoutRouter url=\"/apply/space\" tree={[...]} params={{}} renderTree={{...}} segmentPath={[...]} ...>\n                <SegmentViewNode type=\"page\" pagePath=\"apply/spac...\">\n                  <SegmentTrieNode>\n                  <SpaceApplicationPage>\n                    <main className=\"space-appl...\">\n                      <nav>\n                      <section className=\"space-appl...\">\n                        <div className=\"space-appl...\">\n                          <h1>\n                            <img\n                              alt=\"대관 신청\"\n                              fetchPriority={undefined}\n+                             loading={undefined}\n-                             loading=\"eager\"\n                              width={1179}\n                              height={262}\n                              decoding=\"async\"\n                              data-nimg=\"1\"\n                              className={undefined}\n                              style={{color:\"transparent\"}}\n                              sizes={undefined}\n                              srcSet={\"/_next/image?url=%2Fimages%2Ftheme%2F%EB%8C%80%EA%B4%80%20%EC%8B%A0%EC%B2%AD.p...\"}\n                              src={\"/_next/image?url=%2Fimages%2Ftheme%2F%EB%8C%80%EA%B4%80%20%EC%8B%A0%EC%B2%AD.png&...\"}\n                              ref={function}\n                              onLoad={function onLoad}\n                              onError={function onError}\n                            >\n                            ...\n                          ...\n                      ...\n                ...\n              ...\n",
+    "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>\n      <LoadingBoundary name=\"contact/\" loading={null}>\n        <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>\n          <RedirectBoundary>\n            <RedirectErrorBoundary router={{...}}>\n              <InnerLayoutRouter url=\"/contact\" tree={[...]} params={{}} renderTree={{...}} segmentPath={[...]} ...>\n                <SegmentViewNode type=\"page\" pagePath=\"contact/pa...\">\n                  <SegmentTrieNode>\n                  <ContactPage>\n                    <main className=\"contact-page\">\n                      <nav>\n                      <section className=\"contact-hero\">\n                        <div className=\"contact-inner\">\n                          <h1>\n                            <img\n                              alt=\"문의 하기\"\n                              fetchPriority={undefined}\n+                             loading={undefined}\n-                             loading=\"eager\"\n                              width={1173}\n                              height={262}\n                              decoding=\"async\"\n                              data-nimg=\"1\"\n                              className={undefined}\n                              style={{color:\"transparent\"}}\n                              sizes={undefined}\n                              srcSet={\"/_next/image?url=%2Fimages%2Ftheme%2F%EB%AC%B8%EC%9D%98%20%ED%95%98%EA%B8%B0.p...\"}\n                              src={\"/_next/image?url=%2Fimages%2Ftheme%2F%EB%AC%B8%EC%9D%98%20%ED%95%98%EA%B8%B0.png&...\"}\n                              ref={function}\n                              onLoad={function onLoad}\n                              onError={function onError}\n                            >\n                            ...\n                          ...\n                      ...\n                ...\n              ...\n"
+  ]
+}
