@@ -10,6 +10,15 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://botong-inmunhak.com'),
   title: '보통의 인문학',
   description: '보통 사람들을 위한 보통의 인문학',
+  openGraph: {
+    title: '보통의 인문학',
+    description: '보통 사람들을 위한 보통의 인문학',
+    url: '/',
+    siteName: '보통의 인문학',
+    images: ['/images/theme/로고1.png'],
+    locale: 'ko_KR',
+    type: 'website',
+  },
   verification: {
     google: '03Mw7pgR9lBMvZjb9ph-4g1Jqr3hzCwBWfzfTdelgMI',
     other: {
