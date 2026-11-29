@@ -1,11 +1,16 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import Image from 'next/image';
 import { ProgramCard } from '@/components/programs/ProgramCard';
 import { newPrograms, pastProgramGroups, type Program } from '@/data/programs';
 import './programs.css';
 
-export const metadata: Metadata = { title: '세미나 · 강좌 | 보통의 인문학' };
+export const metadata: Metadata = pageMetadata({
+  path: '/programs',
+  title: '세미나 · 강좌 | 보통의 인문학',
+  description: '인문학을 처음 접하는 사람에게는 대화형 세미나를, 한 가지 주제를 깊이 탐구하고 싶은 사람에게는 체계적인 강좌를 제공합니다. 보통의 인문학의 신규 프로그램과 지난 프로그램을 소개합니다.',
+});
 
 function ProgramSection({ title, programs, id, category = false, subtitle }: { title: string; programs: Program[]; id: string; category?: boolean; subtitle?: string }) {
   return <section className={`programs-section programs-section-${id} ${category ? 'programs-section-category' : ''}`} aria-labelledby={id}>

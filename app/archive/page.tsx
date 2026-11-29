@@ -1,10 +1,15 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import Image from 'next/image';
 import { ArchiveSelector } from '@/components/archive/ArchiveSelector';
 import './archive.css';
 
-export const metadata: Metadata = { title: '콘텐츠 아카이브 | 보통의 인문학' };
+export const metadata: Metadata = pageMetadata({
+  path: '/archive',
+  title: '콘텐츠 아카이브 | 보통의 인문학',
+  description: '인문학을 처음 접하는 사람에게는 쉽고 친근한 콘텐츠를 제공합니다. 온라인 콘텐츠로 일상에서 인문학을 자주 만날 수 있습니다.',
+});
 
 export default function ArchivePage() {
   return <main className="archive-page">

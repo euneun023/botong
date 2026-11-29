@@ -1,11 +1,16 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import Image from 'next/image';
 import './about.css';
 
 const styles = { about: 'about-page', hero: 'about-hero', heroInner: 'about-hero-inner', outlineButton: 'about-outline-button', darkButton: 'about-dark-button', section: 'about-section', gray: 'about-gray', column: 'about-column', rule: 'about-rule', lead: 'about-lead', body: 'about-body' };
 
-export const metadata: Metadata = { title: '사업 소개 | 보통의 인문학' };
+export const metadata: Metadata = pageMetadata({
+  path: '/about',
+  title: '사업 소개 | 보통의 인문학',
+  description: '보통 사람들을 위한, 보통의 인문학을 소개합니다. 일상에서 인문학을 만날 수 있는 콘텐츠부터 생각을 나누는 세미나, 특정 주제를 깊이 탐구하는 강좌까지 다양한 배움의 기회를 제공합니다.',
+});
 
 function AboutSection({ tone, title, lead, paragraphs, cta, href }: { tone?: boolean; title: React.ReactNode; lead: React.ReactNode; paragraphs: React.ReactNode[]; cta: string; href: string }) {
   return <section className={`${styles.section} ${tone ? styles.gray : ''}`}><div className={styles.column}>

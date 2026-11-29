@@ -1,11 +1,16 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import Image from 'next/image';
 import { ApplicationNav } from '@/components/layout/ApplicationNav';
 import { ProgramApplicationForm } from '@/components/forms/ProgramApplicationForm';
 import './program.css';
 
-export const metadata: Metadata = { title: '강좌 신청 | 보통의 인문학' };
+export const metadata: Metadata = pageMetadata({
+  path: '/apply/program',
+  title: '강좌 신청 | 보통의 인문학',
+  description: '세미나부터 강좌까지, 자신의 속도에 맞춰 인문학을 만나고 탐구할 수 있습니다. 보통의 인문학 세미나·강좌 신청 안내 페이지입니다.',
+});
 
 export default function ProgramApplicationPage() {
   return <main className="program-application-page">

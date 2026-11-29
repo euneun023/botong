@@ -14,8 +14,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/contact',
   ];
 
+  // lastmod is intentionally omitted: `new Date()` stamped every request with
+  // the current time, which is not a real content-modification date. Add it
+  // back only from a real per-page modification source.
   return routes.map((route) => ({
     url: `${BASE_URL}${route}`,
-    lastModified: new Date(),
   }));
 }
