@@ -1,0 +1,12 @@
+# Domain-level redirect: send the default Netlify subdomain of the production
+# site to the real production domain so the same pages are not served (and
+# indexed) under two hostnames. The rule matches only this exact host, so
+# deploy previews (deploy-preview-N--botong.netlify.app), branch deploys (<branch>--botong.netlify.app) and
+# unique deploy URLs (<id>--botong.netlify.app) are not affected.
+# force = true ("301!") is required because the paths exist on this host.
+# Only redirects are configured here; build settings stay in the Netlify UI.
+[[redirects]]
+  from = "https://botong.netlify.app/*"
+  to = "https://botong-inmunhak.com/:splat"
+  status = 301
+  force = true

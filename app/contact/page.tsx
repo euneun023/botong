@@ -1,10 +1,15 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import Image from 'next/image';
 import { ApplicationNav } from '@/components/layout/ApplicationNav';
 import { ContactForm } from '@/components/forms/ContactForm';
 import './contact.css';
 
-export const metadata: Metadata = { title: '문의 하기 | 보통의 인문학' };
+export const metadata: Metadata = pageMetadata({
+  path: '/contact',
+  title: '문의 하기 | 보통의 인문학',
+  description: '보통의 인문학 문의 안내 페이지입니다. 문의 양식의 항목을 확인할 수 있습니다.',
+});
 
 export default function ContactPage() {
   return <main className="contact-page">

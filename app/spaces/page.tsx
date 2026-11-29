@@ -1,11 +1,16 @@
 import type { Metadata } from 'next';
+import { pageMetadata } from '@/lib/seo';
 import Link from 'next/link';
 import Image from 'next/image';
 import { SpaceGallery } from '@/components/spaces/SpaceGallery';
 import { lobbyPhotos, classPhotos, studyPhotos, type SpacePhoto } from '@/data/spaces';
 import './spaces.css';
 
-export const metadata: Metadata = { title: '공간 대여 | 보통의 인문학' };
+export const metadata: Metadata = pageMetadata({
+  path: '/spaces',
+  title: '공간 대여 | 보통의 인문학',
+  description: '인문학을 배우고 나누고 경험할 수 있도록, 콘텐츠와 프로그램 그리고 인문학 특화 공간을 연결합니다. 보통의 인문학 로비(휴게 공간), 세미나룸, 스터디룸과 이용 가능 시설을 소개합니다.',
+});
 
 function SpaceSection({ id, title, facilities, photos, columns }: { id: string; title: string; facilities: string; photos: SpacePhoto[]; columns: 3 | 4 }) {
   return <section className={`spaces-section spaces-section-${id}`} aria-labelledby={`spaces-${id}-heading`}>
