@@ -11,7 +11,7 @@ export type Program = {
 const image = (name: string) => `/images/programs/${name}.png`;
 
 export const newPrograms: Program[] = [
-  { image: '/images/programs/change-with-b-4.png', type: '강좌', title: 'Change with B 4기', period: '26.12.29-27.07.09(32주)', schedule: '(화,목,금) 19:30~21:00', instructor: '전하얀', tags: ['철학', '종교'] },
+  { image: '/images/programs/change-with-b-4.png', type: '강좌', title: 'Change with B 4기', period: '26.12.29-27.07.09(32주)', schedule: '(화,목,금) 19:30~21:00', instructor: '김주연', tags: ['철학', '종교'] },
 ];
 
 export const pastPrograms: Program[] = [
@@ -26,7 +26,7 @@ export const pastPrograms: Program[] = [
   { image: image('지난 프로그램_9'), type: '세미나', title: '어쩌지 어른', period: '26.05.20', schedule: '(수) 19:30~21:00', instructor: '이민석' },
   { image: image('지난 프로그램_10'), type: '강좌', title: 'SSUG 3기', period: '26.04.28-26.12.08(32주)', schedule: '(화,목,금) 19:30~21:00', instructor: '박민정' },
   { image: image('지난 프로그램_11'), type: '세미나', title: '창조와 진화', period: '26.04.19', schedule: '(토) 14:00~16:00', instructor: '이종익' },
-  { image: image('지난 프로그램_12'), type: '강좌', title: 'SSUG 2기', period: '26.03.27-26.11.06(32주)', schedule: '(월,수,금) 19:30~21:00', instructor: '전하얀' },
+  { image: image('지난 프로그램_12'), type: '강좌', title: 'SSUG 2기', period: '26.03.27-26.11.06(32주)', schedule: '(월,수,금) 19:30~21:00', instructor: '김주연' },
   { image: image('신규 프로그램_1'), type: '강좌', title: 'Change with B 3기', period: '26.10.30-27.06.11(32주)', schedule: '(화,목,금) 19:30~21:00', instructor: '박민정' },
 ];
 
