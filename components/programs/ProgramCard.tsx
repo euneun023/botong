@@ -9,7 +9,7 @@ export function ProgramCard({ program }: { program: Program }) {
       <span className="programs-card-tags">{(program.tags ?? (program.type === '강좌' ? ['관계', '심리'] : ['문화'])).map(tag => `#${tag}`).join(' ')}</span>
       <h3>{program.title}</h3>
       <dl>
-        <div><dt>기간</dt><dd>{program.period}</dd></div>
+        <div><dt>{program.periodLabel ?? '기간'}</dt><dd>{program.period}</dd></div>
         <div><dt>일시</dt><dd>{program.schedule}</dd></div>
         <div><dt>강사</dt><dd>{program.instructor}</dd></div>
       </dl>

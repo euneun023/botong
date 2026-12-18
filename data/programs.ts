@@ -3,6 +3,7 @@ export type Program = {
   type: '세미나' | '강좌';
   title: string;
   period: string;
+  periodLabel?: string;
   schedule: string;
   instructor: string;
   tags?: string[];
@@ -11,7 +12,7 @@ export type Program = {
 const image = (name: string) => `/images/programs/${name}.png`;
 
 export const newPrograms: Program[] = [
-  { image: '/images/programs/b-mind-4.png', type: '강좌', title: 'B-MIND', period: '26.12.29-27.07.09(32주)', schedule: '(화,목,금) 19:30~21:00', instructor: '전하얀', tags: ['철학', '인문학'] },
+  { image: '/images/programs/b-mind-4.png', type: '강좌', title: 'B-MIND', periodLabel: '개강일', period: '26.12.29', schedule: '(화,목,금) 19:30~21:00', instructor: '전하얀', tags: ['철학', '인문학'] },
 ];
 
 export const pastPrograms: Program[] = [
