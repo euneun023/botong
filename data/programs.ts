@@ -11,7 +11,7 @@ export type Program = {
 const image = (name: string) => `/images/programs/${name}.png`;
 
 export const newPrograms: Program[] = [
-  { image: '/images/programs/b-mind-4.png', type: '강좌', title: 'B-MIND', period: '26.12.29-27.07.09(32주)', schedule: '(화,목,금) 19:30~21:00', instructor: '김주연', tags: ['철학', '종교'] },
+  { image: '/images/programs/b-mind-4.png', type: '강좌', title: 'B-MIND', period: '26.12.29-27.07.09(32주)', schedule: '(화,목,금) 19:30~21:00', instructor: '전하얀', tags: ['철학', '인문학'] },
 ];
 
 export const pastPrograms: Program[] = [
@@ -37,5 +37,5 @@ export const pastProgramGroups = [
     { ...pastPrograms[6], tags: ['역사'] }, { ...pastPrograms[8], tags: ['역사'] },
   ] },
   { id: 'future', title: '인간과 미래', subtitle: '기술 · 경제', programs: [pastPrograms[9], pastPrograms[11]].map(program => ({ ...program, tags: ['기술', '경제'] })) },
-  { id: 'reason', title: '인간과 사유', subtitle: '철학 · 종교', programs: [pastPrograms[12], pastPrograms[0], pastPrograms[1], pastPrograms[10]].map(program => ({ ...program, tags: ['철학', '종교'] })) },
+  { id: 'reason', title: '인간과 사유', subtitle: '철학 · 종교', programs: [pastPrograms[12], pastPrograms[0], pastPrograms[1], pastPrograms[10]].map(program => ({ ...program, tags: ['철학', '인문학'] })) },
 ];
