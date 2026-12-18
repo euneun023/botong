@@ -37,5 +37,5 @@ export const pastProgramGroups = [
     { ...pastPrograms[6], tags: ['역사'] }, { ...pastPrograms[8], tags: ['역사'] },
   ] },
   { id: 'future', title: '인간과 미래', subtitle: '기술 · 경제', programs: [pastPrograms[9], pastPrograms[11]].map(program => ({ ...program, tags: ['기술', '경제'] })) },
-  { id: 'reason', title: '인간과 사유', subtitle: '철학 · 종교', programs: [pastPrograms[12], pastPrograms[0], pastPrograms[1], pastPrograms[10]].map(program => ({ ...program, tags: ['철학', '인문학'] })) },
+  { id: 'reason', title: '인간과 사유', subtitle: '철학 · 종교', programs: [pastPrograms[12], pastPrograms[0], pastPrograms[1], pastPrograms[10]].map(program => ({ ...program, tags: ['철학', '종교'] })) },
 ];
