@@ -17,10 +17,10 @@
 .programs-badge{height:26px;min-width:39px;padding:0 9px;border:1px solid #999;border-radius:4px;background:#e7e7e7;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:700}
 .programs-badge-dark{color:#fff;background:#000;border-color:#000}
 .programs-card h3{font-size:16px;font-weight:700;line-height:1.35;margin:12px 0 14px;white-space:nowrap}
-.programs-card dl{margin:0;color:#777;font-size:15px;line-height:1.35}
-.programs-card dl div{display:flex;margin:0 0 10px;white-space:nowrap}
-.programs-card dt{width:31px;flex:none}
-.programs-card dd{margin:0}
+.programs-card dl{display:grid;grid-template-columns:minmax(31px,max-content) minmax(0,1fr);row-gap:10px;margin:0 0 10px;color:#777;font-size:15px;line-height:1.35}
+.programs-card dl div{display:contents}
+.programs-card dt{box-sizing:border-box;padding-right:10px;white-space:nowrap}
+.programs-card dd{margin:0;white-space:nowrap}
 @media(max-width:1288px){.programs-hero-inner,.programs-content{margin-left:24px;margin-right:24px}.programs-content{width:calc(100% - 48px)}.programs-grid{gap:25px}.programs-card dl{font-size:clamp(11px,1.2vw,15px)}}
 @media(max-width:900px){.programs-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.programs-card dl{font-size:15px}.programs-content{padding-bottom:70px}}
 @media(max-width:600px){.programs-hero{height:auto}.programs-hero-inner{padding:55px 0 45px}.programs-hero h1{font-size:46px}.programs-hero p{font-size:17px;line-height:1.5}.programs-desktop-break{display:none}.programs-content{padding-top:55px}.programs-section h2{font-size:34px}.programs-rule{width:100%}.programs-section-past{margin-top:75px}.programs-grid{grid-template-columns:1fr}.programs-card{max-width:400px}.programs-card dl{font-size:15px}}
